@@ -7,7 +7,7 @@
     "published": "2026-09-25",
     "short": false,
     "title": "Ple Municipal Setembre",
-    "views": 1311
+    "views": 1309
    },
    {
     "channel": "teatre-auditori",
@@ -23,7 +23,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 926
+    "views": 927
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 584
+    "views": 607
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-10-31",
     "short": false,
     "title": "Audiència pública del ple d'octubre de 2026",
-    "views": 419
+    "views": 420
    },
    {
     "channel": "teatre-auditori",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 342
+    "views": 343
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 195
+    "views": 201
    },
    {
     "channel": "ajuntament",
@@ -79,7 +79,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 139
+    "views": 142
    },
    {
     "channel": "car",
@@ -138,20 +138,20 @@
     "views": 51
    },
    {
+    "channel": "ajuntament",
+    "id": "_YLKSGBUCvA",
+    "published": "2026-11-17",
+    "short": false,
+    "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
+    "views": 47
+   },
+   {
     "channel": "car",
     "id": "im8hlRft5ck",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
     "views": 47
-   },
-   {
-    "channel": "ajuntament",
-    "id": "_YLKSGBUCvA",
-    "published": "2026-11-17",
-    "short": false,
-    "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
-    "views": 44
    },
    {
     "channel": "car",
@@ -250,6 +250,14 @@
     "views": 28
    },
    {
+    "channel": "cugat-media",
+    "id": "Z2p7RqH4FBM",
+    "published": "2026-11-22",
+    "short": true,
+    "title": "Suspès per “inferioritat física” el Rugby Sant Cugat-Burgos amb un 0-134 en 41 minuts",
+    "views": 27
+   },
+   {
     "channel": "ajuntament",
     "id": "Xqa5RZG32nM",
     "published": "2026-11-16",
@@ -264,14 +272,6 @@
     "short": true,
     "title": "28 de enero de 2026",
     "views": 26
-   },
-   {
-    "channel": "cugat-media",
-    "id": "Z2p7RqH4FBM",
-    "published": "2026-11-22",
-    "short": true,
-    "title": "Suspès per “inferioritat física” el Rugby Sant Cugat-Burgos amb un 0-134 en 41 minuts",
-    "views": 25
    },
    {
     "channel": "cugat-media",
@@ -327,7 +327,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Sant Cugat del Vallès",
-    "views": 11
+    "views": 12
    },
    {
     "channel": "cugat-media",
@@ -395,5 +395,5 @@
    }
   ]
  },
- "fetched": "2026-11-28T15:28:01+01:00"
+ "fetched": "2026-11-28T23:13:42+01:00"
 }
