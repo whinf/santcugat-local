@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1241
+    "views": 1242
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 612
+    "views": 615
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 346
+    "views": 350
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 210
+    "views": 217
    },
    {
     "channel": "ajuntament",
@@ -79,7 +79,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 142
+    "views": 144
    },
    {
     "channel": "car",
@@ -314,19 +314,19 @@
     "views": 14
    },
    {
-    "channel": "cugat-media",
-    "id": "fIrsdwonWoI",
-    "published": "2026-11-21",
-    "short": true,
-    "title": "Nacho Martín Blanco (PP) visita Sant Cugat durant la campanya del 29N",
-    "views": 12
-   },
-   {
     "channel": "ajuntament",
     "id": "zhbM_t68teA",
     "published": "2026-11-27",
     "short": false,
     "title": "Sant Cugat del Vallès",
+    "views": 13
+   },
+   {
+    "channel": "cugat-media",
+    "id": "fIrsdwonWoI",
+    "published": "2026-11-21",
+    "short": true,
+    "title": "Nacho Martín Blanco (PP) visita Sant Cugat durant la campanya del 29N",
     "views": 12
    },
    {
@@ -395,5 +395,5 @@
    }
   ]
  },
- "fetched": "2026-11-29T15:30:23+01:00"
+ "fetched": "2026-11-29T23:15:15+01:00"
 }
