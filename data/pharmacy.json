@@ -175,8 +175,8 @@
    {
     "address": "Rambla del Celler, 97",
     "id": "sant-cugat-torreblanca",
-    "lat": 41.4720599,
-    "lon": 2.0898211,
+    "lat": 41.4720639,
+    "lon": 2.0899746,
     "name": "Farmàcia Sant Cugat Torreblanca",
     "phone": "936 747 749",
     "town": "Sant Cugat"
@@ -194,5 +194,5 @@
   "rosters": {},
   "source": "https://www.farmaguia.net/"
  },
- "fetched": "2026-11-28T00:40:36+01:00"
+ "fetched": "2026-11-29T15:30:23+01:00"
 }

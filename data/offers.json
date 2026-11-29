@@ -1295,19 +1295,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326007"
   },
   {
-   "company": "AJUNTAMENT DE RUBI",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-09-29",
-   "hours": "Jornada completa",
-   "salary": [
-    1833,
-    2166
-   ],
-   "title": "Personal tècnics/es electromecànics/es",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325804"
-  },
-  {
    "company": "Radan Desinfecciones Técnicas SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-26",
@@ -1793,5 +1780,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326339"
   }
  ],
- "fetched": "2026-11-28T15:28:01+01:00"
+ "fetched": "2026-11-29T15:30:23+01:00"
 }

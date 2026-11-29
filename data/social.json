@@ -7,7 +7,7 @@
     "published": "2026-09-25",
     "short": false,
     "title": "Ple Municipal Setembre",
-    "views": 1309
+    "views": 1310
    },
    {
     "channel": "teatre-auditori",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 607
+    "views": 612
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 343
+    "views": 346
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 201
+    "views": 210
    },
    {
     "channel": "ajuntament",
@@ -255,7 +255,7 @@
     "published": "2026-11-22",
     "short": true,
     "title": "Suspès per “inferioritat física” el Rugby Sant Cugat-Burgos amb un 0-134 en 41 minuts",
-    "views": 27
+    "views": 28
    },
    {
     "channel": "ajuntament",
@@ -275,19 +275,19 @@
    },
    {
     "channel": "cugat-media",
+    "id": "iqmrSN1eCMs",
+    "published": "2026-11-20",
+    "short": false,
+    "title": "L'agenda de cap de setmana de Cugat Mèdia",
+    "views": 24
+   },
+   {
+    "channel": "cugat-media",
     "id": "oleSk9mlBQs",
     "published": "2026-11-24",
     "short": false,
     "title": "Les notícies del 24 de novembre",
     "views": 24
-   },
-   {
-    "channel": "cugat-media",
-    "id": "iqmrSN1eCMs",
-    "published": "2026-11-20",
-    "short": false,
-    "title": "L'agenda de cap de setmana de Cugat Mèdia",
-    "views": 23
    },
    {
     "channel": "car",
@@ -395,5 +395,5 @@
    }
   ]
  },
- "fetched": "2026-11-28T23:13:42+01:00"
+ "fetched": "2026-11-29T15:30:23+01:00"
 }
