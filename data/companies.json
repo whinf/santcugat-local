@@ -2,6 +2,24 @@
  "data": {
   "events": [
    {
+    "activity": "Fabricacion de todo tipo de plasticos (cnae 2229). la importacion, exportacion, colocacion, instalacion, reparacion,…",
+    "capital": 51000.0,
+    "date": "2026-11-30",
+    "id": "2026-11-30-539289-new",
+    "kind": "new",
+    "name": "POOL COVER SISTEMAS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-229-08"
+   },
+   {
+    "activity": "Fabricacion de elementos de hormigon para la construccion no industrializada; fabricacion de elementos de yeso para…",
+    "capital": 3000.0,
+    "date": "2026-11-30",
+    "id": "2026-11-30-539285-new",
+    "kind": "new",
+    "name": "GROUPE HMB CONSTRUCTION S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-229-08"
+   },
+   {
     "date": "2026-11-27",
     "id": "2026-11-27-536737-moved_in",
     "kind": "moved_in",
@@ -3609,12 +3627,14 @@
    "B 667204": "SMARTFLOW MOBILITY S.L.",
    "B 667218": "CERTIFICADOS Y PROPUESTAS S.L.",
    "B 667230": "NEXALU GLOBAL S.L.",
+   "B 667362": "POOL COVER SISTEMAS S.L.",
+   "B 667380": "GROUPE HMB CONSTRUCTION S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-11-28",
+  "last": "2026-11-30",
   "since": "2025-11-20"
  },
- "fetched": "2026-11-29T23:15:15+01:00"
+ "fetched": "2026-11-30T18:21:33+01:00"
 }

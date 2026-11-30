@@ -147,26 +147,6 @@
    },
    {
     "category": "Exposicions",
-    "end": "2026-11-29",
-    "place": "L'Ateneu",
-    "source": "ajuntament",
-    "start": "2026-11-03",
-    "time": "10:00",
-    "title": "Exposició. \"Homenatge a Gaudí\", de Firart",
-    "url": "https://www.santcugat.cat/activitat/exposicio-homenatge-a-gaudi-de-firart"
-   },
-   {
-    "category": "Exposicions",
-    "end": "2026-11-29",
-    "place": "Museu del Còmic",
-    "source": "ajuntament",
-    "start": "2026-11-03",
-    "time": "10:00",
-    "title": "Exposició. \"Traços emergents: Roger Rigol\"",
-    "url": "https://www.santcugat.cat/activitat/exposicio-tracos-emergents-roger-rigol"
-   },
-   {
-    "category": "Exposicions",
     "end": "2027-05-31",
     "place": "Casa Aymat",
     "source": "ajuntament",
@@ -184,86 +164,6 @@
     "time": "10:00",
     "title": "Exposició. \"Argimon i Grau-Garriga: Sant Cugat, territori d’avantguarda\"",
     "url": "https://www.santcugat.cat/activitat/exposicio-argimon-i-grau-garriga-sant-cugat-territori-davantguarda"
-   },
-   {
-    "category": "Fires i mercats",
-    "end": "2026-11-29",
-    "place": "Plaça de l'U d'Octubre",
-    "source": "ajuntament",
-    "start": "2026-11-29",
-    "time": "10:00",
-    "title": "Fira d'entitats socials amb espectacles artístics i musicals",
-    "url": "https://www.santcugat.cat/activitat/fira-dentitats-socials-amb-espectacles-artistics-i-musicals-2026"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-11-29",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-11-29",
-    "time": "11:00",
-    "title": "Multidisciplinar en família. \"AMAMÁ\" - 4 funcions",
-    "url": "https://www.santcugat.cat/activitat/multidisciplinar-en-familia-amama"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-11-29",
-    "place": "Teatre Mira-sol",
-    "source": "ajuntament",
-    "start": "2026-11-29",
-    "time": "12:00",
-    "title": "En família - Titelles. \"On vas, Moby Dick?\"",
-    "url": "https://www.santcugat.cat/activitat/en-familia-titelles-on-vas-moby-dick"
-   },
-   {
-    "category": "Música",
-    "end": "2026-11-29",
-    "place": "Sala Clavé - La Unió Centre Cultural (av. de Josep Anselm Clavé, 13-17)",
-    "source": "ajuntament",
-    "start": "2026-11-29",
-    "time": "12:00",
-    "title": "Festival Apròpera familiar. \"Marie va a l'òpera\"",
-    "url": "https://www.santcugat.cat/activitat/festival-apropera-familiar-marie-va-a-lopera"
-   },
-   {
-    "category": "Música",
-    "end": "2026-11-29",
-    "place": "El Siglo Mercantic",
-    "source": "ajuntament",
-    "start": "2026-11-29",
-    "time": "12:30",
-    "title": "Concert-vermut a El Siglo. Viva Whitney - Tribut a Whitney Houston",
-    "url": "https://www.santcugat.cat/activitat/concert-vermut-a-el-siglo-viva-whitney-tribut-a-whitney-houston3"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-11-29",
-    "place": "Bocca Club",
-    "source": "ajuntament",
-    "start": "2026-11-29",
-    "time": "17:00",
-    "title": "Sessió especial discoteca Bocca",
-    "url": "https://www.santcugat.cat/activitat/sessio-especial-discoteca-bocca6"
-   },
-   {
-    "category": "Música",
-    "end": "2026-11-29",
-    "place": "Sala Clavé - La Unió Centre Cultural (av. de Josep Anselm Clavé, 13-17)",
-    "source": "ajuntament",
-    "start": "2026-11-29",
-    "time": "19:00",
-    "title": "Festival Apròpera. Òpera \"Cendrillon\"",
-    "url": "https://www.santcugat.cat/activitat/festival-apropera-opera-cendrillon"
-   },
-   {
-    "category": "Música",
-    "end": "2026-11-29",
-    "place": "Cafè Auditori",
-    "source": "ajuntament",
-    "start": "2026-11-29",
-    "time": "21:00",
-    "title": "Jazz en Viu al Cafè Auditori. Lluís Coloma Trio",
-    "url": "https://www.santcugat.cat/activitat/jazz-en-viu-al-cafe-auditori-lluis-coloma-trio"
    },
    {
     "category": "Altres activitats",
@@ -1059,5 +959,5 @@
    }
   ]
  },
- "fetched": "2026-11-29T23:15:15+01:00"
+ "fetched": "2026-11-30T18:21:33+01:00"
 }
