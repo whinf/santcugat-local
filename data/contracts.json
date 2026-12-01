@@ -1,6 +1,86 @@
 {
  "data": [
   {
+   "amount": 487200.0,
+   "date": "2026-11-30",
+   "deadline": "2027-01-15T14:00",
+   "id": "38590493/9680/2026",
+   "lots": 2,
+   "organ": "SPM Promocions Municipals de Sant Cugat del Vallès, SA (PROMUSA)",
+   "phase": "Anunci de licitació",
+   "title": "Servei d’assessorament jurídic, defensa i representació de spm promocions municipals de sant cugat del valles sa",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/51dc87f0-d127-4ff6-9b78-c3038703146a/300947942",
+   "winners": []
+  },
+  {
+   "amount": 17198220.12,
+   "date": "2026-11-30",
+   "deadline": "2026-12-28T12:00",
+   "id": "3045974/7498/2026",
+   "lots": 5,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Servei de neteja de dependències municipals de l'Ajuntament de Sant Cugat del Vallès i organismes autònoms",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a5c6a33f-1be4-478c-b6fc-321f6dbfde73/300952555",
+   "winners": []
+  },
+  {
+   "amount": 59714.28,
+   "date": "2026-11-30",
+   "deadline": "2026-11-10T12:00",
+   "id": "3045974/36474/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament i instal·lació de nous elements tecnològics per la sala Heura i Ginesta de l'Ajuntament de Sant Cugat del Vallès",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/86d3b965-a2db-400b-9ea7-461d19c48e8b/300955180",
+   "winners": []
+  },
+  {
+   "amount": 769210.16,
+   "date": "2026-11-30",
+   "deadline": "2026-12-11T12:00",
+   "id": "3045974/31566/2026",
+   "lots": 2,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Servei d' atenció als usuaris i suport tècnic del Museu i l'Oficina de Turisme de Sant Cugat del Vallès.",
+   "type": "Contracte de serveis especials (annex IV)",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f9c271e3-68a3-49c1-bd10-d3628b68d157/300897479",
+   "winners": []
+  },
+  {
+   "amount": 26329.47,
+   "date": "2026-11-30",
+   "deadline": "2026-10-13T12:00",
+   "id": "3045974/15351/2026",
+   "lots": 3,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament d'equips de protecció individual (Lot 1), d'equips de protecció individual contra el foc (Lot 2) i cremes de protecció solar i repel·lents d'insectes (Lot 3) per al personal municipal",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3100bc8d-0b1f-4b6b-810a-a452be864332/300954225",
+   "winners": []
+  },
+  {
+   "amount": 2206504.56,
+   "date": "2026-11-30",
+   "deadline": "2026-08-03T14:00",
+   "id": "28027859/905449/26",
+   "lots": 0,
+   "organ": "Àrea Metropolitana de Barcelona",
+   "phase": "Adjudicació",
+   "title": "Serveis d’explotació de la planta de compostatge de Sant Cugat del Vallès",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a71131cc-9308-485e-a954-e9ee717f7b4a/300955321",
+   "winners": [
+    "PREZERO GESTIÓN DE RESIDUOS, S.A."
+   ]
+  },
+  {
    "amount": 59859.47,
    "date": "2026-11-26",
    "deadline": "2026-12-14T12:00",
@@ -119,19 +199,6 @@
    "title": "Servei de manteniment de cobertes dels equipaments municipals",
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/0e405249-a34f-4860-9b89-8cb50c21cecf/300948344",
-   "winners": []
-  },
-  {
-   "amount": 769210.16,
-   "date": "2026-11-24",
-   "deadline": "2026-11-30T12:00",
-   "id": "3045974/31566/2026",
-   "lots": 2,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Servei d' atenció als usuaris i suport tècnic del Museu i l'Oficina de Turisme de Sant Cugat del Vallès.",
-   "type": "Contracte de serveis especials (annex IV)",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f9c271e3-68a3-49c1-bd10-d3628b68d157/300897479",
    "winners": []
   },
   {
@@ -857,19 +924,6 @@
    ]
   },
   {
-   "amount": 59714.28,
-   "date": "2026-10-26",
-   "deadline": "2026-11-10T12:00",
-   "id": "3045974/36474/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament i instal·lació de nous elements tecnològics per la sala Heura i Ginesta de l'Ajuntament de Sant Cugat del Vallès",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/86d3b965-a2db-400b-9ea7-461d19c48e8b/300911078",
-   "winners": []
-  },
-  {
    "amount": 22383.9,
    "date": "2026-10-26",
    "deadline": "2026-11-09T14:00",
@@ -1369,19 +1423,6 @@
    ]
   },
   {
-   "amount": 2464822.08,
-   "date": "2026-09-30",
-   "deadline": "2026-08-03T14:00",
-   "id": "28027859/905449/26",
-   "lots": 0,
-   "organ": "Àrea Metropolitana de Barcelona",
-   "phase": "Expedient en avaluació",
-   "title": "Serveis d’explotació de la planta de compostatge de Sant Cugat del Vallès",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a71131cc-9308-485e-a954-e9ee717f7b4a/300896471",
-   "winners": []
-  },
-  {
    "amount": 72687.73,
    "date": "2026-09-30",
    "deadline": "2026-09-15T12:00",
@@ -1485,19 +1526,6 @@
    "winners": [
     "Noema Consulting"
    ]
-  },
-  {
-   "amount": 26329.47,
-   "date": "2026-09-24",
-   "deadline": "2026-10-13T12:00",
-   "id": "3045974/15351/2026",
-   "lots": 3,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament d'equips de protecció individual (Lot 1), d'equips de protecció individual contra el foc (Lot 2) i cremes de protecció solar i repel·lents d'insectes (Lot 3) per al personal municipal",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3100bc8d-0b1f-4b6b-810a-a452be864332/300858343",
-   "winners": []
   },
   {
    "amount": 664465.15,
@@ -5196,19 +5224,6 @@
    "winners": []
   },
   {
-   "amount": 616000.0,
-   "date": "2025-10-20",
-   "deadline": "2026-11-30T12:00",
-   "id": "3045974/116/2023 - 19598/2023",
-   "lots": 3,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Sistema dinàmic d'adquisició de subministrament de llicències informàtiques de l’Ajuntament de Sant Cugat del Vallès",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4a06eb97-a64a-4634-b374-6ccbc59b6c1e/300592079",
-   "winners": []
-  },
-  {
    "amount": 2130000.0,
    "date": "2025-09-29",
    "deadline": "2027-05-03T12:00",
@@ -5261,5 +5276,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-11-30T18:21:33+01:00"
+ "fetched": "2026-12-01T10:03:22+01:00"
 }

@@ -24,17 +24,6 @@
    },
    {
     "category": "Exposicions",
-    "end": "2026-11-30",
-    "free": false,
-    "place": "Pastisseria Sàbat",
-    "source": "gencat",
-    "start": "2026-06-19",
-    "time": "",
-    "title": "Un museu fora del museu",
-    "url": ""
-   },
-   {
-    "category": "Exposicions",
     "end": "2027-01-10",
     "place": "Museu del Còmic",
     "source": "ajuntament",
@@ -42,17 +31,6 @@
     "time": "10:00",
     "title": "Exposició. \"Monstres de paper\"",
     "url": "https://www.santcugat.cat/activitat/exposicio-monstres-de-paper"
-   },
-   {
-    "category": "Exposicions",
-    "end": "2026-11-30",
-    "free": false,
-    "place": "Canals Galeria d'Art",
-    "source": "gencat",
-    "start": "2026-09-01",
-    "time": "De dimarts a divendres: de 18 a 20 h",
-    "title": "Exposició \"Maria Girona i el tapís\"",
-    "url": ""
    },
    {
     "category": "Exposicions",
@@ -164,36 +142,6 @@
     "time": "10:00",
     "title": "Exposició. \"Argimon i Grau-Garriga: Sant Cugat, territori d’avantguarda\"",
     "url": "https://www.santcugat.cat/activitat/exposicio-argimon-i-grau-garriga-sant-cugat-territori-davantguarda"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-11-30",
-    "place": "Casa Aymat",
-    "source": "ajuntament",
-    "start": "2026-11-30",
-    "time": "18:00",
-    "title": "Homenatge a Miquel Samaranch",
-    "url": "https://www.santcugat.cat/activitat/homenatge-a-miquel-samaranch6"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-11-30",
-    "place": "Taller Jeroni de Moragas, SCCL",
-    "source": "ajuntament",
-    "start": "2026-11-30",
-    "time": "18:00",
-    "title": "Xerrada. \"Inventari i rendiment de comptes, noves obligacions pels pares assistents\"",
-    "url": "https://www.santcugat.cat/activitat/xerrada-inventari-i-rendiment-de-comptes-noves-obligacions-pels-pares-assistents"
-   },
-   {
-    "category": "Rutes i visites",
-    "end": "2026-11-30",
-    "place": "Casa Aymat",
-    "source": "ajuntament",
-    "start": "2026-11-30",
-    "time": "18:30",
-    "title": "Visita a l’exposició \"La Manufactura Aymat. Un viatge en el temps\"",
-    "url": "https://www.santcugat.cat/activitat/visita-a-lexposicio-la-manufactura-aymat-un-viatge-en-el-temps"
    },
    {
     "category": "Esports",
@@ -959,5 +907,5 @@
    }
   ]
  },
- "fetched": "2026-11-30T18:21:33+01:00"
+ "fetched": "2026-12-01T10:03:22+01:00"
 }

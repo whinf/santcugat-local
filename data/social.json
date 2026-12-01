@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 628
+    "views": 632
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 354
+    "views": 356
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 225
+    "views": 227
    },
    {
     "channel": "ajuntament",
@@ -79,7 +79,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 147
+    "views": 151
    },
    {
     "channel": "car",
@@ -306,12 +306,20 @@
     "views": 16
    },
    {
+    "channel": "cugat-media",
+    "id": "p8aEyfp_MDc",
+    "published": "2026-11-30",
+    "short": false,
+    "title": "Les notícies del 30 de novembre",
+    "views": 16
+   },
+   {
     "channel": "ajuntament",
     "id": "zhbM_t68teA",
     "published": "2026-11-27",
     "short": false,
     "title": "Sant Cugat del Vallès",
-    "views": 13
+    "views": 14
    },
    {
     "channel": "cugat-media",
@@ -320,22 +328,6 @@
     "short": true,
     "title": "Nacho Martín Blanco (PP) visita Sant Cugat durant la campanya del 29N",
     "views": 12
-   },
-   {
-    "channel": "cugat-media",
-    "id": "p8aEyfp_MDc",
-    "published": "2026-11-30",
-    "short": false,
-    "title": "Les notícies del 30 de novembre",
-    "views": 11
-   },
-   {
-    "channel": "cugat-media",
-    "id": "ryhAv_1JoMk",
-    "published": "2026-11-21",
-    "short": true,
-    "title": "Laia Paredes, referent del Patí Hoquei Sant Cugat",
-    "views": 10
    },
    {
     "channel": "cugat-media",
@@ -352,14 +344,6 @@
     "short": false,
     "title": "Les notícies del 26 de novembre",
     "views": 7
-   },
-   {
-    "channel": "cugat-media",
-    "id": "QiHZVyftlRc",
-    "published": "2026-11-21",
-    "short": true,
-    "title": "Jaume Asens (Comuns – Front Ampli): “Els candidats de Netanyahu i de Trump són Feijóo i Abascal”",
-    "views": 6
    },
    {
     "channel": "cugat-media",
@@ -392,8 +376,24 @@
     "short": true,
     "title": "El vi català: entre la tradició i els nous hàbits de consum",
     "views": 1
+   },
+   {
+    "channel": "cugat-media",
+    "id": "IvY3SG39L0g",
+    "published": "2026-12-01",
+    "short": false,
+    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
+    "views": 0
+   },
+   {
+    "channel": "cugat-media",
+    "id": "iPOwPhKmUKY",
+    "published": "2026-12-01",
+    "short": false,
+    "title": "Les notícies de l'1 de desembre",
+    "views": 0
    }
   ]
  },
- "fetched": "2026-11-30T18:21:33+01:00"
+ "fetched": "2026-12-01T10:03:22+01:00"
 }

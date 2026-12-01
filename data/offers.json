@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    2000
+   ],
+   "title": "Especialista en gestió d'instal·lacions_33747",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633747"
+  },
+  {
    "company": "Empresa de telecomunicacions",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-30",
@@ -602,30 +615,17 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326067"
   },
   {
-   "company": "OrientaPro",
+   "company": "GROWING UP HR SL",
    "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada parcial (5 hores - jornada diaria)",
-   "salary": [
-    2500,
-    2992
-   ],
-   "title": "Tècnic/a multimedia",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325953"
-  },
-  {
-   "company": "OrientaPro",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
+   "date": "2026-12-01",
    "hours": "Jornada completa",
    "salary": [
     2500,
-    3000
+    2500
    ],
-   "title": "Cap de projecte e-learning (h/d)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325969"
+   "title": "207.tècnic/a mom industrial (mes/scada) - rubí",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329949"
   },
   {
    "company": "INTERIM GROUP",
@@ -858,19 +858,6 @@
    "title": "Operario/operaria de mecanizado",
    "town": "RUBÍ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328956"
-  },
-  {
-   "company": "GROWING UP HR SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-16",
-   "hours": "Jornada completa",
-   "salary": [
-    2100,
-    2900
-   ],
-   "title": "164. administratiu/iva dac – exportació",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328961"
   },
   {
    "company": "AJUNTAMENT DE RUBI",
@@ -1247,56 +1234,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629209"
   },
   {
-   "company": "DINAT2006",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Operarios / operarias de manipulados industriales (con certificado de discapacidad igual o superior al 33%",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325989"
-  },
-  {
-   "company": "DINAT2006",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Carretilleros / carretilleras - mozos/zas de almacén (valorable con certificado de discapacidad igual o superior al 33%)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325990"
-  },
-  {
-   "company": "DINAT2006",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Chófer / conductor/a de camión rígido (carné c + cap) – valorable discapacidad",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326012"
-  },
-  {
-   "company": "DINAT2006",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Operarios/as de producción y manipulado pesado de cartón (con certificado de discapacidad igual o mayor al 33%)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326015"
-  },
-  {
-   "company": "DINAT2006",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Operarios / operarias de montaje de cableado y ensamblaje (con certificado de discapacidad igual o superior al33%)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326007"
-  },
-  {
    "company": "EMPRESA DE MANTENIMENT",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-30",
@@ -1668,17 +1605,17 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326428"
   },
   {
-   "company": "Empresa de finances i comptabilitat",
-   "contract": "Contracte mercantil (només ofertes)",
-   "date": "2026-10-01",
-   "hours": "Jornada parcial (8 hores - jornada setmanal)",
+   "company": "Empresa de comercio al por mayor",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
    "salary": [
-    1221,
-    1500
+    1500,
+    1900
    ],
-   "title": "Consultor/a operacions i finances",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325987"
+   "title": "Tornero/a torno convencional",
+   "town": "SANT QUIRZE DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329973"
   },
   {
    "company": "L'EINA COOPERATIVA",
@@ -1756,5 +1693,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326339"
   }
  ],
- "fetched": "2026-11-30T18:21:33+01:00"
+ "fetched": "2026-12-01T10:03:22+01:00"
 }

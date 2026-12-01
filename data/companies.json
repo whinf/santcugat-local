@@ -2,6 +2,58 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-01",
+    "id": "2026-12-01-541879-moved_in",
+    "kind": "moved_in",
+    "name": "VERD MEDIMAS SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-230-08"
+   },
+   {
+    "date": "2026-12-01",
+    "id": "2026-12-01-541867-moved_in",
+    "kind": "moved_in",
+    "name": "ENDOUROS AR S.L.P.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-230-08"
+   },
+   {
+    "date": "2026-12-01",
+    "id": "2026-12-01-541840-moved_out",
+    "kind": "moved_out",
+    "name": "VELVET CONSULTORIA S.L.",
+    "town": "BARCELONA",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-230-08"
+   },
+   {
+    "date": "2026-12-01",
+    "id": "2026-12-01-541711-moved_in",
+    "kind": "moved_in",
+    "name": "EXCAVACIONES Y DERRIBOS SANT CUGAT S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-230-08"
+   },
+   {
+    "activity": "Adquisicion,tenencia,administracion,gestion,explotacion y arrendamiento de bienes inmuebles de naturaleza urbana y…",
+    "capital": 403775.0,
+    "date": "2026-12-01",
+    "id": "2026-12-01-541681-new",
+    "kind": "new",
+    "name": "JML GESTION INMOBILIARIA1989 S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-230-08"
+   },
+   {
+    "date": "2026-12-01",
+    "id": "2026-12-01-541612-moved_in",
+    "kind": "moved_in",
+    "name": "SUROQUE SA",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-230-08"
+   },
+   {
+    "date": "2026-12-01",
+    "id": "2026-12-01-541486-moved_in",
+    "kind": "moved_in",
+    "name": "PADEL MARTIN SALAS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-230-08"
+   },
+   {
     "activity": "Fabricacion de todo tipo de plasticos (cnae 2229). la importacion, exportacion, colocacion, instalacion, reparacion,…",
     "capital": 51000.0,
     "date": "2026-11-30",
@@ -2622,6 +2674,7 @@
    "B 211277": "EDIT ECONOMISTES CONSULTORS SLP",
    "B 214756": "AVANRED SL",
    "B 218722": "MAVIL 94 SL",
+   "B 221286": "SUROQUE SA",
    "B 221800": "ONCESIETE SL",
    "B 222494": "DEKRA CERTIFICATION SL",
    "B 224414": "PATLLARI SL",
@@ -2645,6 +2698,7 @@
    "B 295126": "MBC FIRASERVICES SL",
    "B 29821": "AUTO BELTRAN SA",
    "B 30569": "EUJA SA",
+   "B 309307": "VERD MEDIMAS SL",
    "B 317737": "CADT SOFTWARE AND DRAFTING SL",
    "B 323206": "MOLT DE SABO SL",
    "B 323372": "INVERSIONS URBANISTIQUES CELIVERT SL",
@@ -2732,6 +2786,7 @@
    "B 50519": "GRANSANI SL",
    "B 505265": "VIDEVISE 08 S.L.",
    "B 508314": "CUTTING-EDGE EVENTS S.L.",
+   "B 508407": "EXCAVACIONES Y DERRIBOS SANT CUGAT S.L.",
    "B 509988": "WSM DESARROLLO INMOBILIARIO Y FINANCIERO S.L.",
    "B 512526": "GT MARKETING&INDUSTRIES S.L.",
    "B 51282": "CENTRO DE ANALISIS Y DISEÑO TEXTIL SA",
@@ -2775,6 +2830,7 @@
    "B 561554": "WINDIN' SPAIN 1 LOS GAYOS S.L.",
    "B 561586": "WINDIN' SPAIN RENEWABLES S.L.",
    "B 561857": "WINDIN' SPAIN 2 EL CAMPIELLO S.L.",
+   "B 563088": "ENDOUROS AR S.L.P.",
    "B 563583": "PORTAL HERO S.L.",
    "B 565107": "WINDIN' SPAIN MUELA DE VILOMAR S.L.",
    "B 565108": "WINDIN' SPAIN CAT 1 S.L.",
@@ -2802,6 +2858,7 @@
    "B 577830": "FOXWAY DISTRIBUTION SPAIN S.L.",
    "B 578399": "ALDOM RESIDENCIAL S.L.",
    "B 579060": "CLARKE, AARON DAVID 054987377N S.L.N.E.",
+   "B 583197": "PADEL MARTIN SALAS S.L.",
    "B 583757": "DRABEL GROUP S.L.",
    "B 584242": "WINDIN' SPAIN ROWCO S.L.",
    "B 584939": "SIMULADORES DEL VALLES S.L.",
@@ -3504,7 +3561,6 @@
    "B 662584": "AURA COLLECTIVE S.L.",
    "B 662610": "BANCLAXE S.L.",
    "B 662622": "MEDICORTO S.L.P.",
-   "B 662666": "VELVET CONSULTORIA S.L.",
    "B 662733": "CUPICAN VENTURES S.L.",
    "B 662743": "CASES CALIU S.L.",
    "B 662787": "OPEN LIVING DESING S.L.",
@@ -3627,14 +3683,15 @@
    "B 667204": "SMARTFLOW MOBILITY S.L.",
    "B 667218": "CERTIFICADOS Y PROPUESTAS S.L.",
    "B 667230": "NEXALU GLOBAL S.L.",
+   "B 667356": "JML GESTION INMOBILIARIA1989 S.L.",
    "B 667362": "POOL COVER SISTEMAS S.L.",
    "B 667380": "GROUPE HMB CONSTRUCTION S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-11-30",
+  "last": "2026-12-01",
   "since": "2025-11-20"
  },
- "fetched": "2026-11-30T18:21:33+01:00"
+ "fetched": "2026-12-01T10:03:22+01:00"
 }
