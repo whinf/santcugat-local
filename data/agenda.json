@@ -94,27 +94,6 @@
    },
    {
     "category": "Exposicions",
-    "end": "2026-12-01",
-    "place": "Sala Rusiñol",
-    "source": "ajuntament",
-    "start": "2026-10-29",
-    "time": "10:00",
-    "title": "Exposició. \"Burs-Urbs. La ciutat transformada per la mirada\", d'Imma Pueyo",
-    "url": "https://www.santcugat.cat/activitat/exposicio-burs-urbs-la-ciutat-transformada-per-la-mirada-dimma-pueyo"
-   },
-   {
-    "category": "Exposicions",
-    "end": "2026-12-01",
-    "free": false,
-    "place": "Sala Rusiñol",
-    "source": "gencat",
-    "start": "2026-10-29",
-    "time": "De dilluns a divendres: de 10 a 14 h i de 17 a 20 h Dissabtes: de 10 a 14 h Diumenges i fe",
-    "title": "Exposició \"Burs-Urbs\"",
-    "url": ""
-   },
-   {
-    "category": "Exposicions",
     "end": "2026-12-12",
     "place": "Oficina d'Atenció Ciutadana",
     "source": "ajuntament",
@@ -142,37 +121,6 @@
     "time": "10:00",
     "title": "Exposició. \"Argimon i Grau-Garriga: Sant Cugat, territori d’avantguarda\"",
     "url": "https://www.santcugat.cat/activitat/exposicio-argimon-i-grau-garriga-sant-cugat-territori-davantguarda"
-   },
-   {
-    "category": "Esports",
-    "end": "2026-12-01",
-    "place": "Camp de Futbol Municipal Can Magí",
-    "source": "ajuntament",
-    "start": "2026-12-01",
-    "time": "10:00",
-    "title": "Torneig de futbol inclusiu",
-    "url": "https://www.santcugat.cat/activitat/torneig-de-futbol-inclusiu3"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-12-01",
-    "place": "Casa de Cultura",
-    "source": "ajuntament",
-    "start": "2026-12-01",
-    "time": "16:00",
-    "title": "Xerrada. \"Una mirada legal a la discapacitat\"",
-    "url": "https://www.santcugat.cat/activitat/xerrada-una-mirada-legal-a-la-discapacitat"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-12-01",
-    "free": true,
-    "place": "Ateneu Santcugatenc",
-    "source": "gencat",
-    "start": "2026-12-01",
-    "time": "19 h",
-    "title": "Poetes imprescindibles: Clementina Arderiu",
-    "url": ""
    },
    {
     "category": "Altres activitats",
@@ -303,6 +251,17 @@
     "time": "20:00",
     "title": "La Pua - Música de Petit Format. Guillem Jubany i German Barrera",
     "url": "https://www.santcugat.cat/activitat/la-pua-musica-de-petit-format-guillem-jubany-i-german-barrera"
+   },
+   {
+    "category": "Exposicions",
+    "end": "2027-01-10",
+    "free": false,
+    "place": "Sala Rusiñol",
+    "source": "gencat",
+    "start": "2026-12-03",
+    "time": "De dilluns a divendres: de 10 a 14 h i de 17 a 20 h Dissabtes: de 10 a 14 h Diumenges i fe",
+    "title": "Exposició \"Travels\"",
+    "url": ""
    },
    {
     "category": "Música",
@@ -907,5 +866,5 @@
    }
   ]
  },
- "fetched": "2026-12-01T10:03:22+01:00"
+ "fetched": "2026-12-02T10:21:37+01:00"
 }

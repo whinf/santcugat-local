@@ -2,6 +2,22 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-02",
+    "id": "2026-12-02-544672-moved_in",
+    "kind": "moved_in",
+    "name": "ALP GLOBAL VENTURES S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-231-08"
+   },
+   {
+    "activity": "Fabricacion de elementos de hormigon para la construccion no industrializada. fabricacion de elementos de yeso para…",
+    "capital": 3000.0,
+    "date": "2026-12-02",
+    "id": "2026-12-02-544477-new",
+    "kind": "new",
+    "name": "SAVANAH HABITAT S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-231-08"
+   },
+   {
     "date": "2026-12-01",
     "id": "2026-12-01-541879-moved_in",
     "kind": "moved_in",
@@ -2622,33 +2638,6 @@
     "kind": "new",
     "name": "NEXIO DMC S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-148-08"
-   },
-   {
-    "activity": "Intermediacion, asesoramiento, gestion y consultoria en la compra, venta, permuta, alquiler, arrendamiento ( no…",
-    "capital": 3000.0,
-    "date": "2026-08-03",
-    "id": "2026-08-03-360529-new",
-    "kind": "new",
-    "name": "AIRE 4426 S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-147-08"
-   },
-   {
-    "activity": "Por objeto principal la intermediacion en la prestacion de servicios medicos y sanitarios, en particular, de…",
-    "capital": 51000.0,
-    "date": "2026-08-03",
-    "id": "2026-08-03-360314-new",
-    "kind": "new",
-    "name": "VIDAT INSTITUTO DE INTELIGENCIA MEDICA S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-147-08"
-   },
-   {
-    "activity": "El cnae principal es el numero 4727 comercio al por menor de productos alimenticios",
-    "capital": 3000.0,
-    "date": "2026-08-03",
-    "id": "2026-08-03-360312-new",
-    "kind": "new",
-    "name": "LANOBA FOODS S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-147-08"
    }
   ],
   "known": {
@@ -3540,6 +3529,7 @@
    "B 662034": "ALELLA HILLS S.L.",
    "B 662047": "SUCCESS TECHNOLOGIES EUROPE S.L.",
    "B 662073": "MERCADIS BCN S.L.",
+   "B 662103": "ALP GLOBAL VENTURES S.L.",
    "B 662136": "NVIU S.L.",
    "B 662166": "TUCARTAGO EUROPE S.L.",
    "B 662171": "FARAM MED S.L.",
@@ -3686,12 +3676,13 @@
    "B 667356": "JML GESTION INMOBILIARIA1989 S.L.",
    "B 667362": "POOL COVER SISTEMAS S.L.",
    "B 667380": "GROUPE HMB CONSTRUCTION S.L.",
+   "B 667394": "SAVANAH HABITAT S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-01",
+  "last": "2026-12-02",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-01T10:03:22+01:00"
+ "fetched": "2026-12-02T10:21:37+01:00"
 }

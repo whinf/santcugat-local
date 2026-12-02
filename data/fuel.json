@@ -2,18 +2,6 @@
  "data": {
   "stations": [
    {
-    "address": "Avenida Via Augusta, 1",
-    "hours": "L-S: 06:00-22:00; D: 07:00-22:00",
-    "lat": "41.482722",
-    "lon": "2.050861",
-    "name": "REPSOL",
-    "prices": {
-     "diesel": 1.769,
-     "g95": 1.619
-    },
-    "town": "Sant Cugat del Vallès"
-   },
-   {
     "address": "Avinguda Via Augusta, 3",
     "hours": "L: 24H",
     "lat": "41.487889",
@@ -21,31 +9,19 @@
     "name": "ESCLATOIL",
     "prices": {
      "diesel": 1.549,
-     "g95": 1.349
+     "g95": 1.339
     },
     "town": "Sant Cugat del Vallès"
    },
    {
-    "address": "Cr C-1413, 7,7 (C-1413 km 7,75)",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.464389",
-    "lon": "2.017611",
+    "address": "Avenida Via Augusta, 1",
+    "hours": "L-S: 06:00-22:00; D: 07:00-22:00",
+    "lat": "41.482722",
+    "lon": "2.050861",
     "name": "REPSOL",
     "prices": {
      "diesel": 1.759,
-     "g95": 1.599
-    },
-    "town": "Sant Cugat del Vallès"
-   },
-   {
-    "address": "Autovia E-9 Km. 6,5",
-    "hours": "L-D: 24H",
-    "lat": "41.433500",
-    "lon": "2.078250",
-    "name": "REPSOL",
-    "prices": {
-     "diesel": 1.789,
-     "g95": 1.639
+     "g95": 1.609
     },
     "town": "Sant Cugat del Vallès"
    },
@@ -74,18 +50,6 @@
     "town": "Sant Cugat del Vallès"
    },
    {
-    "address": "Avenida Via Augusta, 137",
-    "hours": "L-D: 24H",
-    "lat": "41.487083",
-    "lon": "2.067778",
-    "name": "MEROIL",
-    "prices": {
-     "diesel": 1.549,
-     "g95": 1.349
-    },
-    "town": "Sant Cugat del Vallès"
-   },
-   {
     "address": "Avinguda Rius i Taulet, 137",
     "hours": "L-D: 24H",
     "lat": "41.477833",
@@ -98,40 +62,52 @@
     "town": "Sant Cugat del Vallès"
    },
    {
+    "address": "Cr C-1413, 7,7 (C-1413 km 7,75)",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.464389",
+    "lon": "2.017611",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.759,
+     "g95": 1.599
+    },
+    "town": "Sant Cugat del Vallès"
+   },
+   {
+    "address": "Avenida Via Augusta, 137",
+    "hours": "L-D: 24H",
+    "lat": "41.487083",
+    "lon": "2.067778",
+    "name": "MEROIL",
+    "prices": {
+     "diesel": 1.549,
+     "g95": 1.349
+    },
+    "town": "Sant Cugat del Vallès"
+   },
+   {
     "address": "Calle Cerdanya Esq Ronda Norte, Sn",
     "hours": "L-D: 24H",
     "lat": "41.479694",
     "lon": "2.068361",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.759,
-     "g95": 1.609
+     "diesel": 1.755,
+     "g95": 1.599
     },
     "town": "Sant Cugat del Vallès"
    },
    {
-    "address": "Carretera E-9 Km. 14,7",
+    "address": "Autovia E-9 Km. 6,5",
     "hours": "L-D: 24H",
-    "lat": "41.497083",
-    "lon": "2.048389",
+    "lat": "41.433500",
+    "lon": "2.078250",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.799,
-     "g95": 1.619
+     "diesel": 1.785,
+     "g95": 1.629
     },
-    "town": "Rubí"
-   },
-   {
-    "address": "Calle Comp Wagner, 21",
-    "hours": "L-D: 24H",
-    "lat": "41.470806",
-    "lon": "2.024333",
-    "name": "TAMOIL",
-    "prices": {
-     "diesel": 1.519,
-     "g95": 1.299
-    },
-    "town": "Rubí"
+    "town": "Sant Cugat del Vallès"
    },
    {
     "address": "Carretera E-9 Km. 14,9",
@@ -140,8 +116,8 @@
     "lon": "2.049278",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.799,
-     "g95": 1.609
+     "diesel": 1.795,
+     "g95": 1.599
     },
     "town": "Rubí"
    },
@@ -158,6 +134,54 @@
     "town": "Rubí"
    },
    {
+    "address": "Carretera C1413a Km. 9,7",
+    "hours": "L-D: 24H",
+    "lat": "41.480556",
+    "lon": "2.031417",
+    "name": "PETROPRIX",
+    "prices": {
+     "diesel": 1.519,
+     "g95": 1.299
+    },
+    "town": "Rubí"
+   },
+   {
+    "address": "Calle Comp Wagner, 21",
+    "hours": "L-D: 24H",
+    "lat": "41.470806",
+    "lon": "2.024333",
+    "name": "TAMOIL",
+    "prices": {
+     "diesel": 1.519,
+     "g95": 1.299
+    },
+    "town": "Rubí"
+   },
+   {
+    "address": "Av.Electricidad,Esq.Chaplin C.Vallhonrat",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.474000",
+    "lon": "2.035111",
+    "name": "JULIA-OIL",
+    "prices": {
+     "diesel": 1.739,
+     "g95": 1.569
+    },
+    "town": "Rubí"
+   },
+   {
+    "address": "Carretera Rubi a Sant Cugat Bp-1503 Km. 18,4",
+    "hours": "L-D: 24H",
+    "lat": "41.484917",
+    "lon": "2.042083",
+    "name": "JULIA-OIL",
+    "prices": {
+     "diesel": 1.679,
+     "g95": 1.419
+    },
+    "town": "Rubí"
+   },
+   {
     "address": "Carretera C1413a Km. 9,4",
     "hours": "L-D: 24H",
     "lat": "41.478528",
@@ -166,6 +190,18 @@
     "prices": {
      "diesel": 1.549,
      "g95": 1.349
+    },
+    "town": "Rubí"
+   },
+   {
+    "address": "Carretera C-1413 Km. 9,8",
+    "hours": "L-D: 05:00-23:00",
+    "lat": "41.481222",
+    "lon": "2.030833",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.755,
+     "g95": 1.589
     },
     "town": "Rubí"
    },
@@ -182,50 +218,26 @@
     "town": "Rubí"
    },
    {
-    "address": "Av.Electricidad,Esq.Chaplin C.Vallhonrat",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.474000",
-    "lon": "2.035111",
-    "name": "JULIA-OIL",
-    "prices": {
-     "diesel": 1.759,
-     "g95": 1.599
-    },
-    "town": "Rubí"
-   },
-   {
-    "address": "Carretera Rubi a Sant Cugat Bp-1503 Km. 18,4",
+    "address": "Avenida Cova Solera, 20",
     "hours": "L-D: 24H",
-    "lat": "41.484917",
-    "lon": "2.042083",
-    "name": "JULIA-OIL",
+    "lat": "41.483167",
+    "lon": "2.023583",
+    "name": "PUNTA SOLERA",
     "prices": {
-     "diesel": 1.689,
-     "g95": 1.429
+     "diesel": 1.569,
+     "g95": 1.349
     },
     "town": "Rubí"
    },
    {
-    "address": "Carretera C-1413 Km. 9,8",
-    "hours": "L-D: 05:00-23:00",
-    "lat": "41.481222",
-    "lon": "2.030833",
+    "address": "Carretera E-9 Km. 14,7",
+    "hours": "L-D: 24H",
+    "lat": "41.497083",
+    "lon": "2.048389",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.755,
+     "diesel": 1.795,
      "g95": 1.599
-    },
-    "town": "Rubí"
-   },
-   {
-    "address": "Carretera C1413a Km. 9,7",
-    "hours": "L-D: 24H",
-    "lat": "41.480556",
-    "lon": "2.031417",
-    "name": "PETROPRIX",
-    "prices": {
-     "diesel": 1.519,
-     "g95": 1.299
     },
     "town": "Rubí"
    },
@@ -242,63 +254,15 @@
     "town": "Rubí"
    },
    {
-    "address": "Avenida Cova Solera, 20",
-    "hours": "L-D: 24H",
-    "lat": "41.483167",
-    "lon": "2.023583",
-    "name": "PUNTA SOLERA",
-    "prices": {
-     "diesel": 1.569,
-     "g95": 1.349
-    },
-    "town": "Rubí"
-   },
-   {
     "address": "Carretera C1413a Km. 8,6",
     "hours": "L: 24H",
     "lat": "41.469500",
     "lon": "2.029667",
     "name": "PETROMIRALLES",
     "prices": {
-     "diesel": 1.609
+     "diesel": 1.509
     },
     "town": "Rubí"
-   },
-   {
-    "address": "Avenida Can Fatjó dels Aurons, Sn",
-    "hours": "L-D: 24H",
-    "lat": "41.489167",
-    "lon": "2.084000",
-    "name": "PETROPRIX",
-    "prices": {
-     "diesel": 1.499,
-     "g95": 1.299
-    },
-    "town": "Cerdanyola del Vallès"
-   },
-   {
-    "address": "Calle Santa Rosa, 49",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.485306",
-    "lon": "2.131139",
-    "name": "MOEVE",
-    "prices": {
-     "diesel": 1.779,
-     "g95": 1.569
-    },
-    "town": "Cerdanyola del Vallès"
-   },
-   {
-    "address": "Ronda Cerdanyola, S/N",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.489194",
-    "lon": "2.151500",
-    "name": "MOEVE",
-    "prices": {
-     "diesel": 1.769,
-     "g95": 1.579
-    },
-    "town": "Cerdanyola del Vallès"
    },
    {
     "address": "Autopista Ap-7 (MRG.DCHO.) Km. 151",
@@ -325,14 +289,38 @@
     "town": "Cerdanyola del Vallès"
    },
    {
-    "address": "Calle Bosc Tancat, S/N",
-    "hours": "L-D: 24H",
-    "lat": "41.499722",
-    "lon": "2.135250",
-    "name": "NUROIL",
+    "address": "Calle Santa Rosa, 49",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.485306",
+    "lon": "2.131139",
+    "name": "MOEVE",
     "prices": {
-     "diesel": 1.539,
-     "g95": 1.299
+     "diesel": 1.769,
+     "g95": 1.569
+    },
+    "town": "Cerdanyola del Vallès"
+   },
+   {
+    "address": "Calle Can Jeroni Marti/Ctra Sabadell, 197,5",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.508583",
+    "lon": "2.090472",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.755,
+     "g95": 1.605
+    },
+    "town": "Cerdanyola del Vallès"
+   },
+   {
+    "address": "Ronda Cerdanyola, S/N",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.489194",
+    "lon": "2.151500",
+    "name": "MOEVE",
+    "prices": {
+     "diesel": 1.769,
+     "g95": 1.559
     },
     "town": "Cerdanyola del Vallès"
    },
@@ -349,14 +337,14 @@
     "town": "Cerdanyola del Vallès"
    },
    {
-    "address": "Calle Can Jeroni Marti/Ctra Sabadell, 197,5",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.508583",
-    "lon": "2.090472",
-    "name": "REPSOL",
+    "address": "Calle Bosc Tancat, S/N",
+    "hours": "L-D: 24H",
+    "lat": "41.499722",
+    "lon": "2.135250",
+    "name": "NUROIL",
     "prices": {
-     "diesel": 1.759,
-     "g95": 1.605
+     "diesel": 1.539,
+     "g95": 1.299
     },
     "town": "Cerdanyola del Vallès"
    },
@@ -368,7 +356,19 @@
     "name": "ESCLATOIL",
     "prices": {
      "diesel": 1.509,
-     "g95": 1.229
+     "g95": 1.239
+    },
+    "town": "Cerdanyola del Vallès"
+   },
+   {
+    "address": "Avenida Can Fatjó dels Aurons, Sn",
+    "hours": "L-D: 24H",
+    "lat": "41.489167",
+    "lon": "2.084000",
+    "name": "PETROPRIX",
+    "prices": {
+     "diesel": 1.499,
+     "g95": 1.299
     },
     "town": "Cerdanyola del Vallès"
    },
@@ -415,8 +415,8 @@
     "lon": "2.085111",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.769,
-     "g95": 1.615
+     "diesel": 1.765,
+     "g95": 1.605
     },
     "town": "Sant Quirze del Vallès"
    },
@@ -433,7 +433,7 @@
     "town": "Sant Quirze del Vallès"
    }
   ],
-  "updated": "01/12/2026 10:07:05"
+  "updated": "02/12/2026 10:26:25"
  },
- "fetched": "2026-12-01T10:03:22+01:00"
+ "fetched": "2026-12-02T10:21:37+01:00"
 }

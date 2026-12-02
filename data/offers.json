@@ -1,6 +1,32 @@
 {
  "data": [
   {
+   "company": "CORPORACIÓN RADIO TELEVISIÓN ESPAÑOLA, S.A.",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-02",
+   "hours": "Jornada completa",
+   "salary": [
+    2290,
+    2290
+   ],
+   "title": "Diseñador/a gráfico",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330031"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    1571,
+    1571
+   ],
+   "title": "Auxiliar administratiu/va comercial_33712",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633712"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -403,19 +429,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631382"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1400,
-    1400
-   ],
-   "title": "Empleat/ada administratiu/iva amb tasques d'atenció al públic",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631270"
-  },
-  {
    "company": "CRIT INTERIM ESPAÑA ETT,SL",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-10-29",
@@ -602,17 +615,16 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326175"
   },
   {
-   "company": "Animua, S.A.",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-02",
-   "hours": "Jornada completa",
+   "company": "COROCULAR, SLP",
+   "contract": "Contracte laboral temporal (5 mesos)",
+   "date": "2026-12-02",
+   "hours": "Jornada parcial (20 hores - jornada setmanal)",
    "salary": [
-    1800,
-    2000
+    1300
    ],
-   "title": "Cocinero/a – restaurante hotel el sant cugat",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326067"
+   "title": "Òptic/a optometrista en substitució per a clínica oftalmològica · substitució · 20–30 h/setmana",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330042"
   },
   {
    "company": "GROWING UP HR SL",
@@ -1234,6 +1246,31 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629209"
   },
   {
+   "company": "LA PANERA DEL PA SLU",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada parcial (12 hores - jornada setmanal)",
+   "salary": [
+    500
+   ],
+   "title": "Dependiente/a cerdanyola fin de semana",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329958"
+  },
+  {
+   "company": "UTE 90Fundació Mercé Fontanilles-Fundació Resilis",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1800
+   ],
+   "title": "Integrador/a social",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330001"
+  },
+  {
    "company": "EMPRESA DE MANTENIMENT",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-30",
@@ -1362,19 +1399,6 @@
    "title": "Empleat/ada de la llar (ref. 32445)",
    "town": "CERDANYOLA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329240"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-17",
-   "hours": "Jornada completa",
-   "salary": [
-    1221,
-    1221
-   ],
-   "title": "Atenció al client",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632359"
   },
   {
    "company": "Personal",
@@ -1605,6 +1629,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326428"
   },
   {
+   "company": "Instal.lacions Fogasel, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-02",
+   "hours": "Jornada completa",
+   "salary": [
+    2141,
+    2141
+   ],
+   "title": "Responsable de oficina técnica",
+   "town": "SANT QUIRZE DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330064"
+  },
+  {
    "company": "Empresa de comercio al por mayor",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -1693,5 +1730,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326339"
   }
  ],
- "fetched": "2026-12-01T10:03:22+01:00"
+ "fetched": "2026-12-02T10:21:37+01:00"
 }
