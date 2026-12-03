@@ -7,7 +7,7 @@
     "published": "2026-09-25",
     "short": false,
     "title": "Ple Municipal Setembre",
-    "views": 1311
+    "views": 1312
    },
    {
     "channel": "teatre-auditori",
@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1243
+    "views": 1247
    },
    {
     "channel": "ajuntament",
@@ -23,7 +23,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 931
+    "views": 932
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 642
+    "views": 653
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-10-31",
     "short": false,
     "title": "Audiència pública del ple d'octubre de 2026",
-    "views": 422
+    "views": 423
    },
    {
     "channel": "teatre-auditori",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 361
+    "views": 364
    },
    {
     "channel": "ajuntament",
@@ -63,7 +63,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 240
+    "views": 249
    },
    {
     "channel": "ajuntament",
@@ -82,19 +82,19 @@
     "views": 157
    },
    {
-    "channel": "car",
-    "id": "2Nqg9-zoLS0",
-    "published": "2026-02-05",
-    "short": true,
-    "title": "5 de febrero de 2026",
-    "views": 82
-   },
-   {
     "channel": "ajuntament",
     "id": "UciEa74sHLs",
     "published": "2026-10-05",
     "short": false,
     "title": "Transformació Operativa de l'Administració",
+    "views": 83
+   },
+   {
+    "channel": "car",
+    "id": "2Nqg9-zoLS0",
+    "published": "2026-02-05",
+    "short": true,
+    "title": "5 de febrero de 2026",
     "views": 82
    },
    {
@@ -143,7 +143,7 @@
     "published": "2026-11-17",
     "short": false,
     "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
-    "views": 48
+    "views": 49
    },
    {
     "channel": "car",
@@ -235,6 +235,14 @@
    },
    {
     "channel": "cugat-media",
+    "id": "Unoi2481s8Q",
+    "published": "2026-12-02",
+    "short": false,
+    "title": "Les notícies del 2 de desembre",
+    "views": 29
+   },
+   {
+    "channel": "cugat-media",
     "id": "xLDtJbPfUZc",
     "published": "2026-11-25",
     "short": false,
@@ -263,7 +271,7 @@
     "published": "2026-11-16",
     "short": false,
     "title": "El Tech Spirit BIVA reuneix a Sant Cugat més de 250 professionals del sector tecnològic i innovador",
-    "views": 26
+    "views": 27
    },
    {
     "channel": "car",
@@ -282,6 +290,14 @@
     "views": 24
    },
    {
+    "channel": "cugat-media",
+    "id": "iPOwPhKmUKY",
+    "published": "2026-12-01",
+    "short": false,
+    "title": "Les notícies de l'1 de desembre",
+    "views": 23
+   },
+   {
     "channel": "car",
     "id": "JwCee6WLQbQ",
     "published": "2026-01-28",
@@ -291,11 +307,27 @@
    },
    {
     "channel": "cugat-media",
-    "id": "iPOwPhKmUKY",
+    "id": "IvY3SG39L0g",
     "published": "2026-12-01",
     "short": false,
-    "title": "Les notícies de l'1 de desembre",
-    "views": 22
+    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
+    "views": 19
+   },
+   {
+    "channel": "cugat-media",
+    "id": "orKBW-G_nEM",
+    "published": "2026-12-03",
+    "short": false,
+    "title": "Les notícies del 3 de desembre",
+    "views": 19
+   },
+   {
+    "channel": "ajuntament",
+    "id": "zhbM_t68teA",
+    "published": "2026-11-27",
+    "short": false,
+    "title": "Sant Cugat del Vallès",
+    "views": 19
    },
    {
     "channel": "ajuntament",
@@ -320,30 +352,6 @@
     "short": false,
     "title": "Les notícies del 30 de novembre",
     "views": 16
-   },
-   {
-    "channel": "ajuntament",
-    "id": "zhbM_t68teA",
-    "published": "2026-11-27",
-    "short": false,
-    "title": "Sant Cugat del Vallès",
-    "views": 15
-   },
-   {
-    "channel": "cugat-media",
-    "id": "Unoi2481s8Q",
-    "published": "2026-12-02",
-    "short": false,
-    "title": "Les notícies del 2 de desembre",
-    "views": 13
-   },
-   {
-    "channel": "cugat-media",
-    "id": "IvY3SG39L0g",
-    "published": "2026-12-01",
-    "short": false,
-    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
-    "views": 9
    },
    {
     "channel": "cugat-media",
@@ -384,16 +392,8 @@
     "short": true,
     "title": "Què podem fer com a societat per combatre les violències masclistes?",
     "views": 4
-   },
-   {
-    "channel": "cugat-media",
-    "id": "fV1bb_eug5w",
-    "published": "2026-11-22",
-    "short": true,
-    "title": "El vi català: entre la tradició i els nous hàbits de consum",
-    "views": 1
    }
   ]
  },
- "fetched": "2026-12-02T10:21:37+01:00"
+ "fetched": "2026-12-03T14:47:20+01:00"
 }

@@ -124,86 +124,6 @@
    },
    {
     "category": "Altres activitats",
-    "end": "2026-12-02",
-    "place": "Jardins de Sant Francesc",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "11:15",
-    "title": "Taitxí per a adults als parcs. Jardins de Sant Francesc",
-    "url": "https://www.santcugat.cat/activitat/taitxi-per-adults-als-parcs-jardins-de-sant-francesc1"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-02",
-    "place": "Museu del Monestir",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "17:00",
-    "title": "Inauguració de l'exposició tèxtil del projecte Fem un Museu. \"Girem que gira. Gireu?\"",
-    "url": "https://www.santcugat.cat/activitat/inauguracio-de-lexposicio-textil-del-projecte-fem-un-museu-girem-que-gira-gireu"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-12-02",
-    "place": "Casa de Cultura",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "17:00",
-    "title": "Xerrada. \"Treball amb suport\"",
-    "url": "https://www.santcugat.cat/activitat/xerrada-treball-amb-suport"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-12-02",
-    "place": "Xalet Negre",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "18:00",
-    "title": "Conferència. \"Guimerà, un clàssic desclassificat?\"",
-    "url": "https://www.santcugat.cat/activitat/conferencia-guimera-un-classic-desclassificat"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-12-02",
-    "place": "Arxiu Nacional de Catalunya",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "18:00",
-    "title": "Conferència. \"Periodisme, esport i cultura\"",
-    "url": "https://www.santcugat.cat/activitat/conferencia-periodisme-esport-i-cultura"
-   },
-   {
-    "category": "Rutes i visites",
-    "end": "2026-12-02",
-    "place": "Museu del Monestir",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "18:00",
-    "title": "Recorreguts acompanyats, a càrrec de Carla Jaria",
-    "url": "https://www.santcugat.cat/activitat/recorreguts-acompanyats-a-carrec-de-carla-jaria"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-02",
-    "place": "Cafè Auditori",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "18:30",
-    "title": "Celebració del Dia Internacional del Voluntariat 2026",
-    "url": "https://www.santcugat.cat/activitat/celebracio-del-dia-internacional-del-voluntariat-2026"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-12-02",
-    "place": "Museu del Monestir",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "19:00",
-    "title": "2es Jornades de Patrimoni Sonor. \"L'origen i el significat de les nadales populars\"",
-    "url": "https://www.santcugat.cat/activitat/2es-jornades-de-patrimoni-sonor-lorigen-i-el-significat-de-les-nadales-populars"
-   },
-   {
-    "category": "Altres activitats",
     "end": "2026-12-03",
     "place": "Plaça de la Vila",
     "source": "ajuntament",
@@ -866,5 +786,5 @@
    }
   ]
  },
- "fetched": "2026-12-02T10:21:37+01:00"
+ "fetched": "2026-12-03T14:47:20+01:00"
 }

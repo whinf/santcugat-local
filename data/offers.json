@@ -1,6 +1,71 @@
 {
  "data": [
   {
+   "company": "COOPERATIVA DOBLE VIA SCCL",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-03",
+   "hours": "Jornada parcial matí (1 hores - jornada diaria)",
+   "salary": [
+    150,
+    250
+   ],
+   "title": "Monitor/monitora a sant cugat del vallès)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330119"
+  },
+  {
+   "company": "360RECURSOS HUMANOS ETT SL",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    1700,
+    1800
+   ],
+   "title": "Auxiliar control de accesos (h/m)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330148"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    1857,
+    1857
+   ],
+   "title": "Tècnic/a superior en publicitat i relacions públiques_33720",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633720"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    1857,
+    1857
+   ],
+   "title": "Auxiliar administratiu/va de formació i desenvolupament_33723",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633723"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    2714,
+    2714
+   ],
+   "title": "Tècnic/a en organització i administració d'empreses_33716",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633716"
+  },
+  {
    "company": "CORPORACIÓN RADIO TELEVISIÓN ESPAÑOLA, S.A.",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-02",
@@ -12,6 +77,32 @@
    "title": "Diseñador/a gráfico",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330031"
+  },
+  {
+   "company": "Clece FS, S.A.",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-02",
+   "hours": "Jornada completa",
+   "salary": [
+    1200,
+    1200
+   ],
+   "title": "Operario/a limpieza especialista. sant cugat del vallès",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330109"
+  },
+  {
+   "company": "Corporación RTVE",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-12-02",
+   "hours": "Jornada completa",
+   "salary": [
+    1818,
+    1818
+   ],
+   "title": "Técnico/a informático/a",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330084"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -180,19 +271,6 @@
    "title": "Monitors/ores d'educació i temps lliure_32933",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632933"
-  },
-  {
-   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-11-23",
-   "hours": "Jornada parcial tarda (25 hores - jornada setmanal)",
-   "salary": [
-    1000,
-    1200
-   ],
-   "title": "Teleoperadores/as (campaña navidad)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329338"
   },
   {
    "company": "iGuzzini",
@@ -602,17 +680,68 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326280"
   },
   {
-   "company": "COOPERATIVA DOBLE VIA SCCL",
-   "contract": "Contracte laboral temporal (3 mesos)",
-   "date": "2026-10-05",
+   "company": "DINAT2006",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-03",
    "hours": "Jornada completa",
    "salary": [
-    2000,
-    2000
+    1500,
+    1600
    ],
-   "title": "Tècnic/a de relacions laborals",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326175"
+   "title": "Auxiliar técnico/a / responsable del área de expediciones (se valora con certificado de discapacidad igual o superior al 33%)",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330143"
+  },
+  {
+   "company": "HU-LIFT, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    1798
+   ],
+   "title": "Administrativo/a de logística y almacén",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330150"
+  },
+  {
+   "company": "DINAT2006",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    1700,
+    1900
+   ],
+   "title": "Chófer / conductor/a de camión rígido (carné c + cap) – valorable discapacidad",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330146"
+  },
+  {
+   "company": "DINAT2006",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    1221,
+    1500
+   ],
+   "title": "Operarios/as de producción y manipulado (con certificado de discapacidad igual o mayor al 33%)",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330149"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    1857,
+    1857
+   ],
+   "title": "Infermer/a per residència",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633989"
   },
   {
    "company": "COROCULAR, SLP",
@@ -728,18 +857,6 @@
    "title": "Tècnic/a en prevenció i control de plagues",
    "town": "RUBÍ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632536"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-23",
-   "hours": "Jornada completa",
-   "salary": [
-    1500
-   ],
-   "title": "Administratiu/va amb 3 anys d'experiència",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632552"
   },
   {
    "company": "360RECURSOS HUMANOS ETT SL",
@@ -1388,19 +1505,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632623"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (3 mesos)",
-   "date": "2026-11-19",
-   "hours": "Jornada parcial matí (9 hores - jornada setmanal)",
-   "salary": [
-    282,
-    282
-   ],
-   "title": "Empleat/ada de la llar (ref. 32445)",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329240"
-  },
-  {
    "company": "Personal",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-13",
@@ -1531,19 +1635,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327703"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-27",
-   "hours": "Jornada completa",
-   "salary": [
-    1978,
-    1979
-   ],
-   "title": "Tècnic/a en electrònica industrial",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631069"
-  },
-  {
    "company": "ANAYET MUNDUS SL",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-10-21",
@@ -1642,6 +1733,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330064"
   },
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-02",
+   "hours": "Jornada completa",
+   "salary": [
+    1496,
+    1604
+   ],
+   "title": "Mosso/a especialista - 33819",
+   "town": "SANT QUIRZE DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633819"
+  },
+  {
    "company": "Empresa de comercio al por mayor",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -1730,5 +1834,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326339"
   }
  ],
- "fetched": "2026-12-02T10:21:37+01:00"
+ "fetched": "2026-12-03T14:47:20+01:00"
 }

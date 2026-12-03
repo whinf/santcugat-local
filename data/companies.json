@@ -2,6 +2,24 @@
  "data": {
   "events": [
    {
+    "activity": "La intermediacion comercial, representacion, promocion , comercializacion y gestion de ventas de productos textiles…",
+    "capital": 35000.0,
+    "date": "2026-12-03",
+    "id": "2026-12-03-546986-new",
+    "kind": "new",
+    "name": "LAIZAGAS FAMILY S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-232-08"
+   },
+   {
+    "activity": "Ejercicio en comun de la actividad profesional medica, correspondiento tanto la medicina general (cnae 8621) como la…",
+    "capital": 3000.0,
+    "date": "2026-12-03",
+    "id": "2026-12-03-546881-new",
+    "kind": "new",
+    "name": "IBEL THORACIC BARCELONA S.L.P.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-232-08"
+   },
+   {
     "date": "2026-12-02",
     "id": "2026-12-02-544672-moved_in",
     "kind": "moved_in",
@@ -2605,39 +2623,6 @@
     "kind": "new",
     "name": "KIBAN ENGINEERING S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "date": "2026-08-04",
-    "id": "2026-08-04-362333-moved_out",
-    "kind": "moved_out",
-    "name": "DIAVLO COLLECTIVE S.L.",
-    "town": "RUBI",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-148-08"
-   },
-   {
-    "date": "2026-08-04",
-    "id": "2026-08-04-362264-moved_in",
-    "kind": "moved_in",
-    "name": "EXCAVACIONES MOLLET SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-148-08"
-   },
-   {
-    "activity": "Otra educacion n",
-    "capital": 3000.0,
-    "date": "2026-08-04",
-    "id": "2026-08-04-362098-new",
-    "kind": "new",
-    "name": "CALDER APEX S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-148-08"
-   },
-   {
-    "activity": "Actividades de las agencias de viajes",
-    "capital": 3000.0,
-    "date": "2026-08-04",
-    "id": "2026-08-04-362093-new",
-    "kind": "new",
-    "name": "NEXIO DMC S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-148-08"
    }
   ],
   "known": {
@@ -3677,12 +3662,14 @@
    "B 667362": "POOL COVER SISTEMAS S.L.",
    "B 667380": "GROUPE HMB CONSTRUCTION S.L.",
    "B 667394": "SAVANAH HABITAT S.L.",
+   "B 667541": "LAIZAGAS FAMILY S.L.",
+   "B 667585": "IBEL THORACIC BARCELONA S.L.P.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-02",
+  "last": "2026-12-03",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-02T10:21:37+01:00"
+ "fetched": "2026-12-03T14:47:20+01:00"
 }
