@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1249
+    "views": 1251
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 368
+    "views": 372
    },
    {
     "channel": "cugat-media",
@@ -55,7 +55,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 254
+    "views": 265
    },
    {
     "channel": "ajuntament",
@@ -131,19 +131,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "_YLKSGBUCvA",
+    "published": "2026-11-17",
+    "short": false,
+    "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
+    "views": 52
+   },
+   {
+    "channel": "ajuntament",
     "id": "G9tSk0xRwTo",
     "published": "2026-09-24",
     "short": true,
     "title": "I tu, vols projectar el teu futur al Talent Day?",
     "views": 51
-   },
-   {
-    "channel": "ajuntament",
-    "id": "_YLKSGBUCvA",
-    "published": "2026-11-17",
-    "short": false,
-    "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
-    "views": 50
    },
    {
     "channel": "car",
@@ -251,19 +251,19 @@
    },
    {
     "channel": "cugat-media",
+    "id": "orKBW-G_nEM",
+    "published": "2026-12-03",
+    "short": false,
+    "title": "Les notícies del 3 de desembre",
+    "views": 29
+   },
+   {
+    "channel": "cugat-media",
     "id": "xLDtJbPfUZc",
     "published": "2026-11-25",
     "short": false,
     "title": "Les notícies del 25 de novembre",
     "views": 29
-   },
-   {
-    "channel": "cugat-media",
-    "id": "orKBW-G_nEM",
-    "published": "2026-12-03",
-    "short": false,
-    "title": "Les notícies del 3 de desembre",
-    "views": 28
    },
    {
     "channel": "ajuntament",
@@ -355,14 +355,6 @@
    },
    {
     "channel": "cugat-media",
-    "id": "-qMoQ2o4bAE",
-    "published": "2026-11-25",
-    "short": true,
-    "title": "El dret a l'habitatge com a condició d'una vida digna per a les dones",
-    "views": 8
-   },
-   {
-    "channel": "cugat-media",
     "id": "wgyy-690pVU",
     "published": "2026-11-26",
     "short": false,
@@ -371,11 +363,27 @@
    },
    {
     "channel": "cugat-media",
-    "id": "NxHT8n-9wTw",
+    "id": "-qMoQ2o4bAE",
     "published": "2026-11-25",
     "short": true,
-    "title": "Què podem fer com a societat per combatre les violències masclistes?",
+    "title": "El dret a l'habitatge com a condició d'una vida digna per a les dones",
     "views": 6
+   },
+   {
+    "channel": "cugat-media",
+    "id": "2td7pQtSh-E",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "L'agenda del cap de setmana",
+    "views": 5
+   },
+   {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 5
    },
    {
     "channel": "cugat-media",
@@ -387,13 +395,13 @@
    },
    {
     "channel": "cugat-media",
-    "id": "2td7pQtSh-E",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "L'agenda del cap de setmana",
-    "views": 0
+    "id": "NxHT8n-9wTw",
+    "published": "2026-11-25",
+    "short": true,
+    "title": "Què podem fer com a societat per combatre les violències masclistes?",
+    "views": 4
    }
   ]
  },
- "fetched": "2026-12-04T09:46:19+01:00"
+ "fetched": "2026-12-04T20:52:05+01:00"
 }

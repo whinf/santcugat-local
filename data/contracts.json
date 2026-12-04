@@ -1,6 +1,75 @@
 {
  "data": [
   {
+   "amount": 15905.0,
+   "date": "2026-12-03",
+   "deadline": "2026-10-09T14:00",
+   "id": "38590493/7484/2026",
+   "lots": 0,
+   "organ": "SPM Promocions Municipals de Sant Cugat del Vallès, SA (PROMUSA)",
+   "phase": "Formalització",
+   "title": "Servei de manteniment control d’accés i tiqueting aparcament monestir del c. vallès número 13 de sant cugat del vallès",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/636534c3-b5e7-4358-af75-0711e9fbf486/300960095",
+   "winners": [
+    "MAQUINARIA ESTACIONAMIENTOS Y PARKIMETROS SL"
+   ]
+  },
+  {
+   "amount": 82609.73,
+   "date": "2026-12-03",
+   "deadline": "2026-09-21T12:00",
+   "id": "3045974/5576/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Obres del Projecte bàsic i executiu de la restauració dels paraments i de la coberta de la Capella de Sant Benet, annexa a la Sala capitular del Monestir de sant Cugat del Vallès",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5bc5deec-b941-4e7d-91b8-07d63c6b67db/300960047",
+   "winners": []
+  },
+  {
+   "amount": 53543.2,
+   "date": "2026-12-03",
+   "deadline": "2026-10-19T12:00",
+   "id": "3045974/19544/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Adjudicació",
+   "title": "Obres per a l'arranjament del camí de Sant Cugat a Sabadell fins al Centre d'Alt Rendiment Esportiu",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/638a7bc0-2051-4005-bb67-9c2fb58c8183/300960565",
+   "winners": [
+    "obras y reformas Helix SL."
+   ]
+  },
+  {
+   "amount": 26329.47,
+   "date": "2026-12-03",
+   "deadline": "2026-10-13T12:00",
+   "id": "3045974/15351/2026",
+   "lots": 3,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament d'equips de protecció individual (Lot 1), d'equips de protecció individual contra el foc (Lot 2) i cremes de protecció solar i repel·lents d'insectes (Lot 3) per al personal municipal",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3100bc8d-0b1f-4b6b-810a-a452be864332/300960257",
+   "winners": []
+  },
+  {
+   "amount": 40000.0,
+   "date": "2026-12-03",
+   "deadline": "2026-12-11T14:00",
+   "id": "232204/2026/15",
+   "lots": 0,
+   "organ": "Centre d'Alt Rendiment Esportiu (CAR)",
+   "phase": "Anunci de licitació",
+   "title": "Contracte de subministrament d'una cabina d'emmagatzematge totalment flash per la infraestructura de virtualització per al Centre d'Alt Rendiment (CAR)",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7448d52f-c6ed-46a1-a815-214cd6d2cd01/300958900",
+   "winners": []
+  },
+  {
    "amount": 117209.52,
    "date": "2026-12-02",
    "deadline": "2026-09-30T12:00",
@@ -109,19 +178,6 @@
    "title": "Servei d' atenció als usuaris i suport tècnic del Museu i l'Oficina de Turisme de Sant Cugat del Vallès.",
    "type": "Contracte de serveis especials (annex IV)",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/f9c271e3-68a3-49c1-bd10-d3628b68d157/300897479",
-   "winners": []
-  },
-  {
-   "amount": 26329.47,
-   "date": "2026-11-30",
-   "deadline": "2026-10-13T12:00",
-   "id": "3045974/15351/2026",
-   "lots": 3,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament d'equips de protecció individual (Lot 1), d'equips de protecció individual contra el foc (Lot 2) i cremes de protecció solar i repel·lents d'insectes (Lot 3) per al personal municipal",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3100bc8d-0b1f-4b6b-810a-a452be864332/300954225",
    "winners": []
   },
   {
@@ -352,19 +408,6 @@
    "winners": []
   },
   {
-   "amount": 82609.73,
-   "date": "2026-11-19",
-   "deadline": "2026-09-21T12:00",
-   "id": "3045974/5576/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Obres del Projecte bàsic i executiu de la restauració dels paraments i de la coberta de la Capella de Sant Benet, annexa a la Sala capitular del Monestir de sant Cugat del Vallès",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5bc5deec-b941-4e7d-91b8-07d63c6b67db/300944764",
-   "winners": []
-  },
-  {
    "amount": 417388.91,
    "date": "2026-11-19",
    "deadline": "2026-07-31T12:20",
@@ -577,21 +620,6 @@
    "type": "Subministraments",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/ef6632d5-5c78-49e8-9648-4bdebc220757/300932317",
    "winners": []
-  },
-  {
-   "amount": 15905.0,
-   "date": "2026-11-11",
-   "deadline": "2026-10-09T14:00",
-   "id": "38590493/7484/2026",
-   "lots": 0,
-   "organ": "SPM Promocions Municipals de Sant Cugat del Vallès, SA (PROMUSA)",
-   "phase": "Adjudicació",
-   "title": "Servei de manteniment control d’accés i tiqueting aparcament monestir del c. vallès número 13 de sant cugat del vallès",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/636534c3-b5e7-4358-af75-0711e9fbf486/300936331",
-   "winners": [
-    "MAQUINARIA ESTACIONAMIENTOS Y PARKIMETROS SL"
-   ]
   },
   {
    "amount": 153300.0,
@@ -1435,19 +1463,6 @@
    "title": "Serveis professionals de fotoperiodisme per a la cobertura informativa i corporativa de l’epel cugat.cat",
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/793b2c7b-5990-4463-821e-210f8e4f7485/300899122",
-   "winners": []
-  },
-  {
-   "amount": 56361.26,
-   "date": "2026-10-02",
-   "deadline": "2026-10-19T12:00",
-   "id": "3045974/19544/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Obres per a l'arranjament del camí de Sant Cugat a Sabadell fins al Centre d'Alt Rendiment Esportiu",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/638a7bc0-2051-4005-bb67-9c2fb58c8183/300899055",
    "winners": []
   },
   {
@@ -5278,5 +5293,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-04T09:46:19+01:00"
+ "fetched": "2026-12-04T20:52:05+01:00"
 }
