@@ -2,6 +2,38 @@
  "data": {
   "events": [
    {
+    "activity": "La promocion de terrenos y naves industriales en el marco de la actividad inmobiliaria general que constituye el…",
+    "capital": 565000.0,
+    "date": "2026-12-04",
+    "id": "2026-12-04-550204-new",
+    "kind": "new",
+    "name": "VALLES LOGISTICS BUSINESS PARK S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-08"
+   },
+   {
+    "date": "2026-12-04",
+    "id": "2026-12-04-550181-moved_in",
+    "kind": "moved_in",
+    "name": "PRIMERO GOLD CLUB ENTERTAINMENT S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-08"
+   },
+   {
+    "date": "2026-12-04",
+    "id": "2026-12-04-549969-moved_in",
+    "kind": "moved_in",
+    "name": "TALENT REVOLUTION SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-08"
+   },
+   {
+    "activity": "Actividades de las agencias de publicidad",
+    "capital": 3010.0,
+    "date": "2026-12-04",
+    "id": "2026-12-04-549839-new",
+    "kind": "new",
+    "name": "ZOBIR COMUNICACIONES S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-08"
+   },
+   {
     "activity": "La intermediacion comercial, representacion, promocion , comercializacion y gestion de ventas de productos textiles…",
     "capital": 35000.0,
     "date": "2026-12-03",
@@ -2490,139 +2522,6 @@
     "kind": "new",
     "name": "MENADAS S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-150-08"
-   },
-   {
-    "activity": "La gestion de activos inmobiliarios e mobiliarios, incluyendo la adquisicion, tenencia y administracion de cualquier…",
-    "capital": 3000.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364629-new",
-    "kind": "new",
-    "name": "CEFAPLANET S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364556-new",
-    "kind": "new",
-    "name": "ALTITUD CONTINUA A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364555-new",
-    "kind": "new",
-    "name": "WAITING FOR THE MOMENT A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364554-new",
-    "kind": "new",
-    "name": "TU TIERRA Y LA MIA A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364553-new",
-    "kind": "new",
-    "name": "SWIMMING IN THE SMOKE A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364552-new",
-    "kind": "new",
-    "name": "HIT THE FLOOR A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364551-new",
-    "kind": "new",
-    "name": "NOVEDADES OBJETIVAS A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364550-new",
-    "kind": "new",
-    "name": "MOCKINBIRD DESARROLLOS A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364549-new",
-    "kind": "new",
-    "name": "PETRICOR DEL NORTE A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364548-new",
-    "kind": "new",
-    "name": "NORTHERN INNOVATION A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Actividad economica auxiliar desarrollada por sus miembros, consistente en el desarrollo de proyectos de…",
-    "capital": 100.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364547-new",
-    "kind": "new",
-    "name": "VOTO DEMOSCOPICO A.I.E.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "La construccion completa de edificios residenciales y no residenciales, reparacion y conservacion de edificaciones",
-    "capital": 3000.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364479-new",
-    "kind": "new",
-    "name": "LOS COMPANEROS DE LA RENOVACION S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "date": "2026-08-05",
-    "id": "2026-08-05-364372-moved_in",
-    "kind": "moved_in",
-    "name": "PUNT SANT CUGAT S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "Iseño, desarrollo, explotacion y comercializacion de aplicaciones y plataformas de software, incluidas soluciones…",
-    "capital": 3000.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364358-new",
-    "kind": "new",
-    "name": "GOODSTAFF TALENT S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
-   },
-   {
-    "activity": "La adquisicion, suscripcion, tenencia, administracion, gestion y enajenacion, por cuenta propia, de acciones,…",
-    "capital": 3000.0,
-    "date": "2026-08-05",
-    "id": "2026-08-05-364289-new",
-    "kind": "new",
-    "name": "KIBAN ENGINEERING S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-149-08"
    }
   ],
   "known": {
@@ -2751,6 +2650,7 @@
    "B 488123": "NAOS SHIP AND BOAT DESIGN SL",
    "B 491644": "SOONA BEACH SL",
    "B 494421": "KILL THE CLASSICS SL",
+   "B 495058": "TALENT REVOLUTION SL",
    "B 496879": "IMMOBLES BARRIER SL",
    "B 497795": "AUTO PARTS MARESME SL",
    "B 499538": "CHEFF MAITRE SL",
@@ -3664,12 +3564,15 @@
    "B 667394": "SAVANAH HABITAT S.L.",
    "B 667541": "LAIZAGAS FAMILY S.L.",
    "B 667585": "IBEL THORACIC BARCELONA S.L.P.",
+   "B 667625": "VALLES LOGISTICS BUSINESS PARK S.L.",
+   "B 667686": "PRIMERO GOLD CLUB ENTERTAINMENT S.L.",
+   "B 667709": "ZOBIR COMUNICACIONES S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-03T14:47:20+01:00"
+ "fetched": "2026-12-04T09:46:19+01:00"
 }

@@ -123,56 +123,6 @@
     "url": "https://www.santcugat.cat/activitat/exposicio-argimon-i-grau-garriga-sant-cugat-territori-davantguarda"
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-03",
-    "place": "Plaça de la Vila",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "12:00",
-    "title": "Acte institucional i lectura manifest Dia internacional de les persones amb discapacitat",
-    "url": "https://www.santcugat.cat/activitat/acte-institucional-i-lectura-manifest-acte-institucional"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-03",
-    "place": "Escoles públiques de Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "16:30",
-    "title": "Sessió de sensibilització \"Els sentits en joc\"",
-    "url": "https://www.santcugat.cat/activitat/sessio-de-sensibilitzacio-els-sentits-en-joc"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-03",
-    "place": "Casa Aymat",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "18:00",
-    "title": "Berenar d'artistes residents, amb visites a tots els estudis",
-    "url": "https://www.santcugat.cat/activitat/berenar-dartistes-residents-amb-visites-a-tots-els-estudis"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-03",
-    "place": "Casa de Cultura",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "19:00",
-    "title": "Inauguració de la 7a Biennal Qgat Foto",
-    "url": "https://www.santcugat.cat/activitat/inauguracio-de-la-7a-biennal-qgat-foto"
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-03",
-    "place": "Casal Torreblanca (Bar Bocamoll)",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "20:00",
-    "title": "La Pua - Música de Petit Format. Guillem Jubany i German Barrera",
-    "url": "https://www.santcugat.cat/activitat/la-pua-musica-de-petit-format-guillem-jubany-i-german-barrera"
-   },
-   {
     "category": "Exposicions",
     "end": "2027-01-10",
     "free": false,
@@ -786,5 +736,5 @@
    }
   ]
  },
- "fetched": "2026-12-03T14:47:20+01:00"
+ "fetched": "2026-12-04T09:46:19+01:00"
 }
