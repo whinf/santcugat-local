@@ -501,6 +501,21 @@
    "group": "drink",
    "hours": "",
    "km": "",
+   "lat": 41.4721533,
+   "lon": 2.0889721,
+   "name": "Bar Bistro",
+   "osm": "node/14453665813",
+   "phone": "",
+   "ref": "",
+   "type": "bar",
+   "web": ""
+  },
+  {
+   "address": "",
+   "cuisine": "",
+   "group": "drink",
+   "hours": "",
+   "km": "",
    "lat": 41.4721795,
    "lon": 2.0900001,
    "name": "Bar Cal Vicens",
@@ -655,6 +670,21 @@
    "lon": 2.0897582,
    "name": "Caracas",
    "osm": "node/5918406393",
+   "phone": "",
+   "ref": "",
+   "type": "cafe",
+   "web": ""
+  },
+  {
+   "address": "",
+   "cuisine": "",
+   "group": "drink",
+   "hours": "",
+   "km": "",
+   "lat": 41.4720931,
+   "lon": 2.0894777,
+   "name": "Casa Ilka",
+   "osm": "node/14448465516",
    "phone": "",
    "ref": "",
    "type": "cafe",
@@ -1772,7 +1802,7 @@
   },
   {
    "address": "",
-   "cuisine": "",
+   "cuisine": "mediterranean",
    "group": "eat",
    "hours": "Tu-Fr 13:00-24:00; Sa 00:00-01:00,13:00-24:00; Su 00:00-01:00,13:00-16:30",
    "km": "",
@@ -1780,7 +1810,7 @@
    "lon": 2.0894322,
    "name": "Carlitos",
    "osm": "node/14290220735",
-   "phone": "+34934350794",
+   "phone": "+34 934 35 07 94",
    "ref": "",
    "type": "restaurant",
    "web": "https://grupocarlitos.com"
@@ -2116,10 +2146,10 @@
    "web": ""
   },
   {
-   "address": "Carrer de Llaceres 10",
-   "cuisine": "pizza",
+   "address": "Carrer de Llaceres 12",
+   "cuisine": "pasta;pizza",
    "group": "eat",
-   "hours": "",
+   "hours": "Mo-We 20:00-23:00; Th-Su 13:00-16:00,20:00-23:00",
    "km": "",
    "lat": 41.4642945,
    "lon": 2.0884634,
@@ -2128,7 +2158,7 @@
    "phone": "+34 936 75 88 83",
    "ref": "",
    "type": "restaurant",
-   "web": ""
+   "web": "https://gardenpizza.cat"
   },
   {
    "address": "Avinguda de la Torre Blanca 2",
@@ -5206,5 +5236,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-03T14:47:20+01:00"
+ "fetched": "2026-12-05T15:39:28+01:00"
 }

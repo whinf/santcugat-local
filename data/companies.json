@@ -2465,63 +2465,6 @@
     "kind": "new",
     "name": "SBG GOURMET S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-151-08"
-   },
-   {
-    "date": "2026-08-06",
-    "id": "2026-08-06-366704-moved_in",
-    "kind": "moved_in",
-    "name": "MANTYLIMP, SERVICIOS Y FORMACION S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-150-08"
-   },
-   {
-    "date": "2026-08-06",
-    "id": "2026-08-06-366453-moved_in",
-    "kind": "moved_in",
-    "name": "GIMWANI PROJECT SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-150-08"
-   },
-   {
-    "date": "2026-08-06",
-    "id": "2026-08-06-366408-moved_in",
-    "kind": "moved_in",
-    "name": "PUNT SABADELL S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-150-08"
-   },
-   {
-    "activity": "La prestacion de servicios de intermediacion comercial, brokerage, mediacion, promocion, representacion y desarrollo…",
-    "capital": 3000.0,
-    "date": "2026-08-06",
-    "id": "2026-08-06-366347-new",
-    "kind": "new",
-    "name": "NEW LEVEL VENTURES S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-150-08"
-   },
-   {
-    "activity": "Actividades de programacion informatica",
-    "capital": 1900.0,
-    "date": "2026-08-06",
-    "id": "2026-08-06-366321-new",
-    "kind": "new",
-    "name": "OUT OF THE FLOW S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-150-08"
-   },
-   {
-    "activity": "Actividad principal: 9699 otros servicios personales n.c.o.p",
-    "capital": 15000.0,
-    "date": "2026-08-06",
-    "id": "2026-08-06-366308-new",
-    "kind": "new",
-    "name": "TIENDAS DE AUTOSERVICIO Y CONVENIENCIA S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-150-08"
-   },
-   {
-    "activity": "Restaurantes",
-    "capital": 3000.0,
-    "date": "2026-08-06",
-    "id": "2026-08-06-366298-new",
-    "kind": "new",
-    "name": "MENADAS S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-150-08"
    }
   ],
   "known": {
@@ -3574,5 +3517,5 @@
   "last": "2026-12-04",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-04T20:52:05+01:00"
+ "fetched": "2026-12-05T15:39:28+01:00"
 }

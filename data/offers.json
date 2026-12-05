@@ -1337,19 +1337,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326536"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (3 mesos)",
-   "date": "2026-10-05",
-   "hours": "Jornada completa",
-   "salary": [
-    1700,
-    1715
-   ],
-   "title": "Mossos/es de càrrega i descàrrega",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629209"
-  },
-  {
    "company": "LA PANERA DEL PA SLU",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -1821,5 +1808,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326339"
   }
  ],
- "fetched": "2026-12-04T20:52:05+01:00"
+ "fetched": "2026-12-05T15:39:28+01:00"
 }

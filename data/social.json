@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1251
+    "views": 1257
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 657
+    "views": 658
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 372
+    "views": 377
    },
    {
     "channel": "cugat-media",
@@ -55,7 +55,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 265
+    "views": 276
    },
    {
     "channel": "ajuntament",
@@ -135,7 +135,7 @@
     "published": "2026-11-17",
     "short": false,
     "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
-    "views": 52
+    "views": 53
    },
    {
     "channel": "ajuntament",
@@ -227,6 +227,22 @@
    },
    {
     "channel": "cugat-media",
+    "id": "orKBW-G_nEM",
+    "published": "2026-12-03",
+    "short": false,
+    "title": "Les notícies del 3 de desembre",
+    "views": 31
+   },
+   {
+    "channel": "car",
+    "id": "2xfizEunzgo",
+    "published": "2026-05-07",
+    "short": false,
+    "title": "Ingrés al CAR Per ser consideratda admèsa definitivament al CAR hauràs de",
+    "views": 30
+   },
+   {
+    "channel": "cugat-media",
     "id": "Unoi2481s8Q",
     "published": "2026-12-02",
     "short": false,
@@ -235,26 +251,10 @@
    },
    {
     "channel": "car",
-    "id": "2xfizEunzgo",
-    "published": "2026-05-07",
-    "short": false,
-    "title": "Ingrés al CAR Per ser consideratda admèsa definitivament al CAR hauràs de",
-    "views": 29
-   },
-   {
-    "channel": "car",
     "id": "BFip8q5ey44",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 29
-   },
-   {
-    "channel": "cugat-media",
-    "id": "orKBW-G_nEM",
-    "published": "2026-12-03",
-    "short": false,
-    "title": "Les notícies del 3 de desembre",
     "views": 29
    },
    {
@@ -311,7 +311,7 @@
     "published": "2026-12-01",
     "short": false,
     "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
-    "views": 20
+    "views": 21
    },
    {
     "channel": "ajuntament",
@@ -319,7 +319,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Sant Cugat del Vallès",
-    "views": 19
+    "views": 20
    },
    {
     "channel": "cugat-media",
@@ -346,11 +346,27 @@
     "views": 16
    },
    {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 14
+   },
+   {
     "channel": "cugat-media",
     "id": "_Gz-CbN1Wq4",
     "published": "2026-12-03",
     "short": true,
     "title": "Una cinquantena de veïns de Valldoreix es concentra davant de l’EMD per reclamar més seguretat",
+    "views": 10
+   },
+   {
+    "channel": "cugat-media",
+    "id": "2td7pQtSh-E",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "L'agenda del cap de setmana",
     "views": 9
    },
    {
@@ -371,22 +387,6 @@
    },
    {
     "channel": "cugat-media",
-    "id": "2td7pQtSh-E",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "L'agenda del cap de setmana",
-    "views": 5
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
-    "views": 5
-   },
-   {
-    "channel": "cugat-media",
     "id": "vwJEYuqgq7E",
     "published": "2026-11-24",
     "short": true,
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-04T20:52:05+01:00"
+ "fetched": "2026-12-05T15:39:28+01:00"
 }

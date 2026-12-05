@@ -134,16 +134,6 @@
     "url": ""
    },
    {
-    "category": "Música",
-    "end": "2026-12-04",
-    "place": "Casal Torreblanca",
-    "source": "ajuntament",
-    "start": "2026-12-04",
-    "time": "20:30",
-    "title": "Cicle de concerts Buc and Roll amb The Rumbles Blues Trio",
-    "url": "https://www.santcugat.cat/activitat/cicle-de-concerts-buc-and-roll-amb-the-rumbles-blues-trio"
-   },
-   {
     "category": "Infància",
     "end": "2027-01-10",
     "free": false,
@@ -736,5 +726,5 @@
    }
   ]
  },
- "fetched": "2026-12-04T20:52:05+01:00"
+ "fetched": "2026-12-05T15:39:28+01:00"
 }
