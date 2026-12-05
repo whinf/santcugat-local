@@ -7,7 +7,7 @@
     "published": "2026-09-25",
     "short": false,
     "title": "Ple Municipal Setembre",
-    "views": 1312
+    "views": 1313
    },
    {
     "channel": "teatre-auditori",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 658
+    "views": 660
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-10-31",
     "short": false,
     "title": "Audiència pública del ple d'octubre de 2026",
-    "views": 423
+    "views": 424
    },
    {
     "channel": "teatre-auditori",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 377
+    "views": 378
    },
    {
     "channel": "cugat-media",
@@ -55,7 +55,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 276
+    "views": 286
    },
    {
     "channel": "ajuntament",
@@ -79,7 +79,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 158
+    "views": 159
    },
    {
     "channel": "ajuntament",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-05T15:39:28+01:00"
+ "fetched": "2026-12-05T23:27:15+01:00"
 }
