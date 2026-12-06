@@ -657,16 +657,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326637"
   },
   {
-   "company": "BARNAPORTERS,S.L.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-06",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Auxiliars de serveis (sant cugat del valles)(h/d)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326280"
-  },
-  {
    "company": "AJUNTAMENT",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-04",
@@ -1052,32 +1042,6 @@
    "title": "Personal oficial/oficiala de 1a calderer/calderera manyà/manyana (codi: 6781)",
    "town": "RUBÍ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328627"
-  },
-  {
-   "company": "DESPATX PROFESSIONAL RUBI",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-09",
-   "hours": "Jornada completa",
-   "salary": [
-    1667,
-    2000
-   ],
-   "title": "Assessor/a comptable i fiscal · autònoms i persones físiques · rubí · jornada del 75 % al 100 %",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328480"
-  },
-  {
-   "company": "Despatx Professional Rubí",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-11-09",
-   "hours": "Jornada parcial tarda (14 hores - jornada setmanal)",
-   "salary": [
-    550,
-    550
-   ],
-   "title": "Contracte en pràctiques per a titulats/ades · comptabilitat i fiscalitat d’autònoms · rubí · tardes",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328481"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1796,17 +1760,7 @@
    "title": "Comercial b2b con alemán – mercado alemán",
    "town": "SANT QUIRZE DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326806"
-  },
-  {
-   "company": "Centre de psicologia, logopèdia i reforç",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-06",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Administratiu/iva màrketing digital",
-   "town": "SANT QUIRZE DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326339"
   }
  ],
- "fetched": "2026-12-05T15:39:28+01:00"
+ "fetched": "2026-12-06T15:38:54+01:00"
 }

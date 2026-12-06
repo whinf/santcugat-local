@@ -5256,21 +5256,6 @@
    ]
   },
   {
-   "amount": 40100.0,
-   "date": "2025-10-31",
-   "deadline": "2024-12-11T23:59",
-   "id": "3045974/41771/2024",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Execució",
-   "title": "Subministrament de mòduls de programació DotNetNuke",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/b81eda30-aca8-4cab-83bf-bc93202e7e65/300686315",
-   "winners": [
-    "Plant an App SRL"
-   ]
-  },
-  {
    "amount": 2130000.0,
    "date": "2025-09-29",
    "deadline": "2027-05-03T12:00",
@@ -5323,5 +5308,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-05T15:39:28+01:00"
+ "fetched": "2026-12-06T15:38:54+01:00"
 }

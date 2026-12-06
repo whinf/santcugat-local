@@ -2433,38 +2433,6 @@
     "kind": "new",
     "name": "AEC LATENTS S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-153-08"
-   },
-   {
-    "date": "2026-08-07",
-    "id": "2026-08-07-369110-moved_in",
-    "kind": "moved_in",
-    "name": "PROFABRE S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-151-08"
-   },
-   {
-    "date": "2026-08-07",
-    "id": "2026-08-07-368987-moved_in",
-    "kind": "moved_in",
-    "name": "GROUP NEW BALGARIYA SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-151-08"
-   },
-   {
-    "activity": "Objeto principal la comercializacion al por menor de mobiliario, equipamiento y accesorios para cocinas y baños,…",
-    "capital": 3000.0,
-    "date": "2026-08-07",
-    "id": "2026-08-07-368849-new",
-    "kind": "new",
-    "name": "NICMANTO GALLERY S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-151-08"
-   },
-   {
-    "activity": "Comercio al por menor de carne y productos carnicos",
-    "capital": 3000.0,
-    "date": "2026-08-07",
-    "id": "2026-08-07-368847-new",
-    "kind": "new",
-    "name": "SBG GOURMET S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-151-08"
    }
   ],
   "known": {
@@ -3514,8 +3482,8 @@
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-04",
+  "last": "2026-12-05",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-05T23:27:15+01:00"
+ "fetched": "2026-12-06T15:38:54+01:00"
 }

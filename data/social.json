@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 378
+    "views": 379
    },
    {
     "channel": "cugat-media",
@@ -55,7 +55,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 286
+    "views": 305
    },
    {
     "channel": "ajuntament",
@@ -170,6 +170,14 @@
     "views": 36
    },
    {
+    "channel": "teatre-auditori",
+    "id": "IPpB4KXm194",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Observin aquests fills de puta",
+    "views": 35
+   },
+   {
     "channel": "car",
     "id": "aikyk3yGJNo",
     "published": "2026-01-28",
@@ -202,14 +210,6 @@
     "views": 34
    },
    {
-    "channel": "teatre-auditori",
-    "id": "IPpB4KXm194",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Observin aquests fills de puta",
-    "views": 33
-   },
-   {
     "channel": "car",
     "id": "wrTm1cFBY2M",
     "published": "2026-01-28",
@@ -224,14 +224,6 @@
     "short": true,
     "title": "28 de enero de 2026",
     "views": 32
-   },
-   {
-    "channel": "cugat-media",
-    "id": "orKBW-G_nEM",
-    "published": "2026-12-03",
-    "short": false,
-    "title": "Les notícies del 3 de desembre",
-    "views": 31
    },
    {
     "channel": "car",
@@ -250,6 +242,14 @@
     "views": 30
    },
    {
+    "channel": "cugat-media",
+    "id": "orKBW-G_nEM",
+    "published": "2026-12-03",
+    "short": false,
+    "title": "Les notícies del 3 de desembre",
+    "views": 30
+   },
+   {
     "channel": "car",
     "id": "BFip8q5ey44",
     "published": "2026-01-28",
@@ -264,6 +264,14 @@
     "short": false,
     "title": "Les notícies del 25 de novembre",
     "views": 29
+   },
+   {
+    "channel": "cugat-media",
+    "id": "IvY3SG39L0g",
+    "published": "2026-12-01",
+    "short": false,
+    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
+    "views": 27
    },
    {
     "channel": "ajuntament",
@@ -306,14 +314,6 @@
     "views": 22
    },
    {
-    "channel": "cugat-media",
-    "id": "IvY3SG39L0g",
-    "published": "2026-12-01",
-    "short": false,
-    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
-    "views": 21
-   },
-   {
     "channel": "ajuntament",
     "id": "zhbM_t68teA",
     "published": "2026-11-27",
@@ -346,6 +346,14 @@
     "views": 16
    },
    {
+    "channel": "cugat-media",
+    "id": "2td7pQtSh-E",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "L'agenda del cap de setmana",
+    "views": 15
+   },
+   {
     "channel": "teatre-auditori",
     "id": "3IDhaldipRM",
     "published": "2026-12-04",
@@ -360,14 +368,6 @@
     "short": true,
     "title": "Una cinquantena de veïns de Valldoreix es concentra davant de l’EMD per reclamar més seguretat",
     "views": 10
-   },
-   {
-    "channel": "cugat-media",
-    "id": "2td7pQtSh-E",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "L'agenda del cap de setmana",
-    "views": 9
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-05T23:27:15+01:00"
+ "fetched": "2026-12-06T15:38:54+01:00"
 }

@@ -2388,24 +2388,6 @@
      "business"
     ]
    },
-   "942939": {
-    "budget": 66350,
-    "checked": "2026-12-03",
-    "end": "",
-    "id": "942939",
-    "level": "LOCAL",
-    "organ": "AYUNTAMIENTO DE SANT CUGAT DEL VALLÈS",
-    "purpose": "Servicios Sociales y Promoción Social",
-    "received": "2026-11-18",
-    "region": "SANT CUGAT DEL VALLÈS",
-    "start": "",
-    "term": "Durante los 10 días naturales posteriores a la publicación",
-    "title": "Convocatoria de subvenciones en régimen de concurrencia no competitiva dirigida a entidades y asociaciones sin ánimo de lucro de personas mayores que gestionan y dinamizan los espacios y casales de personas mayores de Sant Cugat del Vallès.",
-    "title_ca": "Convocatòria de subvencions en règim de concurrència no competitiva adreçades a entitats i associacions sense ànim de lucre de gent gran gestores i dinamitzadores dels espais i casals de gent gran de Sant Cugat del Vallès",
-    "who": [
-     "entities"
-    ]
-   },
    "943016": {
     "budget": 1750000,
     "checked": "2026-12-03",
@@ -3338,19 +3320,6 @@
    }
   },
   "closed": [
-   "873230",
-   "873328",
-   "873371",
-   "873408",
-   "873413",
-   "873416",
-   "873417",
-   "873418",
-   "873424",
-   "873425",
-   "873428",
-   "873432",
-   "873434",
    "873570",
    "873573",
    "873607",
@@ -5099,6 +5068,7 @@
    "942848",
    "942850",
    "942893",
+   "942939",
    "942999",
    "943150",
    "943246",
@@ -5228,5 +5198,5 @@
    "946980"
   ]
  },
- "fetched": "2026-12-05T23:27:15+01:00"
+ "fetched": "2026-12-06T15:38:54+01:00"
 }
