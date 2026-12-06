@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 660
+    "views": 662
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 379
+    "views": 381
    },
    {
     "channel": "cugat-media",
@@ -55,7 +55,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 305
+    "views": 310
    },
    {
     "channel": "ajuntament",
@@ -82,20 +82,20 @@
     "views": 159
    },
    {
+    "channel": "car",
+    "id": "2Nqg9-zoLS0",
+    "published": "2026-02-05",
+    "short": true,
+    "title": "5 de febrero de 2026",
+    "views": 83
+   },
+   {
     "channel": "ajuntament",
     "id": "UciEa74sHLs",
     "published": "2026-10-05",
     "short": false,
     "title": "Transformació Operativa de l'Administració",
     "views": 83
-   },
-   {
-    "channel": "car",
-    "id": "2Nqg9-zoLS0",
-    "published": "2026-02-05",
-    "short": true,
-    "title": "5 de febrero de 2026",
-    "views": 82
    },
    {
     "channel": "teatre-auditori",
@@ -111,7 +111,7 @@
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 60
+    "views": 61
    },
    {
     "channel": "car",
@@ -151,7 +151,7 @@
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 47
+    "views": 48
    },
    {
     "channel": "car",
@@ -211,7 +211,7 @@
    },
    {
     "channel": "car",
-    "id": "wrTm1cFBY2M",
+    "id": "ScCWp0gby2g",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
@@ -219,11 +219,19 @@
    },
    {
     "channel": "car",
-    "id": "ScCWp0gby2g",
+    "id": "wrTm1cFBY2M",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 32
+    "views": 33
+   },
+   {
+    "channel": "cugat-media",
+    "id": "orKBW-G_nEM",
+    "published": "2026-12-03",
+    "short": false,
+    "title": "Les notícies del 3 de desembre",
+    "views": 31
    },
    {
     "channel": "car",
@@ -239,14 +247,6 @@
     "published": "2026-12-02",
     "short": false,
     "title": "Les notícies del 2 de desembre",
-    "views": 30
-   },
-   {
-    "channel": "cugat-media",
-    "id": "orKBW-G_nEM",
-    "published": "2026-12-03",
-    "short": false,
-    "title": "Les notícies del 3 de desembre",
     "views": 30
    },
    {
@@ -266,6 +266,14 @@
     "views": 29
    },
    {
+    "channel": "ajuntament",
+    "id": "Xqa5RZG32nM",
+    "published": "2026-11-16",
+    "short": false,
+    "title": "El Tech Spirit BIVA reuneix a Sant Cugat més de 250 professionals del sector tecnològic i innovador",
+    "views": 28
+   },
+   {
     "channel": "cugat-media",
     "id": "IvY3SG39L0g",
     "published": "2026-12-01",
@@ -274,20 +282,12 @@
     "views": 27
    },
    {
-    "channel": "ajuntament",
-    "id": "Xqa5RZG32nM",
-    "published": "2026-11-16",
-    "short": false,
-    "title": "El Tech Spirit BIVA reuneix a Sant Cugat més de 250 professionals del sector tecnològic i innovador",
-    "views": 27
-   },
-   {
     "channel": "car",
     "id": "kcvhk8xmWCU",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 26
+    "views": 27
    },
    {
     "channel": "cugat-media",
@@ -298,20 +298,20 @@
     "views": 24
    },
    {
+    "channel": "car",
+    "id": "JwCee6WLQbQ",
+    "published": "2026-01-28",
+    "short": true,
+    "title": "28 de enero de 2026",
+    "views": 23
+   },
+   {
     "channel": "cugat-media",
     "id": "iPOwPhKmUKY",
     "published": "2026-12-01",
     "short": false,
     "title": "Les notícies de l'1 de desembre",
     "views": 23
-   },
-   {
-    "channel": "car",
-    "id": "JwCee6WLQbQ",
-    "published": "2026-01-28",
-    "short": true,
-    "title": "28 de enero de 2026",
-    "views": 22
    },
    {
     "channel": "ajuntament",
@@ -330,6 +330,14 @@
     "views": 17
    },
    {
+    "channel": "cugat-media",
+    "id": "2td7pQtSh-E",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "L'agenda del cap de setmana",
+    "views": 16
+   },
+   {
     "channel": "ajuntament",
     "id": "3usQpSiKcHw",
     "published": "2026-11-18",
@@ -346,20 +354,12 @@
     "views": 16
    },
    {
-    "channel": "cugat-media",
-    "id": "2td7pQtSh-E",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "L'agenda del cap de setmana",
-    "views": 15
-   },
-   {
     "channel": "teatre-auditori",
     "id": "3IDhaldipRM",
     "published": "2026-12-04",
     "short": false,
     "title": "Temporada febrer maig 2027",
-    "views": 14
+    "views": 15
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-06T15:38:54+01:00"
+ "fetched": "2026-12-06T23:27:51+01:00"
 }

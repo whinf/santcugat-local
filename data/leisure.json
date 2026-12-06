@@ -4399,6 +4399,21 @@
    "address": "",
    "cuisine": "",
    "group": "nature",
+   "hours": "24/7",
+   "km": "",
+   "lat": 41.4348047,
+   "lon": 2.0935915,
+   "name": "Parc Natural de Collserola",
+   "osm": "relation/2065063",
+   "phone": "",
+   "ref": "",
+   "type": "nature_reserve",
+   "web": "https://parcnaturalcollserola.cat/"
+  },
+  {
+   "address": "",
+   "cuisine": "",
+   "group": "nature",
    "hours": "",
    "km": "",
    "lat": 41.4705982,
@@ -5236,5 +5251,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-05T15:39:28+01:00"
+ "fetched": "2026-12-06T23:27:51+01:00"
 }
