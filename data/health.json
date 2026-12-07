@@ -1,30 +1,30 @@
 {
  "agenda": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "aids": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "air": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "alerts": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "board": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "chargers": {
   "last_ok": "2026-12-06T23:27:51+01:00"
  },
  "cido": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "companies": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "contracts": {
-  "last_ok": "2026-12-06T15:38:54+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "equipments": {
   "last_ok": "2026-12-06T23:27:51+01:00"
@@ -37,25 +37,26 @@
   "last_ok": "2026-12-06T23:27:51+01:00"
  },
  "light": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "nightlife": {
-  "last_ok": "2026-12-06T15:38:54+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "notices": {
   "last_error": "https://www.santcugat.cat/download/avisos.rss: <urlopen error timed out>",
   "last_ok": "2026-11-19T06:30:16+01:00"
  },
  "offers": {
-  "last_ok": "2026-12-06T15:38:54+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "pharmacy": {
+  "last_error": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A60%5D%3B%0Aarea%5B%22boundary%22%3D%22administrative%22%5D%5B%22admin_level% | Expecting value: line 1 column 1 (char 0)",
   "last_ok": "2026-12-06T15:38:54+01:00"
  },
  "social": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  },
  "weather": {
-  "last_ok": "2026-12-06T23:27:51+01:00"
+  "last_ok": "2026-12-07T18:28:15+01:00"
  }
 }

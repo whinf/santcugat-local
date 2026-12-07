@@ -3,6 +3,32 @@
   {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
    "contract": "Contracte laboral indefinit",
+   "date": "2026-12-07",
+   "hours": "Jornada completa",
+   "salary": [
+    1600,
+    2100
+   ],
+   "title": "Personal tècnic d’atenció al client amb català i gallec (h/d)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330279"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-12-07",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    2000
+   ],
+   "title": "Conductor/ra de camió_34314",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634314"
+  },
+  {
+   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
+   "contract": "Contracte laboral indefinit",
    "date": "2026-12-04",
    "hours": "Jornada completa",
    "salary": [
@@ -168,19 +194,6 @@
    "title": "Telefonista d'atenció al client – caps de setmana",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329873"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-30",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2000
-   ],
-   "title": "Restaurador/a d'obres d'art, tèxtil_33407",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633407"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -966,19 +979,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329002"
   },
   {
-   "company": "360RECURSOS HUMANOS ETT SL",
-   "contract": "Contracte laboral temporal (12 mesos)",
-   "date": "2026-11-17",
-   "hours": "Jornada completa",
-   "salary": [
-    1900,
-    2000
-   ],
-   "title": "Carretillero/a",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329035"
-  },
-  {
    "company": "Consultoria de Recursos Humans",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-17",
@@ -1055,19 +1055,6 @@
    "title": "Missatgers/res",
    "town": "RUBÍ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631647"
-  },
-  {
-   "company": "360RECURSOS HUMANOS ETT SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-06",
-   "hours": "Jornada completa",
-   "salary": [
-    1700,
-    1800
-   ],
-   "title": "Back office",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328402"
   },
   {
    "company": "360RECURSOS HUMANOS ETT SL",
@@ -1161,19 +1148,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328148"
   },
   {
-   "company": "360RECURSOS HUMANOS ETT SL",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-28",
-   "hours": "Jornada completa",
-   "salary": [
-    1400,
-    1501
-   ],
-   "title": "Recepcionista (h/m)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327769"
-  },
-  {
    "company": "Fundació Intermedia",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-10-28",
@@ -1187,19 +1161,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327810"
   },
   {
-   "company": "360RECURSOS HUMANOS ETT SL",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-27",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    1900
-   ],
-   "title": "Verificador/a de calidad",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327730"
-  },
-  {
    "company": "Empresa de neteja",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-22",
@@ -1211,19 +1172,6 @@
    "title": "Professional especialista per rubi -vidres amb pèrtiga i tractament de terres amb maquinària -id 75047-",
    "town": "RUBÍ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327450"
-  },
-  {
-   "company": "360RECURSOS HUMANOS ETT SL",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-21",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1700,
-    1800
-   ],
-   "title": "Pintor/a industrial",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327272"
   },
   {
    "company": "Ramcon Empresa de Servicios, SA",
@@ -1299,6 +1247,19 @@
    "title": "Auxiliar administrativa/o con nivel medio/alto de inglés",
    "town": "RUBÍ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326536"
+  },
+  {
+   "company": "Centre de formació",
+   "contract": "Contracte laboral temporal (2 mesos)",
+   "date": "2026-12-07",
+   "hours": "Jornada parcial (30 hores - jornada setmanal)",
+   "salary": [
+    1312,
+    1312
+   ],
+   "title": "Educadors/es ambientals cerdanyola del vallès",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330301"
   },
   {
    "company": "LA PANERA DEL PA SLU",
@@ -1648,16 +1609,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326669"
   },
   {
-   "company": "LA PANERA DEL PA SLU",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-07",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Dependent/a cafeteria cerdanyola del valles",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326428"
-  },
-  {
    "company": "Instal.lacions Fogasel, S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-02",
@@ -1736,19 +1687,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   },
   {
-   "company": "ETT",
-   "contract": "Contracte laboral temporal (3 mesos)",
-   "date": "2026-10-27",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2100
-   ],
-   "title": "Mozo/a almacén sant quirze",
-   "town": "SANT QUIRZE DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327676"
-  },
-  {
    "company": "confidencial",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-14",
@@ -1762,5 +1700,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326806"
   }
  ],
- "fetched": "2026-12-06T15:38:54+01:00"
+ "fetched": "2026-12-07T18:28:15+01:00"
 }

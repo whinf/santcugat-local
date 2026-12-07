@@ -145,6 +145,17 @@
     "url": ""
    },
    {
+    "category": "Rutes i visites",
+    "end": "2026-12-16",
+    "free": true,
+    "place": "Arxiu Nacional de Catalunya",
+    "source": "gencat",
+    "start": "2026-12-09",
+    "time": "Dimecres 9 de desembre, a les 17 h Dijous 10 de desembre, a les 10.30 h Dimecres 16 de des",
+    "title": "Visita guiada a l'Arxiu Nacional de Catalunya",
+    "url": ""
+   },
+   {
     "category": "Conferències",
     "end": "2026-12-10",
     "place": "Centre Grau-Garriga d’Art Tèxtil Contemporani (Can Quitèria)",
@@ -709,22 +720,22 @@
   ],
   "permanent": [
    {
-    "category": "Exposicions",
-    "free": false,
-    "place": "Canals Galeria d'Art",
-    "source": "gencat",
-    "title": "Activitats a Canals, Galeria d'Art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoic2FudCBjdWdhdCIsImFtYml0cyI6WyJhZ2VuZGE6YW1iaXRzL2FydHMtdmlzdWFscyJdLCJjYXRlZ29yaWVzIjpbImFnZW5kYTpjYXRlZ29yaWVzL2V4cG9zaWNpb25zIl19&page=0"
-   },
-   {
     "category": "Infància",
     "free": true,
     "place": "Celler modernista de St. Cugat del Vallès",
     "source": "gencat",
     "title": "Visita al Celler modernista de St. Cugat del Vallès",
     "url": ""
+   },
+   {
+    "category": "Exposicions",
+    "free": false,
+    "place": "Canals Galeria d'Art",
+    "source": "gencat",
+    "title": "Activitats a Canals, Galeria d'Art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoic2FudCBjdWdhdCIsImFtYml0cyI6WyJhZ2VuZGE6YW1iaXRzL2FydHMtdmlzdWFscyJdLCJjYXRlZ29yaWVzIjpbImFnZW5kYTpjYXRlZ29yaWVzL2V4cG9zaWNpb25zIl19&page=0"
    }
   ]
  },
- "fetched": "2026-12-06T23:27:51+01:00"
+ "fetched": "2026-12-07T18:28:15+01:00"
 }

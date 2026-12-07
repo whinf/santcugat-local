@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1257
+    "views": 1258
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 662
+    "views": 663
    },
    {
     "channel": "ajuntament",
@@ -47,15 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 381
-   },
-   {
-    "channel": "cugat-media",
-    "id": "C-Caf2-jfZQ",
-    "published": "2026-11-24",
-    "short": false,
-    "title": "Maria Antònia Coscollola, titular del Jutjat d’Instrucció nº 24 de Barcelona",
-    "views": 310
+    "views": 384
    },
    {
     "channel": "ajuntament",
@@ -119,7 +111,7 @@
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 56
+    "views": 57
    },
    {
     "channel": "car",
@@ -127,7 +119,7 @@
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 54
+    "views": 55
    },
    {
     "channel": "ajuntament",
@@ -135,7 +127,7 @@
     "published": "2026-11-17",
     "short": false,
     "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
-    "views": 53
+    "views": 54
    },
    {
     "channel": "ajuntament",
@@ -162,6 +154,14 @@
     "views": 38
    },
    {
+    "channel": "teatre-auditori",
+    "id": "IPpB4KXm194",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Observin aquests fills de puta",
+    "views": 36
+   },
+   {
     "channel": "ajuntament",
     "id": "Z8Pdnj0AOVY",
     "published": "2026-11-16",
@@ -170,16 +170,16 @@
     "views": 36
    },
    {
-    "channel": "teatre-auditori",
-    "id": "IPpB4KXm194",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Observin aquests fills de puta",
+    "channel": "car",
+    "id": "aikyk3yGJNo",
+    "published": "2026-01-28",
+    "short": true,
+    "title": "28 de enero de 2026",
     "views": 35
    },
    {
     "channel": "car",
-    "id": "aikyk3yGJNo",
+    "id": "mTy58Rn8lhA",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
@@ -196,14 +196,6 @@
    {
     "channel": "car",
     "id": "SkXk1T6_8sU",
-    "published": "2026-01-28",
-    "short": true,
-    "title": "28 de enero de 2026",
-    "views": 34
-   },
-   {
-    "channel": "car",
-    "id": "mTy58Rn8lhA",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
@@ -243,6 +235,14 @@
    },
    {
     "channel": "cugat-media",
+    "id": "IvY3SG39L0g",
+    "published": "2026-12-01",
+    "short": false,
+    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
+    "views": 30
+   },
+   {
+    "channel": "cugat-media",
     "id": "Unoi2481s8Q",
     "published": "2026-12-02",
     "short": false,
@@ -274,28 +274,12 @@
     "views": 28
    },
    {
-    "channel": "cugat-media",
-    "id": "IvY3SG39L0g",
-    "published": "2026-12-01",
-    "short": false,
-    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
-    "views": 27
-   },
-   {
     "channel": "car",
     "id": "kcvhk8xmWCU",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 27
-   },
-   {
-    "channel": "cugat-media",
-    "id": "oleSk9mlBQs",
-    "published": "2026-11-24",
-    "short": false,
-    "title": "Les notícies del 24 de novembre",
-    "views": 24
+    "views": 28
    },
    {
     "channel": "car",
@@ -303,6 +287,14 @@
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
+    "views": 24
+   },
+   {
+    "channel": "cugat-media",
+    "id": "BF5jZtzacYk",
+    "published": "2026-12-07",
+    "short": false,
+    "title": "Les notícies del 7 de desembre",
     "views": 23
    },
    {
@@ -323,19 +315,27 @@
    },
    {
     "channel": "cugat-media",
+    "id": "2td7pQtSh-E",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "L'agenda del cap de setmana",
+    "views": 18
+   },
+   {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 18
+   },
+   {
+    "channel": "cugat-media",
     "id": "p8aEyfp_MDc",
     "published": "2026-11-30",
     "short": false,
     "title": "Les notícies del 30 de novembre",
     "views": 17
-   },
-   {
-    "channel": "cugat-media",
-    "id": "2td7pQtSh-E",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "L'agenda del cap de setmana",
-    "views": 16
    },
    {
     "channel": "ajuntament",
@@ -352,14 +352,6 @@
     "short": false,
     "title": "L'agenda del cap de setmana a Sant Cugat",
     "views": 16
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
-    "views": 15
    },
    {
     "channel": "cugat-media",
@@ -400,8 +392,16 @@
     "short": true,
     "title": "Què podem fer com a societat per combatre les violències masclistes?",
     "views": 4
+   },
+   {
+    "channel": "cugat-media",
+    "id": "Y21RF9KKilo",
+    "published": "2026-12-07",
+    "short": true,
+    "title": "\"Esmorzar no és l'àpat més important del dia\"",
+    "views": 0
    }
   ]
  },
- "fetched": "2026-12-06T23:27:51+01:00"
+ "fetched": "2026-12-07T18:28:15+01:00"
 }
