@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "amount": 769210.16,
+   "date": "2026-12-07",
+   "deadline": "2026-12-15T12:00",
+   "id": "3045974/31566/2026",
+   "lots": 2,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Servei d' atenció als usuaris i suport tècnic del Museu i l'Oficina de Turisme de Sant Cugat del Vallès.",
+   "type": "Contracte de serveis especials (annex IV)",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f9c271e3-68a3-49c1-bd10-d3628b68d157/300897479",
+   "winners": []
+  },
+  {
    "amount": 1263662.91,
    "date": "2026-12-04",
    "deadline": "2026-09-25T12:00",
@@ -221,19 +234,6 @@
    "title": "Subministrament i instal·lació de nous elements tecnològics per la sala Heura i Ginesta de l'Ajuntament de Sant Cugat del Vallès",
    "type": "Subministraments",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/86d3b965-a2db-400b-9ea7-461d19c48e8b/300955180",
-   "winners": []
-  },
-  {
-   "amount": 769210.16,
-   "date": "2026-11-30",
-   "deadline": "2026-12-11T12:00",
-   "id": "3045974/31566/2026",
-   "lots": 2,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Servei d' atenció als usuaris i suport tècnic del Museu i l'Oficina de Turisme de Sant Cugat del Vallès.",
-   "type": "Contracte de serveis especials (annex IV)",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f9c271e3-68a3-49c1-bd10-d3628b68d157/300897479",
    "winners": []
   },
   {
@@ -634,8 +634,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "RACÓ DEL LLIBRE SL",
-    "DISTRIASVY S.L."
+    "DISTRIASVY S.L.",
+    "RACÓ DEL LLIBRE SL"
    ]
   },
   {
@@ -987,8 +987,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "TALHER, S.A.",
     "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
+    "TALHER, S.A.",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -5308,5 +5308,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-08T07:32:16+01:00"
+ "fetched": "2026-12-08T23:36:34+01:00"
 }

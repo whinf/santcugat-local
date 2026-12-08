@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1260
+    "views": 1261
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 665
+    "views": 667
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 385
+    "views": 389
    },
    {
     "channel": "ajuntament",
@@ -162,6 +162,14 @@
     "views": 38
    },
    {
+    "channel": "cugat-media",
+    "id": "IvY3SG39L0g",
+    "published": "2026-12-01",
+    "short": false,
+    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
+    "views": 37
+   },
+   {
     "channel": "ajuntament",
     "id": "Z8Pdnj0AOVY",
     "published": "2026-11-16",
@@ -203,10 +211,10 @@
    },
    {
     "channel": "cugat-media",
-    "id": "IvY3SG39L0g",
-    "published": "2026-12-01",
+    "id": "BF5jZtzacYk",
+    "published": "2026-12-07",
     "short": false,
-    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
+    "title": "Les notícies del 7 de desembre",
     "views": 33
    },
    {
@@ -224,14 +232,6 @@
     "short": true,
     "title": "28 de enero de 2026",
     "views": 33
-   },
-   {
-    "channel": "cugat-media",
-    "id": "BF5jZtzacYk",
-    "published": "2026-12-07",
-    "short": false,
-    "title": "Les notícies del 7 de desembre",
-    "views": 32
    },
    {
     "channel": "cugat-media",
@@ -311,7 +311,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "Temporada febrer maig 2027",
-    "views": 20
+    "views": 22
    },
    {
     "channel": "ajuntament",
@@ -383,6 +383,14 @@
     "published": "2026-11-25",
     "short": true,
     "title": "Què podem fer com a societat per combatre les violències masclistes?",
+    "views": 5
+   },
+   {
+    "channel": "cugat-media",
+    "id": "o6YvUSdYMss",
+    "published": "2026-12-08",
+    "short": false,
+    "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
     "views": 4
    },
    {
@@ -392,16 +400,8 @@
     "short": true,
     "title": "\"Esmorzar no és l'àpat més important del dia\"",
     "views": 0
-   },
-   {
-    "channel": "cugat-media",
-    "id": "o6YvUSdYMss",
-    "published": "2026-12-08",
-    "short": false,
-    "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 0
    }
   ]
  },
- "fetched": "2026-12-08T07:32:16+01:00"
+ "fetched": "2026-12-08T23:36:34+01:00"
 }
