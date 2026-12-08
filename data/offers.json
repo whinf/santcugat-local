@@ -1236,19 +1236,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326562"
   },
   {
-   "company": "HAITIAN IBERICA",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-08",
-   "hours": "Jornada completa",
-   "salary": [
-    1400,
-    1500
-   ],
-   "title": "Auxiliar administrativa/o con nivel medio/alto de inglés",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326536"
-  },
-  {
    "company": "Centre de formació",
    "contract": "Contracte laboral temporal (2 mesos)",
    "date": "2026-12-07",
@@ -1700,5 +1687,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326806"
   }
  ],
- "fetched": "2026-12-07T18:28:15+01:00"
+ "fetched": "2026-12-08T07:32:16+01:00"
 }

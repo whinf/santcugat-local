@@ -7,7 +7,7 @@
     "published": "2026-09-25",
     "short": false,
     "title": "Ple Municipal Setembre",
-    "views": 1313
+    "views": 1314
    },
    {
     "channel": "teatre-auditori",
@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1258
+    "views": 1260
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 663
+    "views": 665
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 384
+    "views": 385
    },
    {
     "channel": "ajuntament",
@@ -114,20 +114,20 @@
     "views": 57
    },
    {
+    "channel": "ajuntament",
+    "id": "_YLKSGBUCvA",
+    "published": "2026-11-17",
+    "short": false,
+    "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
+    "views": 56
+   },
+   {
     "channel": "car",
     "id": "Vz04OPIgrYI",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
     "views": 55
-   },
-   {
-    "channel": "ajuntament",
-    "id": "_YLKSGBUCvA",
-    "published": "2026-11-17",
-    "short": false,
-    "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
-    "views": 54
    },
    {
     "channel": "ajuntament",
@@ -146,6 +146,14 @@
     "views": 48
    },
    {
+    "channel": "teatre-auditori",
+    "id": "IPpB4KXm194",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Observin aquests fills de puta",
+    "views": 39
+   },
+   {
     "channel": "car",
     "id": "So8g3eX2IJQ",
     "published": "2026-01-28",
@@ -154,20 +162,12 @@
     "views": 38
    },
    {
-    "channel": "teatre-auditori",
-    "id": "IPpB4KXm194",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Observin aquests fills de puta",
-    "views": 36
-   },
-   {
     "channel": "ajuntament",
     "id": "Z8Pdnj0AOVY",
     "published": "2026-11-16",
     "short": true,
     "title": "Jordi Sunyer, investigador de l'ISGLOBAL: Els beneficis d’una gestió sostenible dels espais naturals",
-    "views": 36
+    "views": 37
    },
    {
     "channel": "car",
@@ -202,6 +202,14 @@
     "views": 34
    },
    {
+    "channel": "cugat-media",
+    "id": "IvY3SG39L0g",
+    "published": "2026-12-01",
+    "short": false,
+    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
+    "views": 33
+   },
+   {
     "channel": "car",
     "id": "ScCWp0gby2g",
     "published": "2026-01-28",
@@ -219,6 +227,14 @@
    },
    {
     "channel": "cugat-media",
+    "id": "BF5jZtzacYk",
+    "published": "2026-12-07",
+    "short": false,
+    "title": "Les notícies del 7 de desembre",
+    "views": 32
+   },
+   {
+    "channel": "cugat-media",
     "id": "orKBW-G_nEM",
     "published": "2026-12-03",
     "short": false,
@@ -231,14 +247,6 @@
     "published": "2026-05-07",
     "short": false,
     "title": "Ingrés al CAR Per ser consideratda admèsa definitivament al CAR hauràs de",
-    "views": 30
-   },
-   {
-    "channel": "cugat-media",
-    "id": "IvY3SG39L0g",
-    "published": "2026-12-01",
-    "short": false,
-    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
     "views": 30
    },
    {
@@ -291,19 +299,19 @@
    },
    {
     "channel": "cugat-media",
-    "id": "BF5jZtzacYk",
-    "published": "2026-12-07",
-    "short": false,
-    "title": "Les notícies del 7 de desembre",
-    "views": 23
-   },
-   {
-    "channel": "cugat-media",
     "id": "iPOwPhKmUKY",
     "published": "2026-12-01",
     "short": false,
     "title": "Les notícies de l'1 de desembre",
     "views": 23
+   },
+   {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 20
    },
    {
     "channel": "ajuntament",
@@ -319,14 +327,6 @@
     "published": "2026-12-04",
     "short": false,
     "title": "L'agenda del cap de setmana",
-    "views": 18
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
     "views": 18
    },
    {
@@ -379,14 +379,6 @@
    },
    {
     "channel": "cugat-media",
-    "id": "vwJEYuqgq7E",
-    "published": "2026-11-24",
-    "short": true,
-    "title": "La IA també discrimina",
-    "views": 5
-   },
-   {
-    "channel": "cugat-media",
     "id": "NxHT8n-9wTw",
     "published": "2026-11-25",
     "short": true,
@@ -400,8 +392,16 @@
     "short": true,
     "title": "\"Esmorzar no és l'àpat més important del dia\"",
     "views": 0
+   },
+   {
+    "channel": "cugat-media",
+    "id": "o6YvUSdYMss",
+    "published": "2026-12-08",
+    "short": false,
+    "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
+    "views": 0
    }
   ]
  },
- "fetched": "2026-12-07T18:28:15+01:00"
+ "fetched": "2026-12-08T07:32:16+01:00"
 }
