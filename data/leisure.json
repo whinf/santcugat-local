@@ -1336,6 +1336,21 @@
    "web": ""
   },
   {
+   "address": "Carrer de Sant Antoni 56",
+   "cuisine": "",
+   "group": "drink",
+   "hours": "Su-Th 09:00-22:00; Fr-Sa 09:00-23:30",
+   "km": "",
+   "lat": 41.4693351,
+   "lon": 2.0805618,
+   "name": "Somewhere",
+   "osm": "node/5299250021",
+   "phone": "",
+   "ref": "",
+   "type": "cafe",
+   "web": "https://www.somewherecafe.com/"
+  },
+  {
    "address": "Avinguda de Lluís Companys",
    "cuisine": "",
    "group": "drink",
@@ -3086,21 +3101,6 @@
    "name": "Shi Man To",
    "osm": "node/4428122460",
    "phone": "+34932229910",
-   "ref": "",
-   "type": "restaurant",
-   "web": ""
-  },
-  {
-   "address": "Carrer de Sant Antoni 58",
-   "cuisine": "",
-   "group": "eat",
-   "hours": "Mo-We 09:00-22:00; Th-Su 09:00-23:30",
-   "km": "",
-   "lat": 41.4693351,
-   "lon": 2.0805618,
-   "name": "Somewhere",
-   "osm": "node/5299250021",
-   "phone": "",
    "ref": "",
    "type": "restaurant",
    "web": ""
@@ -5251,5 +5251,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-08T07:32:16+01:00"
+ "fetched": "2026-12-09T20:20:42+01:00"
 }

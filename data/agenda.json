@@ -64,16 +64,6 @@
    },
    {
     "category": "Exposicions",
-    "end": "2026-12-08",
-    "place": "Museu del Monestir",
-    "source": "ajuntament",
-    "start": "2026-10-02",
-    "time": "10:30",
-    "title": "Exposició. \"Danseu, danseu, o estareu perdudes!\", a cura de Carla Jaria",
-    "url": "https://www.santcugat.cat/activitat/exposicio-danseu-danseu-o-estareu-perdudes-a-cura-de-carla-jaria"
-   },
-   {
-    "category": "Exposicions",
     "end": "2026-12-15",
     "place": "Espai Lluís Ribas",
     "source": "ajuntament",
@@ -427,6 +417,17 @@
     "url": "https://www.santcugat.cat/activitat/humor-el-substitut-amb-pep-plaza"
    },
    {
+    "category": "Infància",
+    "end": "2026-12-23",
+    "free": true,
+    "place": "Arxiu Nacional de Catalunya",
+    "source": "gencat",
+    "start": "2026-12-22",
+    "time": "De 16:30 a 20 h",
+    "title": "Descobreix misteris a l'arxiu",
+    "url": ""
+   },
+   {
     "category": "Música",
     "end": "2026-12-27",
     "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
@@ -737,5 +738,5 @@
    }
   ]
  },
- "fetched": "2026-12-08T23:36:34+01:00"
+ "fetched": "2026-12-09T20:20:42+01:00"
 }

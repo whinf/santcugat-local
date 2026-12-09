@@ -2,6 +2,40 @@
  "data": {
   "events": [
    {
+    "activity": "Actividad principal: cnae 8299 otras actividades de apoyo a las empresas, n.c.o.p. servicios de hosteleria y de…",
+    "capital": 3000.0,
+    "date": "2026-12-09",
+    "id": "2026-12-09-552304-new",
+    "kind": "new",
+    "name": "RED AQUA VISTA S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-08"
+   },
+   {
+    "date": "2026-12-09",
+    "id": "2026-12-09-552288-moved_in",
+    "kind": "moved_in",
+    "name": "CACTUSGUEST S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-08"
+   },
+   {
+    "activity": "Restaurantes",
+    "capital": 3000.0,
+    "date": "2026-12-09",
+    "id": "2026-12-09-552007-new",
+    "kind": "new",
+    "name": "WISHING TREE RESTAURANT S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-08"
+   },
+   {
+    "activity": "Alquiler de bienes inmobiliarios por cuenta propia",
+    "capital": 3000.0,
+    "date": "2026-12-09",
+    "id": "2026-12-09-552002-new",
+    "kind": "new",
+    "name": "NAMA VENTURES PROP S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-08"
+   },
+   {
     "activity": "La promocion de terrenos y naves industriales en el marco de la actividad inmobiliaria general que constituye el…",
     "capital": 565000.0,
     "date": "2026-12-04",
@@ -2591,6 +2625,7 @@
    "B 545794": "CONCENTRACIO DE RECURSOS ECONOMICS S.L.",
    "B 546184": "QUALITY LIMP EGGY SERVEIS DE MANTENIMENT S.L.",
    "B 547129": "DEXTER INTRALOGISTICS S.L.",
+   "B 548113": "CACTUSGUEST S.L.",
    "B 549422": "SERVEIS AERONAUTICS DE BARCELONA S.L.",
    "B 550842": "ADAPTICAL S.L.",
    "B 551880": "KEEP WORKING S.L.",
@@ -3478,12 +3513,15 @@
    "B 667625": "VALLES LOGISTICS BUSINESS PARK S.L.",
    "B 667686": "PRIMERO GOLD CLUB ENTERTAINMENT S.L.",
    "B 667709": "ZOBIR COMUNICACIONES S.L.",
+   "B 667751": "NAMA VENTURES PROP S.L.",
+   "B 667760": "WISHING TREE RESTAURANT S.L.",
+   "B 667791": "RED AQUA VISTA S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-07",
+  "last": "2026-12-09",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-08T23:36:34+01:00"
+ "fetched": "2026-12-09T20:20:42+01:00"
 }
