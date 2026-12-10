@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1265
+    "views": 1272
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 392
+    "views": 396
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 159
+    "views": 166
    },
    {
     "channel": "car",
@@ -119,7 +119,7 @@
     "published": "2026-11-17",
     "short": false,
     "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
-    "views": 56
+    "views": 57
    },
    {
     "channel": "car",
@@ -146,12 +146,12 @@
     "views": 48
    },
    {
-    "channel": "teatre-auditori",
-    "id": "IPpB4KXm194",
-    "published": "2026-11-26",
+    "channel": "cugat-media",
+    "id": "o6YvUSdYMss",
+    "published": "2026-12-08",
     "short": false,
-    "title": "Observin aquests fills de puta",
-    "views": 39
+    "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
+    "views": 44
    },
    {
     "channel": "cugat-media",
@@ -159,7 +159,15 @@
     "published": "2026-12-01",
     "short": false,
     "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
-    "views": 39
+    "views": 42
+   },
+   {
+    "channel": "teatre-auditori",
+    "id": "IPpB4KXm194",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Observin aquests fills de puta",
+    "views": 41
    },
    {
     "channel": "car",
@@ -218,6 +226,14 @@
     "views": 34
    },
    {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 33
+   },
+   {
     "channel": "car",
     "id": "ScCWp0gby2g",
     "published": "2026-01-28",
@@ -266,14 +282,6 @@
     "views": 29
    },
    {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
-    "views": 28
-   },
-   {
     "channel": "ajuntament",
     "id": "Xqa5RZG32nM",
     "published": "2026-11-16",
@@ -303,14 +311,6 @@
     "published": "2026-12-01",
     "short": false,
     "title": "Les notícies de l'1 de desembre",
-    "views": 23
-   },
-   {
-    "channel": "cugat-media",
-    "id": "o6YvUSdYMss",
-    "published": "2026-12-08",
-    "short": false,
-    "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
     "views": 23
    },
    {
@@ -359,7 +359,15 @@
     "published": "2026-12-03",
     "short": true,
     "title": "Una cinquantena de veïns de Valldoreix es concentra davant de l’EMD per reclamar més seguretat",
-    "views": 10
+    "views": 11
+   },
+   {
+    "channel": "cugat-media",
+    "id": "vlFrGD8BqeM",
+    "published": "2026-12-10",
+    "short": false,
+    "title": "Les notícies del 10 de desembre",
+    "views": 7
    },
    {
     "channel": "cugat-media",
@@ -379,14 +387,6 @@
    },
    {
     "channel": "cugat-media",
-    "id": "NxHT8n-9wTw",
-    "published": "2026-11-25",
-    "short": true,
-    "title": "Què podem fer com a societat per combatre les violències masclistes?",
-    "views": 5
-   },
-   {
-    "channel": "cugat-media",
     "id": "yCOvo9ZOzVU",
     "published": "2026-12-09",
     "short": false,
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-09T20:20:42+01:00"
+ "fetched": "2026-12-10T09:33:06+01:00"
 }

@@ -1138,6 +1138,32 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326735"
   },
   {
+   "company": "Empresa de servicios Auxiliares",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-10",
+   "hours": "Jornada parcial (80 hores - jornada mensual)",
+   "salary": [
+    1000,
+    1300
+   ],
+   "title": "Auxiliar de servicios cerdanyola 1/2 jornada (h/d)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330403"
+  },
+  {
+   "company": "Mimmng Mantenimiento Sl.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-10",
+   "hours": "Jornada completa",
+   "salary": [
+    2300,
+    2750
+   ],
+   "title": "Técnico/a mantenimiento industrial – montaje, cableado y automatización (h/d)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330409"
+  },
+  {
    "company": "COOPERATIVA DOBLE VIA SCCL",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-09",
@@ -1589,5 +1615,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326806"
   }
  ],
- "fetched": "2026-12-09T20:20:42+01:00"
+ "fetched": "2026-12-10T09:33:06+01:00"
 }
