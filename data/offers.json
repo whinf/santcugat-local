@@ -1,6 +1,71 @@
 {
  "data": [
   {
+   "company": "GROWING UP HR SL",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1500
+   ],
+   "title": "Recepcionista restaurant events.213 (h/d)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330507"
+  },
+  {
+   "company": "Empresa del sector de Recursos Humans",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    2000
+   ],
+   "title": "Cuiner/a alta restauració- 148",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330554"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    1800
+   ],
+   "title": "Tècnic/a superior en comptabilitat i/o finances_34521",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634521"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    2500,
+    2500
+   ],
+   "title": "Enginyer/a de planificació i producció_34579",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634579"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1900,
+    1900
+   ],
+   "title": "Tècnic/a superior en organització i administració d'empreses, en general_34516",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634516"
+  },
+  {
    "company": "TENO CATERING",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-10",
@@ -301,19 +366,6 @@
   {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
-   "date": "2026-11-26",
-   "hours": "Jornada completa",
-   "salary": [
-    1807,
-    1807
-   ],
-   "title": "Digital operations specialist_33061",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633061"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
    "date": "2026-11-24",
    "hours": "Jornada completa",
    "salary": [
@@ -468,19 +520,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328316"
   },
   {
-   "company": "Empresa del sector de Recursos Humans",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-03",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2600
-   ],
-   "title": "148.cuiner/a alta restauració",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328127"
-  },
-  {
    "company": "CRIT INTERIM ESPAÑA ETT,SL",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-10-29",
@@ -606,6 +645,32 @@
    "title": "Monitors/monitores (sant cugat i barberà del vallès)",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326682"
+  },
+  {
+   "company": "opinometre,s.l.",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-11",
+   "hours": "Jornada parcial (20 hores - jornada setmanal)",
+   "salary": [
+    712,
+    1000
+   ],
+   "title": "Enquestadors-ores presencials (rubí)",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330518"
+  },
+  {
+   "company": "Mireia Balasch Lluch",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1600,
+    2200
+   ],
+   "title": "Tècnic/a en farmàcia",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330579"
   },
   {
    "company": "360RECURSOS HUMANOS ETT SL",
@@ -1292,19 +1357,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329884"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1781,
-    1781
-   ],
-   "title": "Encarregat/ada de fabricació de productes tèxtils (ref:33562)",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633562"
-  },
-  {
    "company": "Radan Desinfecciones Técnicas SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-26",
@@ -1640,5 +1692,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326806"
   }
  ],
- "fetched": "2026-12-11T05:40:56+01:00"
+ "fetched": "2026-12-11T23:19:26+01:00"
 }

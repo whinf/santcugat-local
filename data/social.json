@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1274
+    "views": 1275
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 671
+    "views": 672
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 398
+    "views": 401
    },
    {
     "channel": "ajuntament",
@@ -98,6 +98,14 @@
     "views": 61
    },
    {
+    "channel": "cugat-media",
+    "id": "o6YvUSdYMss",
+    "published": "2026-12-08",
+    "short": false,
+    "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
+    "views": 58
+   },
+   {
     "channel": "car",
     "id": "PyqI9WzWY2Y",
     "published": "2026-01-28",
@@ -112,14 +120,6 @@
     "short": false,
     "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
     "views": 57
-   },
-   {
-    "channel": "cugat-media",
-    "id": "o6YvUSdYMss",
-    "published": "2026-12-08",
-    "short": false,
-    "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 56
    },
    {
     "channel": "car",
@@ -138,6 +138,14 @@
     "views": 51
    },
    {
+    "channel": "teatre-auditori",
+    "id": "IPpB4KXm194",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Observin aquests fills de puta",
+    "views": 48
+   },
+   {
     "channel": "car",
     "id": "im8hlRft5ck",
     "published": "2026-01-28",
@@ -146,20 +154,12 @@
     "views": 48
    },
    {
-    "channel": "teatre-auditori",
-    "id": "IPpB4KXm194",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Observin aquests fills de puta",
-    "views": 45
-   },
-   {
     "channel": "cugat-media",
     "id": "IvY3SG39L0g",
     "published": "2026-12-01",
     "short": false,
     "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
-    "views": 45
+    "views": 46
    },
    {
     "channel": "car",
@@ -323,18 +323,18 @@
    },
    {
     "channel": "cugat-media",
-    "id": "p8aEyfp_MDc",
-    "published": "2026-11-30",
-    "short": false,
-    "title": "Les notícies del 30 de novembre",
-    "views": 17
-   },
-   {
-    "channel": "cugat-media",
     "id": "vlFrGD8BqeM",
     "published": "2026-12-10",
     "short": false,
     "title": "Les notícies del 10 de desembre",
+    "views": 19
+   },
+   {
+    "channel": "cugat-media",
+    "id": "p8aEyfp_MDc",
+    "published": "2026-11-30",
+    "short": false,
+    "title": "Les notícies del 30 de novembre",
     "views": 17
    },
    {
@@ -359,6 +359,14 @@
     "published": "2026-12-03",
     "short": true,
     "title": "Una cinquantena de veïns de Valldoreix es concentra davant de l’EMD per reclamar més seguretat",
+    "views": 14
+   },
+   {
+    "channel": "cugat-media",
+    "id": "U2n7G5Sjs8M",
+    "published": "2026-12-11",
+    "short": false,
+    "title": "L'agenda de cap de setmana de Cugat Mèdia",
     "views": 11
    },
    {
@@ -368,14 +376,6 @@
     "short": false,
     "title": "Les notícies del 26 de novembre",
     "views": 7
-   },
-   {
-    "channel": "cugat-media",
-    "id": "-qMoQ2o4bAE",
-    "published": "2026-11-25",
-    "short": true,
-    "title": "El dret a l'habitatge com a condició d'una vida digna per a les dones",
-    "views": 6
    },
    {
     "channel": "cugat-media",
@@ -398,10 +398,10 @@
     "id": "_Ei7Z90XJho",
     "published": "2026-12-10",
     "short": false,
-    "title": "Ple Extraordinari de Pressupost",
+    "title": "Ple Municipal del mes de desembre",
     "views": 0
    }
   ]
  },
- "fetched": "2026-12-11T05:40:56+01:00"
+ "fetched": "2026-12-11T23:19:26+01:00"
 }

@@ -2,6 +2,13 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-11",
+    "id": "2026-12-11-557427-moved_in",
+    "kind": "moved_in",
+    "name": "RENTBAR 6000 SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-236-08"
+   },
+   {
     "date": "2026-12-10",
     "id": "2026-12-10-554975-moved_in",
     "kind": "moved_in",
@@ -2550,6 +2557,7 @@
    "B 476542": "ACUSTICA I SO SISO SL",
    "B 476951": "INSTITUTO DE FORMACION EN ELECTROLISIS PERCUTANEA INTRATISULAR SL",
    "B 478563": "SOLUCIONES LOGISTICAS TERUEL SL",
+   "B 482087": "RENTBAR 6000 SL",
    "B 488123": "NAOS SHIP AND BOAT DESIGN SL",
    "B 491644": "SOONA BEACH SL",
    "B 494421": "KILL THE CLASSICS SL",
@@ -3482,8 +3490,8 @@
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-11T05:40:56+01:00"
+ "fetched": "2026-12-11T23:19:26+01:00"
 }

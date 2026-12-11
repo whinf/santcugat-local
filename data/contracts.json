@@ -1,6 +1,34 @@
 {
  "data": [
   {
+   "amount": 17198220.12,
+   "date": "2026-12-10",
+   "deadline": "2026-12-28T12:00",
+   "id": "3045974/7498/2026",
+   "lots": 5,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Servei de neteja de dependències municipals de l'Ajuntament de Sant Cugat del Vallès i organismes autònoms",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a5c6a33f-1be4-478c-b6fc-321f6dbfde73/300952555",
+   "winners": []
+  },
+  {
+   "amount": 50652.0,
+   "date": "2026-12-10",
+   "deadline": "2026-11-10T12:00",
+   "id": "3045974/36474/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Adjudicació",
+   "title": "Subministrament i instal·lació de nous elements tecnològics per la sala Heura i Ginesta de l'Ajuntament de Sant Cugat del Vallès",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/86d3b965-a2db-400b-9ea7-461d19c48e8b/300955218",
+   "winners": [
+    "Pyme Tech Adviser, S.L"
+   ]
+  },
+  {
    "amount": 64200.0,
    "date": "2026-12-09",
    "deadline": "2026-05-26T12:00",
@@ -249,32 +277,6 @@
    "title": "Servei d’assessorament jurídic, defensa i representació de spm promocions municipals de sant cugat del valles sa",
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/51dc87f0-d127-4ff6-9b78-c3038703146a/300947942",
-   "winners": []
-  },
-  {
-   "amount": 17198220.12,
-   "date": "2026-11-30",
-   "deadline": "2026-12-28T12:00",
-   "id": "3045974/7498/2026",
-   "lots": 5,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Servei de neteja de dependències municipals de l'Ajuntament de Sant Cugat del Vallès i organismes autònoms",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a5c6a33f-1be4-478c-b6fc-321f6dbfde73/300952555",
-   "winners": []
-  },
-  {
-   "amount": 59714.28,
-   "date": "2026-11-30",
-   "deadline": "2026-11-10T12:00",
-   "id": "3045974/36474/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament i instal·lació de nous elements tecnològics per la sala Heura i Ginesta de l'Ajuntament de Sant Cugat del Vallès",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/86d3b965-a2db-400b-9ea7-461d19c48e8b/300955180",
    "winners": []
   },
   {
@@ -662,8 +664,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "RACÓ DEL LLIBRE SL",
-    "DISTRIASVY S.L."
+    "DISTRIASVY S.L.",
+    "RACÓ DEL LLIBRE SL"
    ]
   },
   {
@@ -1002,8 +1004,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "TALHER, S.A.",
     "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
+    "TALHER, S.A.",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -5276,5 +5278,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-11T05:40:56+01:00"
+ "fetched": "2026-12-11T23:19:26+01:00"
 }
