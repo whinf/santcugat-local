@@ -1,6 +1,47 @@
 {
  "data": [
   {
+   "amount": 64200.0,
+   "date": "2026-12-09",
+   "deadline": "2026-05-26T12:00",
+   "id": "3045974/4201/2025",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Formalització",
+   "title": "Serveis d'assistència tècnica per a la redacció, homologació, implantació i manteniment dels documents dels Plans d'Emergència i d'Autoprotecció per equipaments i edificis municipals de Sant Cugat del Vallès i els corresponents simulacres i",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/43c6882c-ab65-4af9-b74f-123d8b7db75b/300863367",
+   "winners": [
+    "PLURAL TECHNICS EPROJECTA, SL"
+   ]
+  },
+  {
+   "amount": 94201.55,
+   "date": "2026-12-09",
+   "deadline": "2026-12-09T12:00",
+   "id": "3045974/33719/2026",
+   "lots": 2,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Obres per l’execució de diversos projectes de millora d’espais públics (Taules pícnic can Mates-Fonts Centre Est-Fonts a Les Planes)",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/b4213e84-dddb-430d-8e9d-a868be472636/300964677",
+   "winners": []
+  },
+  {
+   "amount": 1082852.04,
+   "date": "2026-12-09",
+   "deadline": "2026-10-30T12:00",
+   "id": "3045974/18200/2025",
+   "lots": 2,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Servei de gestió de les instal·lacions municipals de depuració d'aigües EDAR, EDAG, EBAR, EBAP i EBAF",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/8b826011-1082-4d55-a579-cf6718bd7383/300932925",
+   "winners": []
+  },
+  {
    "amount": 769210.16,
    "date": "2026-12-07",
    "deadline": "2026-12-15T12:00",
@@ -537,19 +578,6 @@
    ]
   },
   {
-   "amount": 94201.55,
-   "date": "2026-11-18",
-   "deadline": "2026-12-09T12:00",
-   "id": "3045974/33719/2026",
-   "lots": 2,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Obres per l’execució de diversos projectes de millora d’espais públics (Taules pícnic can Mates-Fonts Centre Est-Fonts a Les Planes)",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/b4213e84-dddb-430d-8e9d-a868be472636/300943013",
-   "winners": []
-  },
-  {
    "amount": 100090.0,
    "date": "2026-11-17",
    "deadline": "2026-10-16T14:00",
@@ -634,8 +662,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "DISTRIASVY S.L.",
-    "RACÓ DEL LLIBRE SL"
+    "RACÓ DEL LLIBRE SL",
+    "DISTRIASVY S.L."
    ]
   },
   {
@@ -747,19 +775,6 @@
    "winners": [
     "IVEMON AMBULANCIES EGARA, S.L."
    ]
-  },
-  {
-   "amount": 1082852.04,
-   "date": "2026-11-09",
-   "deadline": "2026-10-30T12:00",
-   "id": "3045974/18200/2025",
-   "lots": 2,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Servei de gestió de les instal·lacions municipals de depuració d'aigües EDAR, EDAG, EBAR, EBAP i EBAF",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/8b826011-1082-4d55-a579-cf6718bd7383/300932925",
-   "winners": []
   },
   {
    "amount": 310472.89,
@@ -987,8 +1002,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "TALHER, S.A.",
+    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -2325,21 +2340,6 @@
    "type": "Subministraments",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/083ac3be-95fb-481f-a16a-acae998b314a/300846197",
    "winners": []
-  },
-  {
-   "amount": 64200.0,
-   "date": "2026-07-27",
-   "deadline": "2026-05-26T12:00",
-   "id": "3045974/4201/2025",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Adjudicació",
-   "title": "Serveis d'assistència tècnica per a la redacció, homologació, implantació i manteniment dels documents dels Plans d'Emergència i d'Autoprotecció per equipaments i edificis municipals de Sant Cugat del Vallès i els corresponents simulacres i",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/43c6882c-ab65-4af9-b74f-123d8b7db75b/300845627",
-   "winners": [
-    "PLURAL TECHNICS EPROJECTA, SL"
-   ]
   },
   {
    "amount": 12665.0,
@@ -5224,38 +5224,6 @@
    ]
   },
   {
-   "amount": 364162.7,
-   "date": "2025-11-05",
-   "deadline": "2025-05-27T12:00",
-   "id": "3045974/6222/2024",
-   "lots": 3,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Formalització",
-   "title": "Serveis de manteniment i inspecció de la instal·lació de detecció i protecció contra incendis (elements actius) a diferents equipaments municipals.",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/090e59d8-c762-40fa-8ca4-ed1084e60091/300609051",
-   "winners": [
-    "SABICO SEGURIDAD, S.A.",
-    "OCA GLOBAL INSPECCIONES REGLAMENTARIAS,S.A.U.",
-    "PROTEL SYSTEMS SL"
-   ]
-  },
-  {
-   "amount": 16524.0,
-   "date": "2025-11-05",
-   "deadline": "2025-06-17T12:00",
-   "id": "3045974/34556/2024",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Formalització",
-   "title": "Contracte del Servei d'allotjament, manteniment, suport tècnic i desenvolupament de la plataforma web de participació ciutadana decidim.santcugat.cat",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/151ccacc-e764-4063-811d-9af29eb74de2/300608810",
-   "winners": [
-    "OSOIGO SL"
-   ]
-  },
-  {
    "amount": 2130000.0,
    "date": "2025-09-29",
    "deadline": "2027-05-03T12:00",
@@ -5308,5 +5276,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-10T09:33:06+01:00"
+ "fetched": "2026-12-11T05:40:56+01:00"
 }

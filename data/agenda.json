@@ -146,46 +146,6 @@
     "url": ""
    },
    {
-    "category": "Conferències",
-    "end": "2026-12-10",
-    "place": "Centre Grau-Garriga d’Art Tèxtil Contemporani (Can Quitèria)",
-    "source": "ajuntament",
-    "start": "2026-12-10",
-    "time": "18:00",
-    "title": "Punt de trobada, a càrrec d’Óscar Martínez i Teresa Sil",
-    "url": "https://www.santcugat.cat/activitat/punt-de-trobada-a-carrec-doscar-martinez-i-teresa-sil"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-12-10",
-    "place": "Casa de Cultura",
-    "source": "ajuntament",
-    "start": "2026-12-10",
-    "time": "19:00",
-    "title": "Foto Talk Qgat Foto. \"Des de dins i des de fora - la fotografia d’autor\"",
-    "url": "https://www.santcugat.cat/activitat/foto-talk-qgat-foto-des-de-dins-i-des-de-fora-la-fotografia-dautor"
-   },
-   {
-    "category": "Actes literaris",
-    "end": "2026-12-10",
-    "place": "L'Ateneu",
-    "source": "ajuntament",
-    "start": "2026-12-10",
-    "time": "19:00",
-    "title": "Qgat Negre. Presentació de la novel·la \"L’escala de sorra\", de David Cirici",
-    "url": "https://www.santcugat.cat/activitat/qgat-negre-presentacio-de-la-novela-lescala-de-sorra-de-david-cirici"
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-10",
-    "place": "Casal Torreblanca (Bar Bocamoll)",
-    "source": "ajuntament",
-    "start": "2026-12-10",
-    "time": "20:00",
-    "title": "La Pua - Música de Petit Format. Attih Soul",
-    "url": "https://www.santcugat.cat/activitat/la-pua-musica-de-petit-format-attih-soul"
-   },
-   {
     "category": "Teatre i dansa",
     "end": "2026-12-11",
     "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
@@ -721,22 +681,22 @@
   ],
   "permanent": [
    {
-    "category": "Infància",
-    "free": true,
-    "place": "Celler modernista de St. Cugat del Vallès",
-    "source": "gencat",
-    "title": "Visita al Celler modernista de St. Cugat del Vallès",
-    "url": ""
-   },
-   {
     "category": "Exposicions",
     "free": false,
     "place": "Canals Galeria d'Art",
     "source": "gencat",
     "title": "Activitats a Canals, Galeria d'Art",
     "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoic2FudCBjdWdhdCIsImFtYml0cyI6WyJhZ2VuZGE6YW1iaXRzL2FydHMtdmlzdWFscyJdLCJjYXRlZ29yaWVzIjpbImFnZW5kYTpjYXRlZ29yaWVzL2V4cG9zaWNpb25zIl19&page=0"
+   },
+   {
+    "category": "Infància",
+    "free": true,
+    "place": "Celler modernista de St. Cugat del Vallès",
+    "source": "gencat",
+    "title": "Visita al Celler modernista de St. Cugat del Vallès",
+    "url": ""
    }
   ]
  },
- "fetched": "2026-12-10T09:33:06+01:00"
+ "fetched": "2026-12-11T05:40:56+01:00"
 }

@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1272
+    "views": 1274
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 669
+    "views": 671
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-10-31",
     "short": false,
     "title": "Audiència pública del ple d'octubre de 2026",
-    "views": 424
+    "views": 425
    },
    {
     "channel": "teatre-auditori",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 396
+    "views": 398
    },
    {
     "channel": "ajuntament",
@@ -59,19 +59,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "gn9ei0iigYY",
-    "published": "2026-09-24",
-    "short": true,
-    "title": "El BIVA Talent Day torna a Sant Cugat per connectar el talent universitari amb 40 empreses",
-    "views": 237
-   },
-   {
-    "channel": "ajuntament",
     "id": "KrxL4U0yz9Y",
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 166
+    "views": 168
    },
    {
     "channel": "car",
@@ -122,6 +114,14 @@
     "views": 57
    },
    {
+    "channel": "cugat-media",
+    "id": "o6YvUSdYMss",
+    "published": "2026-12-08",
+    "short": false,
+    "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
+    "views": 56
+   },
+   {
     "channel": "car",
     "id": "Vz04OPIgrYI",
     "published": "2026-01-28",
@@ -146,12 +146,12 @@
     "views": 48
    },
    {
-    "channel": "cugat-media",
-    "id": "o6YvUSdYMss",
-    "published": "2026-12-08",
+    "channel": "teatre-auditori",
+    "id": "IPpB4KXm194",
+    "published": "2026-11-26",
     "short": false,
-    "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 44
+    "title": "Observin aquests fills de puta",
+    "views": 45
    },
    {
     "channel": "cugat-media",
@@ -159,15 +159,7 @@
     "published": "2026-12-01",
     "short": false,
     "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
-    "views": 42
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "IPpB4KXm194",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Observin aquests fills de puta",
-    "views": 41
+    "views": 45
    },
    {
     "channel": "car",
@@ -178,12 +170,28 @@
     "views": 38
    },
    {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 37
+   },
+   {
     "channel": "ajuntament",
     "id": "Z8Pdnj0AOVY",
     "published": "2026-11-16",
     "short": true,
     "title": "Jordi Sunyer, investigador de l'ISGLOBAL: Els beneficis d’una gestió sostenible dels espais naturals",
     "views": 37
+   },
+   {
+    "channel": "cugat-media",
+    "id": "BF5jZtzacYk",
+    "published": "2026-12-07",
+    "short": false,
+    "title": "Les notícies del 7 de desembre",
+    "views": 35
    },
    {
     "channel": "car",
@@ -210,28 +218,12 @@
     "views": 35
    },
    {
-    "channel": "cugat-media",
-    "id": "BF5jZtzacYk",
-    "published": "2026-12-07",
-    "short": false,
-    "title": "Les notícies del 7 de desembre",
-    "views": 34
-   },
-   {
     "channel": "car",
     "id": "SkXk1T6_8sU",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
     "views": 34
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
-    "views": 33
    },
    {
     "channel": "car",
@@ -338,6 +330,14 @@
     "views": 17
    },
    {
+    "channel": "cugat-media",
+    "id": "vlFrGD8BqeM",
+    "published": "2026-12-10",
+    "short": false,
+    "title": "Les notícies del 10 de desembre",
+    "views": 17
+   },
+   {
     "channel": "ajuntament",
     "id": "3usQpSiKcHw",
     "published": "2026-11-18",
@@ -360,14 +360,6 @@
     "short": true,
     "title": "Una cinquantena de veïns de Valldoreix es concentra davant de l’EMD per reclamar més seguretat",
     "views": 11
-   },
-   {
-    "channel": "cugat-media",
-    "id": "vlFrGD8BqeM",
-    "published": "2026-12-10",
-    "short": false,
-    "title": "Les notícies del 10 de desembre",
-    "views": 7
    },
    {
     "channel": "cugat-media",
@@ -400,8 +392,16 @@
     "short": true,
     "title": "\"Esmorzar no és l'àpat més important del dia\"",
     "views": 2
+   },
+   {
+    "channel": "ajuntament",
+    "id": "_Ei7Z90XJho",
+    "published": "2026-12-10",
+    "short": false,
+    "title": "Ple Extraordinari de Pressupost",
+    "views": 0
    }
   ]
  },
- "fetched": "2026-12-10T09:33:06+01:00"
+ "fetched": "2026-12-11T05:40:56+01:00"
 }
