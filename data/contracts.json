@@ -1,6 +1,118 @@
 {
  "data": [
   {
+   "amount": 2400.0,
+   "date": "2026-12-11",
+   "deadline": "",
+   "id": "3045974/45096/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Adjudicació",
+   "title": "Contracte serveis de l'acord de defensa jurídica municipal en el RCA núm. 607/2024 interposat per Bruno Roca i que tramita la SCA del TI de BCN plaça núm. 9",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/44041720-0352-4bc8-be48-50a9dd372c5a/300963081",
+   "winners": [
+    "FJM Advocats, SLP"
+   ]
+  },
+  {
+   "amount": 3042.22,
+   "date": "2026-12-11",
+   "deadline": "",
+   "id": "3045974/40980/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Adjudicació",
+   "title": "Contracte basat d'acord marc de serveis de defensa jurídica del RCA núm. 335/2024 interposat per Ana María Álvarez i que tramita la SCA del TI de BCN plaça núm. 5",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a5ca5a5d-ca31-4f1a-bd5b-8a0ae238843e/300963134",
+   "winners": [
+    "Barcelona Espai Legal Advocats, SLP"
+   ]
+  },
+  {
+   "amount": 8028.45,
+   "date": "2026-12-11",
+   "deadline": "2026-11-12T12:00",
+   "id": "3045974/25723/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Adquisició de mobiliari, consistent en cadires, taules, bucs i safates per Serveis Socials",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/83a8de7e-2211-4d22-8d4d-8ce56384b559/300968194",
+   "winners": []
+  },
+  {
+   "amount": 61627.06,
+   "date": "2026-12-11",
+   "deadline": "2026-06-23T12:00",
+   "id": "3045974/16271/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Formalització",
+   "title": "Obres de Pacificació del carrer Pompeu Fabra, entre Rambla Baixador i Passeig del Roser, al barri de Mira-sol",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c1c6be83-5de3-47f1-b427-51ce180cf37a/300968285",
+   "winners": [
+    "BARCINO GRUP OBRES I SERVEIS SL"
+   ]
+  },
+  {
+   "amount": 22383.9,
+   "date": "2026-12-11",
+   "deadline": "2026-11-09T14:00",
+   "id": "28027859/913143/26",
+   "lots": 2,
+   "organ": "Àrea Metropolitana de Barcelona",
+   "phase": "Anul·lació",
+   "title": "contracte administratiu de serveis consistent en les actuacions de reposicions i millores a la planta de compostatge de Sant Cugat del Vallès",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/43895e91-d5ac-46dd-9cc7-663e5fe7b03c/300967529",
+   "winners": []
+  },
+  {
+   "amount": 173479.95,
+   "date": "2026-12-11",
+   "deadline": "2026-11-03T14:00",
+   "id": "28027859/908845/26",
+   "lots": 0,
+   "organ": "Àrea Metropolitana de Barcelona",
+   "phase": "Adjudicació",
+   "title": "Subministrament i muntatge de l’aparcament d’alta capacitat per a bicicletes a l’estació de ferrocarrils “Sant Cugat Centre” a Sant Cugat del Vallès (Xarxa Bicibox).",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5a84c146-1acb-4dc6-b9b4-cbed42f0c60e/300967979",
+   "winners": [
+    "BENITO URBAN, SLU"
+   ]
+  },
+  {
+   "amount": 83643.0,
+   "date": "2026-12-11",
+   "deadline": "2027-01-26T12:00",
+   "id": "202231/CU-2027-29",
+   "lots": 3,
+   "organ": "Departament de Cultura",
+   "phase": "Anunci de licitació",
+   "title": "Treballs de conservació i restauració de diversos fons documentals i fotogràfics ingressats a l'Arxiu Nacional de Catalunya, a realitzar durant el 2027",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3f4286d5-3ce6-43e6-b449-c4294b232916/300967354",
+   "winners": []
+  },
+  {
+   "amount": 90453.1,
+   "date": "2026-12-11",
+   "deadline": "2026-12-29T23:59",
+   "id": "17950902/796/2026",
+   "lots": 0,
+   "organ": "Entitat Municipal Descentralitzada de Valldoreix",
+   "phase": "Anunci de licitació",
+   "title": "Contracte de serveis de la contractació del servei de biblioteca per a la gestió i dinamització del Biblioaccés Vall d'Or.",
+   "type": "Contracte de serveis especials (annex IV)",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c1179ea-8c25-47a6-a1b8-199efe6b431b/300966815",
+   "winners": []
+  },
+  {
    "amount": 17198220.12,
    "date": "2026-12-10",
    "deadline": "2026-12-28T12:00",
@@ -623,19 +735,6 @@
    ]
   },
   {
-   "amount": 193364.91,
-   "date": "2026-11-16",
-   "deadline": "2026-11-03T14:00",
-   "id": "28027859/908845/26",
-   "lots": 0,
-   "organ": "Àrea Metropolitana de Barcelona",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament i muntatge de l’aparcament d’alta capacitat per a bicicletes a l’estació de ferrocarrils “Sant Cugat Centre” a Sant Cugat del Vallès (Xarxa Bicibox).",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5a84c146-1acb-4dc6-b9b4-cbed42f0c60e/300939368",
-   "winners": []
-  },
-  {
    "amount": 69975.0,
    "date": "2026-11-16",
    "deadline": "2026-09-15T12:00",
@@ -1010,19 +1109,6 @@
    ]
   },
   {
-   "amount": 8028.45,
-   "date": "2026-10-28",
-   "deadline": "2026-11-12T12:00",
-   "id": "3045974/25723/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Adquisició de mobiliari, consistent en cadires, taules, bucs i safates per Serveis Socials",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/83a8de7e-2211-4d22-8d4d-8ce56384b559/300921449",
-   "winners": []
-  },
-  {
    "amount": 5796.25,
    "date": "2026-10-27",
    "deadline": "",
@@ -1066,19 +1152,6 @@
    "winners": [
     "EXCAVACIONES Y CNES GIRU06, SL"
    ]
-  },
-  {
-   "amount": 22383.9,
-   "date": "2026-10-26",
-   "deadline": "2026-11-09T14:00",
-   "id": "28027859/913143/26",
-   "lots": 2,
-   "organ": "Àrea Metropolitana de Barcelona",
-   "phase": "Anunci de licitació",
-   "title": "contracte administratiu de serveis consistent en les actuacions de reposicions i millores a la planta de compostatge de Sant Cugat del Vallès",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/43895e91-d5ac-46dd-9cc7-663e5fe7b03c/300917581",
-   "winners": []
   },
   {
    "amount": 83844.63,
@@ -1137,21 +1210,6 @@
    "type": "Obres",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/1a3c82e5-7ea6-42eb-a384-22b3506b4189/300917500",
    "winners": []
-  },
-  {
-   "amount": 61627.06,
-   "date": "2026-10-23",
-   "deadline": "2026-06-23T12:00",
-   "id": "3045974/16271/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Adjudicació",
-   "title": "Obres de Pacificació del carrer Pompeu Fabra, entre Rambla Baixador i Passeig del Roser, al barri de Mira-sol",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c1c6be83-5de3-47f1-b427-51ce180cf37a/300918267",
-   "winners": [
-    "BARCINO GRUP OBRES I SERVEIS SL"
-   ]
   },
   {
    "amount": 8169.32,
@@ -5263,20 +5321,7 @@
    "type": "Subministraments",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/1100c556-696e-487d-96d6-8c6413699403/300294356",
    "winners": []
-  },
-  {
-   "amount": 122727.3,
-   "date": "2024-04-16",
-   "deadline": "2026-12-11T12:00",
-   "id": "3045974/114/2023 - 28409/2023",
-   "lots": 4,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Sistema dinàmic d'adquisició de material d'oficina per a les dependències de l'Ajuntament de Sant Cugat del Vallès",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e3163669-1fb2-4dea-ad21-dea35596379d/300109466",
-   "winners": []
   }
  ],
- "fetched": "2026-12-11T23:19:26+01:00"
+ "fetched": "2026-12-12T21:59:30+01:00"
 }

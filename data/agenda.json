@@ -146,26 +146,6 @@
     "url": ""
    },
    {
-    "category": "Teatre i dansa",
-    "end": "2026-12-11",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-11",
-    "time": "20:00",
-    "title": "Teatre. \"Dakota\"",
-    "url": "https://www.santcugat.cat/activitat/teatre-dakota"
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-11",
-    "place": "Casal Torreblanca",
-    "source": "ajuntament",
-    "start": "2026-12-11",
-    "time": "20:30",
-    "title": "Lady Luck, en concert",
-    "url": "https://www.santcugat.cat/activitat/lady-luck-en-concert"
-   },
-   {
     "category": "Infància",
     "end": "2026-12-12",
     "place": "Plaça Lluis Millet",
@@ -681,22 +661,22 @@
   ],
   "permanent": [
    {
-    "category": "Exposicions",
-    "free": false,
-    "place": "Canals Galeria d'Art",
-    "source": "gencat",
-    "title": "Activitats a Canals, Galeria d'Art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoic2FudCBjdWdhdCIsImFtYml0cyI6WyJhZ2VuZGE6YW1iaXRzL2FydHMtdmlzdWFscyJdLCJjYXRlZ29yaWVzIjpbImFnZW5kYTpjYXRlZ29yaWVzL2V4cG9zaWNpb25zIl19&page=0"
-   },
-   {
     "category": "Infància",
     "free": true,
     "place": "Celler modernista de St. Cugat del Vallès",
     "source": "gencat",
     "title": "Visita al Celler modernista de St. Cugat del Vallès",
     "url": ""
+   },
+   {
+    "category": "Exposicions",
+    "free": false,
+    "place": "Canals Galeria d'Art",
+    "source": "gencat",
+    "title": "Activitats a Canals, Galeria d'Art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoic2FudCBjdWdhdCIsImFtYml0cyI6WyJhZ2VuZGE6YW1iaXRzL2FydHMtdmlzdWFscyJdLCJjYXRlZ29yaWVzIjpbImFnZW5kYTpjYXRlZ29yaWVzL2V4cG9zaWNpb25zIl19&page=0"
    }
   ]
  },
- "fetched": "2026-12-11T23:19:26+01:00"
+ "fetched": "2026-12-12T21:59:30+01:00"
 }

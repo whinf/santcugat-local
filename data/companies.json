@@ -2386,51 +2386,6 @@
     "kind": "new",
     "name": "SUCCESS TECHNOLOGIES EUROPE S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-08"
-   },
-   {
-    "activity": "La comercializacion, distribucion y venta al por mayor y al por menor de calzado tecnico de alto rendimiento para la…",
-    "capital": 3000.0,
-    "date": "2026-08-13",
-    "id": "2026-08-13-376735-new",
-    "kind": "new",
-    "name": "ODORI DANCE APPAREL S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-155-08"
-   },
-   {
-    "capital": 7000.0,
-    "date": "2026-08-13",
-    "id": "2026-08-13-376730-capital",
-    "kind": "capital",
-    "name": "MAIA CARE SOLUTIONS S.L.",
-    "total": 10000.0,
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-155-08"
-   },
-   {
-    "activity": "La produccion y venta de productos agricolas",
-    "capital": 3000.0,
-    "date": "2026-08-13",
-    "id": "2026-08-13-376604-new",
-    "kind": "new",
-    "name": "HIERBAS DEL RIO S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-155-08"
-   },
-   {
-    "activity": "Objeto principal la realizacion de actividades relacionadas con la adquisicion, tenencia y compraventa de valores…",
-    "capital": 3000.0,
-    "date": "2026-08-13",
-    "id": "2026-08-13-376554-new",
-    "kind": "new",
-    "name": "HOSSNEHURT GROUP S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-155-08"
-   },
-   {
-    "capital": 4020.0,
-    "date": "2026-08-13",
-    "id": "2026-08-13-376532-capital",
-    "kind": "capital",
-    "name": "VIANTRA S.L.",
-    "total": 7020.0,
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-155-08"
    }
   ],
   "known": {
@@ -3493,5 +3448,5 @@
   "last": "2026-12-11",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-11T23:19:26+01:00"
+ "fetched": "2026-12-12T21:59:30+01:00"
 }
