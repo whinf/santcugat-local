@@ -2336,56 +2336,6 @@
     "kind": "moved_in",
     "name": "2005 INVERECO SL",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-157-08"
-   },
-   {
-    "date": "2026-08-14",
-    "id": "2026-08-14-378737-moved_in",
-    "kind": "moved_in",
-    "name": "CATALANA MEDICOQUIRURGICA SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-08"
-   },
-   {
-    "date": "2026-08-14",
-    "id": "2026-08-14-378737-closed",
-    "kind": "closed",
-    "name": "CATALANA MEDICOQUIRURGICA SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-08"
-   },
-   {
-    "activity": "La promocion inmobiliaria, adquisicion, construccion, rehabilitacion, urbanizacion, parcelacion, compraventa y…",
-    "capital": 3000.0,
-    "date": "2026-08-14",
-    "id": "2026-08-14-378686-new",
-    "kind": "new",
-    "name": "ALELLA HILLS S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-08"
-   },
-   {
-    "activity": "La importacion, exportacion y venta de aparatos electronicos",
-    "capital": 3000.0,
-    "date": "2026-08-14",
-    "id": "2026-08-14-378669-new",
-    "kind": "new",
-    "name": "VAROTIS SOLUTIONS S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-08"
-   },
-   {
-    "activity": "Servicios de bebidas",
-    "capital": 60000.0,
-    "date": "2026-08-14",
-    "id": "2026-08-14-378543-new",
-    "kind": "new",
-    "name": "MERCADIS BCN S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-08"
-   },
-   {
-    "activity": "Otras actividades de consultoria de gestion empresarial",
-    "capital": 10.0,
-    "date": "2026-08-14",
-    "id": "2026-08-14-378522-new",
-    "kind": "new",
-    "name": "SUCCESS TECHNOLOGIES EUROPE S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-156-08"
    }
   ],
   "known": {
@@ -3445,8 +3395,8 @@
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-11",
+  "last": "2026-12-12",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-12T21:59:30+01:00"
+ "fetched": "2026-12-13T21:16:33+01:00"
 }

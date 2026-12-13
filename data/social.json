@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1276
+    "views": 1279
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 673
+    "views": 677
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 401
+    "views": 402
    },
    {
     "channel": "ajuntament",
@@ -82,19 +82,19 @@
     "views": 83
    },
    {
-    "channel": "teatre-auditori",
-    "id": "1VF6GZVbHTA",
-    "published": "2026-06-12",
-    "short": false,
-    "title": "Escoles a Escena 2026-27",
-    "views": 67
-   },
-   {
     "channel": "cugat-media",
     "id": "o6YvUSdYMss",
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
+    "views": 82
+   },
+   {
+    "channel": "teatre-auditori",
+    "id": "1VF6GZVbHTA",
+    "published": "2026-06-12",
+    "short": false,
+    "title": "Escoles a Escena 2026-27",
     "views": 67
    },
    {
@@ -130,6 +130,14 @@
     "views": 55
    },
    {
+    "channel": "cugat-media",
+    "id": "IvY3SG39L0g",
+    "published": "2026-12-01",
+    "short": false,
+    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
+    "views": 52
+   },
+   {
     "channel": "ajuntament",
     "id": "G9tSk0xRwTo",
     "published": "2026-09-24",
@@ -138,20 +146,12 @@
     "views": 51
    },
    {
-    "channel": "cugat-media",
-    "id": "IvY3SG39L0g",
-    "published": "2026-12-01",
-    "short": false,
-    "title": "Conxita Àvila, biòloga marina especialista en els ecosistemes marins de l'Antàrtida",
-    "views": 50
-   },
-   {
     "channel": "teatre-auditori",
     "id": "IPpB4KXm194",
     "published": "2026-11-26",
     "short": false,
     "title": "Observin aquests fills de puta",
-    "views": 48
+    "views": 49
    },
    {
     "channel": "car",
@@ -167,7 +167,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "Temporada febrer maig 2027",
-    "views": 38
+    "views": 44
    },
    {
     "channel": "car",
@@ -290,6 +290,14 @@
     "views": 28
    },
    {
+    "channel": "ajuntament",
+    "id": "zhbM_t68teA",
+    "published": "2026-11-27",
+    "short": false,
+    "title": "Sant Cugat del Vallès",
+    "views": 25
+   },
+   {
     "channel": "car",
     "id": "JwCee6WLQbQ",
     "published": "2026-01-28",
@@ -306,14 +314,6 @@
     "views": 23
    },
    {
-    "channel": "ajuntament",
-    "id": "zhbM_t68teA",
-    "published": "2026-11-27",
-    "short": false,
-    "title": "Sant Cugat del Vallès",
-    "views": 23
-   },
-   {
     "channel": "cugat-media",
     "id": "2td7pQtSh-E",
     "published": "2026-12-04",
@@ -327,7 +327,7 @@
     "published": "2026-12-10",
     "short": false,
     "title": "Les notícies del 10 de desembre",
-    "views": 19
+    "views": 20
    },
    {
     "channel": "cugat-media",
@@ -355,19 +355,19 @@
    },
    {
     "channel": "cugat-media",
+    "id": "U2n7G5Sjs8M",
+    "published": "2026-12-11",
+    "short": false,
+    "title": "L'agenda de cap de setmana de Cugat Mèdia",
+    "views": 15
+   },
+   {
+    "channel": "cugat-media",
     "id": "_Gz-CbN1Wq4",
     "published": "2026-12-03",
     "short": true,
     "title": "Una cinquantena de veïns de Valldoreix es concentra davant de l’EMD per reclamar més seguretat",
     "views": 14
-   },
-   {
-    "channel": "cugat-media",
-    "id": "U2n7G5Sjs8M",
-    "published": "2026-12-11",
-    "short": false,
-    "title": "L'agenda de cap de setmana de Cugat Mèdia",
-    "views": 11
    },
    {
     "channel": "cugat-media",
@@ -383,7 +383,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "Les notícies del 9 de desembre",
-    "views": 3
+    "views": 4
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-12T21:59:30+01:00"
+ "fetched": "2026-12-13T21:16:33+01:00"
 }

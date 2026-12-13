@@ -84,16 +84,6 @@
    },
    {
     "category": "Exposicions",
-    "end": "2026-12-12",
-    "place": "Oficina d'Atenció Ciutadana",
-    "source": "ajuntament",
-    "start": "2026-11-03",
-    "time": "08:00",
-    "title": "Exposició. \"Casa Aymat. Documents per la memòria\"",
-    "url": "https://www.santcugat.cat/activitat/exposicio-casa-aymat-documents-per-la-memoria"
-   },
-   {
-    "category": "Exposicions",
     "end": "2027-05-31",
     "place": "Casa Aymat",
     "source": "ajuntament",
@@ -144,56 +134,6 @@
     "time": "Dimecres 9 de desembre, a les 17 h Dijous 10 de desembre, a les 10.30 h Dimecres 16 de des",
     "title": "Visita guiada a l'Arxiu Nacional de Catalunya",
     "url": ""
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-12",
-    "place": "Plaça Lluis Millet",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "10:00",
-    "title": "Art en família. Telers al carrer",
-    "url": "https://www.santcugat.cat/activitat/art-en-familia-telers-al-carrer0"
-   },
-   {
-    "category": "Cursos i tallers",
-    "end": "2026-12-12",
-    "place": "Casal Torreblanca",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "11:00",
-    "title": "Receptes amb bolets",
-    "url": "https://www.santcugat.cat/activitat/receptes-amb-bolets"
-   },
-   {
-    "category": "Rutes i visites",
-    "end": "2026-12-12",
-    "place": "Museu del Monestir",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "12:00",
-    "title": "Visita comentada a l’exposició \"La ciutat que m’habita\", de Paco Minuesa",
-    "url": "https://www.santcugat.cat/activitat/visita-comentada-a-lexposicio-la-ciutat-que-mhabita-de-paco-minuesa51"
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-12",
-    "place": "Casal Torreblanca",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "17:30",
-    "title": "3r Open Mic",
-    "url": "https://www.santcugat.cat/activitat/3r-open-mic"
-   },
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-12-12",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "20:00",
-    "title": "Dansa. Toni Mira amb \"Tempo\"",
-    "url": "https://www.santcugat.cat/activitat/dansa-toni-mira-amb-tempo"
    },
    {
     "category": "Música",
@@ -661,22 +601,22 @@
   ],
   "permanent": [
    {
-    "category": "Infància",
-    "free": true,
-    "place": "Celler modernista de St. Cugat del Vallès",
-    "source": "gencat",
-    "title": "Visita al Celler modernista de St. Cugat del Vallès",
-    "url": ""
-   },
-   {
     "category": "Exposicions",
     "free": false,
     "place": "Canals Galeria d'Art",
     "source": "gencat",
     "title": "Activitats a Canals, Galeria d'Art",
     "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoic2FudCBjdWdhdCIsImFtYml0cyI6WyJhZ2VuZGE6YW1iaXRzL2FydHMtdmlzdWFscyJdLCJjYXRlZ29yaWVzIjpbImFnZW5kYTpjYXRlZ29yaWVzL2V4cG9zaWNpb25zIl19&page=0"
+   },
+   {
+    "category": "Infància",
+    "free": true,
+    "place": "Celler modernista de St. Cugat del Vallès",
+    "source": "gencat",
+    "title": "Visita al Celler modernista de St. Cugat del Vallès",
+    "url": ""
    }
   ]
  },
- "fetched": "2026-12-12T21:59:30+01:00"
+ "fetched": "2026-12-13T21:16:33+01:00"
 }

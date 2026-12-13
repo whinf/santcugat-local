@@ -624,29 +624,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326861"
   },
   {
-   "company": "SANED",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Cap de cuina (sant cugat del vallès)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326666"
-  },
-  {
-   "company": "COOPERATIVA DOBLE VIA SCCL",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-13",
-   "hours": "Jornada parcial matí (1 hores - jornada diaria)",
-   "salary": [
-    150,
-    160
-   ],
-   "title": "Monitors/monitores (sant cugat i barberà del vallès)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326682"
-  },
-  {
    "company": "opinometre,s.l.",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-11",
@@ -1228,19 +1205,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326783"
   },
   {
-   "company": "PARCS I JARDINS CATALUNYA, S.L.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada completa",
-   "salary": [
-    2800,
-    3000
-   ],
-   "title": "Responsable contable financiero/a senior (h/m)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326735"
-  },
-  {
    "company": "Empresa de servicios Auxiliares",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-10",
@@ -1591,16 +1555,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326813"
   },
   {
-   "company": "Empresa Sector Empresarial",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada indiferent",
-   "salary": [],
-   "title": "Tècnic/a d'administració",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326669"
-  },
-  {
    "company": "Instal.lacions Fogasel, S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-02",
@@ -1692,5 +1646,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326806"
   }
  ],
- "fetched": "2026-12-12T21:59:30+01:00"
+ "fetched": "2026-12-13T21:16:33+01:00"
 }
