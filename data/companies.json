@@ -2,6 +2,58 @@
  "data": {
   "events": [
    {
+    "capital": 38000.0,
+    "date": "2026-12-14",
+    "id": "2026-12-14-560032-capital",
+    "kind": "capital",
+    "name": "AUSTRALEX 1712 S.L.",
+    "total": 43870.0,
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+   },
+   {
+    "activity": "Cnae: 7020 otras actividades de consultoria de gestion empresarial. ademas la sociedad podra realizar las siguientes…",
+    "capital": 3000.0,
+    "date": "2026-12-14",
+    "id": "2026-12-14-559981-new",
+    "kind": "new",
+    "name": "XSARCEDA MANAGEMENT S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+   },
+   {
+    "activity": "El arrendamiento, subarrendamiento, cesion de uso y explotacion por cualquier titulo, por cuenta propia, de toda…",
+    "capital": 3000.0,
+    "date": "2026-12-14",
+    "id": "2026-12-14-559873-new",
+    "kind": "new",
+    "name": "ROCAVIBA VILLAS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+   },
+   {
+    "activity": "La gestion y administracion de titulos valores representativos del patrimonio neto de sociedades y otras entidades,…",
+    "capital": 16000000.0,
+    "date": "2026-12-14",
+    "id": "2026-12-14-559781-new",
+    "kind": "new",
+    "name": "FAJULA FAMILY HOLDING S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+   },
+   {
+    "date": "2026-12-14",
+    "id": "2026-12-14-559697-moved_in",
+    "kind": "moved_in",
+    "name": "DOPYC SERVICIOS INTEGRALES EDIFICACION SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+   },
+   {
+    "activity": "Comercio al por menor de prendas de vestir",
+    "capital": 1000.0,
+    "date": "2026-12-14",
+    "id": "2026-12-14-559645-new",
+    "kind": "new",
+    "name": "MINA SWIMWEAR S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+   },
+   {
     "date": "2026-12-11",
     "id": "2026-12-11-557427-moved_in",
     "kind": "moved_in",
@@ -2463,6 +2515,7 @@
    "B 476951": "INSTITUTO DE FORMACION EN ELECTROLISIS PERCUTANEA INTRATISULAR SL",
    "B 478563": "SOLUCIONES LOGISTICAS TERUEL SL",
    "B 482087": "RENTBAR 6000 SL",
+   "B 485507": "DOPYC SERVICIOS INTEGRALES EDIFICACION SL",
    "B 488123": "NAOS SHIP AND BOAT DESIGN SL",
    "B 491644": "SOONA BEACH SL",
    "B 494421": "KILL THE CLASSICS SL",
@@ -3390,13 +3443,17 @@
    "B 667824": "MARGAUX SHOES S.L.",
    "B 667839": "INVERSIONES COLIBRI 2050 S.L.",
    "B 667843": "TRACTAMENTS HIGIENIC-SANITARIS DEL LLEVANT S.L.",
+   "B 667912": "FAJULA FAMILY HOLDING S.L.",
    "B 667918": "PROTYLEM S.L.",
+   "B 668011": "MINA SWIMWEAR S.L.",
+   "B 668046": "ROCAVIBA VILLAS S.L.",
+   "B 668064": "XSARCEDA MANAGEMENT S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-12",
+  "last": "2026-12-14",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-13T21:16:33+01:00"
+ "fetched": "2026-12-15T00:15:00+01:00"
 }

@@ -54,16 +54,6 @@
    },
    {
     "category": "Exposicions",
-    "end": "2026-12-13",
-    "place": "Museu del Monestir",
-    "source": "ajuntament",
-    "start": "2026-09-16",
-    "time": "10:30",
-    "title": "Exposició. \"La ciutat que m'habita\", de Paco Minuesa",
-    "url": "https://www.santcugat.cat/activitat/exposicio-la-ciutat-que-mhabita-de-paco-minuesa"
-   },
-   {
-    "category": "Exposicions",
     "end": "2026-12-15",
     "place": "Espai Lluís Ribas",
     "source": "ajuntament",
@@ -71,16 +61,6 @@
     "time": "12:00",
     "title": "Exposició. \"A aquestes dones\", de Lluís Ribas",
     "url": "https://www.santcugat.cat/activitat/exposicio-a-aquestes-dones-de-lluis-ribas"
-   },
-   {
-    "category": "Exposicions",
-    "end": "2026-12-13",
-    "place": "Centre Grau-Garriga d’Art Tèxtil Contemporani (Can Quitèria)",
-    "source": "ajuntament",
-    "start": "2026-10-22",
-    "time": "10:00",
-    "title": "Exposició. \"Punt i a part\", de Teresa Sil",
-    "url": "https://www.santcugat.cat/activitat/exposicio-punt-i-a-part-de-teresa-sil"
    },
    {
     "category": "Exposicions",
@@ -134,16 +114,6 @@
     "time": "Dimecres 9 de desembre, a les 17 h Dijous 10 de desembre, a les 10.30 h Dimecres 16 de des",
     "title": "Visita guiada a l'Arxiu Nacional de Catalunya",
     "url": ""
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-13",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-13",
-    "time": "19:00",
-    "title": "Concert. Andrea Motis Trio",
-    "url": "https://www.santcugat.cat/activitat/concert-andrea-motis-trio"
    },
    {
     "category": "Altres activitats",
@@ -601,22 +571,22 @@
   ],
   "permanent": [
    {
-    "category": "Exposicions",
-    "free": false,
-    "place": "Canals Galeria d'Art",
-    "source": "gencat",
-    "title": "Activitats a Canals, Galeria d'Art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoic2FudCBjdWdhdCIsImFtYml0cyI6WyJhZ2VuZGE6YW1iaXRzL2FydHMtdmlzdWFscyJdLCJjYXRlZ29yaWVzIjpbImFnZW5kYTpjYXRlZ29yaWVzL2V4cG9zaWNpb25zIl19&page=0"
-   },
-   {
     "category": "Infància",
     "free": true,
     "place": "Celler modernista de St. Cugat del Vallès",
     "source": "gencat",
     "title": "Visita al Celler modernista de St. Cugat del Vallès",
     "url": ""
+   },
+   {
+    "category": "Exposicions",
+    "free": false,
+    "place": "Canals Galeria d'Art",
+    "source": "gencat",
+    "title": "Activitats a Canals, Galeria d'Art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoic2FudCBjdWdhdCIsImFtYml0cyI6WyJhZ2VuZGE6YW1iaXRzL2FydHMtdmlzdWFscyJdLCJjYXRlZ29yaWVzIjpbImFnZW5kYTpjYXRlZ29yaWVzL2V4cG9zaWNpb25zIl19&page=0"
    }
   ]
  },
- "fetched": "2026-12-13T21:16:33+01:00"
+ "fetched": "2026-12-15T00:15:00+01:00"
 }
