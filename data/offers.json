@@ -3,6 +3,19 @@
   {
    "company": "GROWING UP HR SL",
    "contract": "Contracte laboral indefinit",
+   "date": "2026-12-15",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    1800
+   ],
+   "title": "Tècnic/a de manteniment multiservei - sant cugat. 217",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330711"
+  },
+  {
+   "company": "GROWING UP HR SL",
+   "contract": "Contracte laboral indefinit",
    "date": "2026-12-14",
    "hours": "Jornada completa",
    "salary": [
@@ -585,30 +598,17 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327081"
   },
   {
-   "company": "Empresa de Recursos Humans",
+   "company": "GROWING UP HR SL",
    "contract": "Contracte laboral indefinit",
-   "date": "2026-10-16",
+   "date": "2026-12-15",
    "hours": "Jornada completa",
    "salary": [
     2500,
     2500
    ],
-   "title": "Cap de sala",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327021"
-  },
-  {
-   "company": "TOYS CENTRE SL",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-16",
-   "hours": "Jornada parcial (20 hores - jornada setmanal)",
-   "salary": [
-    757,
-    757
-   ],
-   "title": "Ajudants/antes de botiga joguines ( campanya nadal) - sant cugat (cc comercial)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327038"
+   "title": "Responsable de departament tècnic – sector industrial (rubí). 216(h/d)",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330703"
   },
   {
    "company": "Empresa Sector Servicios",
@@ -1015,19 +1015,6 @@
    "date": "2026-11-18",
    "hours": "Jornada completa",
    "salary": [
-    1616,
-    1616
-   ],
-   "title": "Manipulador/a amb certificat de discapacitat a rubí (codi: 7508)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329158"
-  },
-  {
-   "company": "AJUNTAMENT DE RUBI",
-   "contract": "Contracte laboral temporal (12 mesos)",
-   "date": "2026-11-18",
-   "hours": "Jornada completa",
-   "salary": [
     1539,
     1539
    ],
@@ -1114,19 +1101,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631647"
   },
   {
-   "company": "AJUNTAMENT DE RUBI",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-11-06",
-   "hours": "Jornada parcial (20 hores - jornada setmanal)",
-   "salary": [
-    816,
-    816
-   ],
-   "title": "Personal encarregat d'instal·lació (codi: 7703)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328451"
-  },
-  {
    "company": "DINAT2006",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-06",
@@ -1190,6 +1164,19 @@
    "title": "Professional especialista per rubi -vidres amb pèrtiga i tractament de terres amb maquinària -id 75047-",
    "town": "RUBÍ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327450"
+  },
+  {
+   "company": "EMPRESA MANTENIMENT",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-15",
+   "hours": "Jornada completa",
+   "salary": [
+    1400,
+    1500
+   ],
+   "title": "Operario/a de limpieza industrial – brigada móvil | 39h semanales",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330690"
   },
   {
    "company": "Empresa de servicios Auxiliares",
@@ -1492,6 +1479,19 @@
   {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
+   "date": "2026-12-15",
+   "hours": "Jornada completa",
+   "salary": [
+    2141,
+    2141
+   ],
+   "title": "Responsable d'oficina tècnica sector construcció",
+   "town": "SANT QUIRZE DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634425"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
    "date": "2026-12-14",
    "hours": "Jornada completa",
    "salary": [
@@ -1581,5 +1581,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-15T00:15:00+01:00"
+ "fetched": "2026-12-16T02:29:02+01:00"
 }

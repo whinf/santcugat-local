@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1281
+    "views": 1283
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,15 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 678
+    "views": 685
+   },
+   {
+    "channel": "teatre-auditori",
+    "id": "OIMBaC6bWr8",
+    "published": "2026-09-29",
+    "short": false,
+    "title": "The Book of Mormon",
+    "views": 426
    },
    {
     "channel": "ajuntament",
@@ -40,14 +48,6 @@
     "short": false,
     "title": "Audiència pública del ple d'octubre de 2026",
     "views": 425
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "OIMBaC6bWr8",
-    "published": "2026-09-29",
-    "short": false,
-    "title": "The Book of Mormon",
-    "views": 403
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 98
+    "views": 103
    },
    {
     "channel": "car",
@@ -138,6 +138,14 @@
     "views": 55
    },
    {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 52
+   },
+   {
     "channel": "ajuntament",
     "id": "G9tSk0xRwTo",
     "published": "2026-09-24",
@@ -152,14 +160,6 @@
     "short": false,
     "title": "Observin aquests fills de puta",
     "views": 50
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
-    "views": 48
    },
    {
     "channel": "car",
@@ -247,6 +247,14 @@
     "published": "2026-12-03",
     "short": false,
     "title": "Les notícies del 3 de desembre",
+    "views": 32
+   },
+   {
+    "channel": "ajuntament",
+    "id": "zhbM_t68teA",
+    "published": "2026-11-27",
+    "short": false,
+    "title": "Sant Cugat del Vallès",
     "views": 31
    },
    {
@@ -266,12 +274,12 @@
     "views": 30
    },
    {
-    "channel": "ajuntament",
-    "id": "zhbM_t68teA",
-    "published": "2026-11-27",
+    "channel": "cugat-media",
+    "id": "60B9eoPjEO8",
+    "published": "2026-12-14",
     "short": false,
-    "title": "Sant Cugat del Vallès",
-    "views": 30
+    "title": "Les notícies del 14 de desembre",
+    "views": 29
    },
    {
     "channel": "car",
@@ -298,14 +306,6 @@
     "views": 28
    },
    {
-    "channel": "cugat-media",
-    "id": "60B9eoPjEO8",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "Les notícies del 14 de desembre",
-    "views": 27
-   },
-   {
     "channel": "car",
     "id": "JwCee6WLQbQ",
     "published": "2026-01-28",
@@ -327,7 +327,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "L'agenda del cap de setmana",
-    "views": 21
+    "views": 22
    },
    {
     "channel": "cugat-media",
@@ -336,6 +336,14 @@
     "short": false,
     "title": "Les notícies del 10 de desembre",
     "views": 20
+   },
+   {
+    "channel": "cugat-media",
+    "id": "hRmyBAMt5WI",
+    "published": "2026-12-15",
+    "short": false,
+    "title": "Les notícies del 15 de desembre",
+    "views": 19
    },
    {
     "channel": "ajuntament",
@@ -352,14 +360,6 @@
     "short": false,
     "title": "Les notícies del 30 de novembre",
     "views": 17
-   },
-   {
-    "channel": "cugat-media",
-    "id": "GQSdLfeItOw",
-    "published": "2026-11-27",
-    "short": false,
-    "title": "L'agenda del cap de setmana a Sant Cugat",
-    "views": 16
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-15T00:15:00+01:00"
+ "fetched": "2026-12-16T02:29:02+01:00"
 }

@@ -2,17 +2,6 @@
  "data": {
   "events": [
    {
-    "category": "Activitats virtuals",
-    "end": "2026-12-15",
-    "free": true,
-    "place": "Arxiu Nacional de Catalunya",
-    "source": "gencat",
-    "start": "2025-11-25",
-    "time": "De dilluns a dijous: de 9 a 18.30 h Divendres: de 9 a 17 h",
-    "title": "Exposició \"Les parets criden: Franco ha mort!\"",
-    "url": ""
-   },
-   {
     "category": "Exposicions",
     "end": "2027-01-10",
     "place": "Centre Grau-Garriga d’Art Tèxtil Contemporani (Can Quitèria)",
@@ -51,16 +40,6 @@
     "time": "10:00",
     "title": "Exposició. \"Casa Aymat. 100 anys\"",
     "url": "https://www.santcugat.cat/activitat/exposicio-casa-aymat-100-anys"
-   },
-   {
-    "category": "Exposicions",
-    "end": "2026-12-15",
-    "place": "Espai Lluís Ribas",
-    "source": "ajuntament",
-    "start": "2026-10-14",
-    "time": "12:00",
-    "title": "Exposició. \"A aquestes dones\", de Lluís Ribas",
-    "url": "https://www.santcugat.cat/activitat/exposicio-a-aquestes-dones-de-lluis-ribas"
    },
    {
     "category": "Exposicions",
@@ -136,6 +115,17 @@
     "url": "https://www.santcugat.cat/activitat/conferencia-mover-la-voz-a-ti-debida-eros-i-poesia-en-el-renaixement"
    },
    {
+    "category": "Teatre i dansa",
+    "end": "2026-12-20",
+    "free": false,
+    "place": "Teatre de Mira-Sol",
+    "source": "gencat",
+    "start": "2026-12-16",
+    "time": "Dimecres 16: 19 h Diumenge 20: 19 h Durada aproximada: 75 minuts",
+    "title": "Els Pastorets de Mira-sol",
+    "url": ""
+   },
+   {
     "category": "Actes literaris",
     "end": "2026-12-17",
     "place": "Biblioteca de Volpelleres Miquel Batllori",
@@ -204,6 +194,17 @@
     "time": "18:00",
     "title": "Màgia en família. \"Strafalari\", amb Mag Lari - 2 funcions",
     "url": "https://www.santcugat.cat/activitat/magia-en-familia-strafalari-amb-mag-lari"
+   },
+   {
+    "category": "Teatre i dansa",
+    "end": "2026-12-20",
+    "free": true,
+    "place": "Sala UREF",
+    "source": "gencat",
+    "start": "2026-12-19",
+    "time": "Dissabte 19: 19 h Diumenge 20: 19 h",
+    "title": "Els Pastorets de la Floresta",
+    "url": ""
    },
    {
     "category": "Teatre i dansa",
@@ -588,5 +589,5 @@
    }
   ]
  },
- "fetched": "2026-12-15T00:15:00+01:00"
+ "fetched": "2026-12-16T02:29:02+01:00"
 }

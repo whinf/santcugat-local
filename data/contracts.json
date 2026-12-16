@@ -1,6 +1,34 @@
 {
  "data": [
   {
+   "amount": 190279.05,
+   "date": "2026-12-14",
+   "deadline": "2026-11-05T12:00",
+   "id": "3045974/31726/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Contracte d’obres d'adequació de la pista poliesportiva descoberta a la ZEM Sant Francesc",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/1123ad76-5b55-491b-be75-a59686f3ab27/300968685",
+   "winners": []
+  },
+  {
+   "amount": 5522.16,
+   "date": "2026-12-14",
+   "deadline": "2026-11-12T12:00",
+   "id": "3045974/25723/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Adjudicació",
+   "title": "Adquisició de mobiliari, consistent en cadires, taules, bucs i safates per Serveis Socials",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/83a8de7e-2211-4d22-8d4d-8ce56384b559/300968205",
+   "winners": [
+    "COMERCIAL CONTEL, S.A."
+   ]
+  },
+  {
    "amount": 2400.0,
    "date": "2026-12-11",
    "deadline": "",
@@ -29,19 +57,6 @@
    "winners": [
     "Barcelona Espai Legal Advocats, SLP"
    ]
-  },
-  {
-   "amount": 8028.45,
-   "date": "2026-12-11",
-   "deadline": "2026-11-12T12:00",
-   "id": "3045974/25723/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Adquisició de mobiliari, consistent en cadires, taules, bucs i safates per Serveis Socials",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/83a8de7e-2211-4d22-8d4d-8ce56384b559/300968194",
-   "winners": []
   },
   {
    "amount": 61627.06,
@@ -433,19 +448,6 @@
    "winners": [
     "XploraPlagas S.L."
    ]
-  },
-  {
-   "amount": 190279.05,
-   "date": "2026-11-26",
-   "deadline": "2026-11-05T12:00",
-   "id": "3045974/31726/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Contracte d’obres d'adequació de la pista poliesportiva descoberta a la ZEM Sant Francesc",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/1123ad76-5b55-491b-be75-a59686f3ab27/300952107",
-   "winners": []
   },
   {
    "amount": 42114.05,
@@ -5323,5 +5325,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-15T00:15:00+01:00"
+ "fetched": "2026-12-16T02:29:02+01:00"
 }

@@ -2,6 +2,38 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-15",
+    "id": "2026-12-15-562956-moved_in",
+    "kind": "moved_in",
+    "name": "THE HEALING COMPANY WORLDWIDE S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-238-08"
+   },
+   {
+    "date": "2026-12-15",
+    "id": "2026-12-15-562851-moved_in",
+    "kind": "moved_in",
+    "name": "SOMOS MARLON S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-238-08"
+   },
+   {
+    "activity": "La adquisicion, administracion, gestion, disfrute, cesion y enajenacion de acciones y participaciones…",
+    "capital": 100000.0,
+    "date": "2026-12-15",
+    "id": "2026-12-15-562657-new",
+    "kind": "new",
+    "name": "PH STRATEGIC VENTURES S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-238-08"
+   },
+   {
+    "activity": "Organizacion musical, eventos, representacion musical de todo tipo eventos, animacion musical, distribucion musical…",
+    "capital": 3000.0,
+    "date": "2026-12-15",
+    "id": "2026-12-15-562609-new",
+    "kind": "new",
+    "name": "LOORA MUSIC S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-238-08"
+   },
+   {
     "capital": 38000.0,
     "date": "2026-12-14",
     "id": "2026-12-14-560032-capital",
@@ -2381,13 +2413,6 @@
     "kind": "new",
     "name": "TUCARTAGO EUROPE S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-158-08"
-   },
-   {
-    "date": "2026-08-17",
-    "id": "2026-08-17-380442-moved_in",
-    "kind": "moved_in",
-    "name": "2005 INVERECO SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-157-08"
    }
   ],
   "known": {
@@ -2609,8 +2634,10 @@
    "B 585215": "IRBIS SERVICIOS JURIDICOS S.L.",
    "B 586040": "SUPLETIA INVEST S.L.",
    "B 586837": "LLARS D'INFANTS MIRA-SOLET S.L.",
+   "B 588609": "THE HEALING COMPANY WORLDWIDE S.L.",
    "B 589113": "DESTO CAPA S.L.",
    "B 593380": "171 ASOCIADOS S.L.",
+   "B 593995": "SOMOS MARLON S.L.",
    "B 594586": "SERGOM INVERSIONES Y GESTIONES S.L.",
    "B 596626": "THE MAS HOME S.L.",
    "B 597798": "VANNES STAR S.L.",
@@ -3448,12 +3475,14 @@
    "B 668011": "MINA SWIMWEAR S.L.",
    "B 668046": "ROCAVIBA VILLAS S.L.",
    "B 668064": "XSARCEDA MANAGEMENT S.L.",
+   "B 668065": "LOORA MUSIC S.L.",
+   "B 668084": "PH STRATEGIC VENTURES S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-14",
+  "last": "2026-12-15",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-15T00:15:00+01:00"
+ "fetched": "2026-12-16T02:29:02+01:00"
 }

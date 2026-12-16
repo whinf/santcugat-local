@@ -1,105 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-15",
-   "group": "C1",
-   "kind": "Funcionari interí",
-   "km": 8.6,
-   "org": "Ajuntament de Montcada i Reixac",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Administratiu",
-   "url": "https://cido.diba.cat/oposicions/22483845"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C2",
-   "kind": "Laboral",
-   "km": 10.9,
-   "org": "Ajuntament de Santa Perpètua de Mogoda - Mogoda Serveis, SAM",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça d'Oficial 2a administratiu",
-   "url": "https://cido.diba.cat/oposicions/22537925"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 9.9,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en neurologia",
-   "url": "https://cido.diba.cat/oposicions/22627865"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 9.6,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic jurídic",
-   "url": "https://cido.diba.cat/oposicions/22572250"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.7,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador postdoctoral a l'Institut de Ciència i Tecnologia Ambientals",
-   "url": "https://cido.diba.cat/oposicions/22633549"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A2",
-   "kind": "Laboral",
-   "km": 3.7,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Responsable tècnic de zona de la Vicegerència d'Infraestructures i Serveis (L00083)",
-   "url": "https://cido.diba.cat/oposicions/22548503"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.7,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Ciència i Tecnologia Ambientals",
-   "url": "https://cido.diba.cat/oposicions/22609806"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 3.7,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 16,
-   "pool": true,
-   "title": "16 places de Bibliotecari",
-   "url": "https://cido.diba.cat/oposicions/22548645"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A2",
-   "kind": "Laboral",
-   "km": 3.7,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Responsable tècnic d'obres de la Vicegerència d'Infraestructures i Serveis (L04255 - L07034)",
-   "url": "https://cido.diba.cat/oposicions/22548499"
-  },
-  {
    "end": "2026-12-16",
    "group": "A1",
    "kind": "Laboral",
@@ -574,8 +475,8 @@
   },
   {
    "end": "2026-12-21",
-   "group": "B",
-   "kind": "Funcionari interí",
+   "group": "A2",
+   "kind": "Laboral temporal",
    "km": 1.4,
    "org": "Generalitat de Catalunya - Centre d'Alt Rendiment Esportiu (CAR)",
    "places": 1,
@@ -747,6 +648,17 @@
    "pool": false,
    "title": "1 plaça de Metge especialista en Oncologia Mèdica",
    "url": "https://cido.diba.cat/oposicions/22645421"
+  },
+  {
+   "end": "2026-12-28",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 9.9,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Metge especialista en cirurgia general i aparell digestiu",
+   "url": "https://cido.diba.cat/oposicions/22656156"
   },
   {
    "end": "2026-12-30",
@@ -1321,5 +1233,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-15T00:15:00+01:00"
+ "fetched": "2026-12-16T02:29:02+01:00"
 }
