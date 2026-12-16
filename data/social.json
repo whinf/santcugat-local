@@ -7,7 +7,7 @@
     "published": "2026-09-25",
     "short": false,
     "title": "Ple Municipal Setembre",
-    "views": 1314
+    "views": 1315
    },
    {
     "channel": "teatre-auditori",
@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1283
+    "views": 1284
    },
    {
     "channel": "ajuntament",
@@ -23,7 +23,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 932
+    "views": 936
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 426
+    "views": 432
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 103
+    "views": 108
    },
    {
     "channel": "car",
@@ -143,7 +143,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "Temporada febrer maig 2027",
-    "views": 52
+    "views": 53
    },
    {
     "channel": "ajuntament",
@@ -242,20 +242,20 @@
     "views": 33
    },
    {
+    "channel": "ajuntament",
+    "id": "zhbM_t68teA",
+    "published": "2026-11-27",
+    "short": false,
+    "title": "Sant Cugat del Vallès",
+    "views": 33
+   },
+   {
     "channel": "cugat-media",
     "id": "orKBW-G_nEM",
     "published": "2026-12-03",
     "short": false,
     "title": "Les notícies del 3 de desembre",
     "views": 32
-   },
-   {
-    "channel": "ajuntament",
-    "id": "zhbM_t68teA",
-    "published": "2026-11-27",
-    "short": false,
-    "title": "Sant Cugat del Vallès",
-    "views": 31
    },
    {
     "channel": "car",
@@ -331,6 +331,14 @@
    },
    {
     "channel": "cugat-media",
+    "id": "hRmyBAMt5WI",
+    "published": "2026-12-15",
+    "short": false,
+    "title": "Les notícies del 15 de desembre",
+    "views": 21
+   },
+   {
+    "channel": "cugat-media",
     "id": "vlFrGD8BqeM",
     "published": "2026-12-10",
     "short": false,
@@ -338,27 +346,11 @@
     "views": 20
    },
    {
-    "channel": "cugat-media",
-    "id": "hRmyBAMt5WI",
-    "published": "2026-12-15",
-    "short": false,
-    "title": "Les notícies del 15 de desembre",
-    "views": 19
-   },
-   {
     "channel": "ajuntament",
     "id": "3usQpSiKcHw",
     "published": "2026-11-18",
     "short": false,
     "title": "Et vas perdre el BIVA Talent Day 2026?",
-    "views": 17
-   },
-   {
-    "channel": "cugat-media",
-    "id": "p8aEyfp_MDc",
-    "published": "2026-11-30",
-    "short": false,
-    "title": "Les notícies del 30 de novembre",
     "views": 17
    },
    {
@@ -376,6 +368,14 @@
     "short": true,
     "title": "Una cinquantena de veïns de Valldoreix es concentra davant de l’EMD per reclamar més seguretat",
     "views": 14
+   },
+   {
+    "channel": "cugat-media",
+    "id": "8OVQsqQFqz4",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "Les notícies del 16 de desembre",
+    "views": 4
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-16T02:29:02+01:00"
+ "fetched": "2026-12-16T17:16:29+01:00"
 }

@@ -199,7 +199,7 @@
     "category": "Teatre i dansa",
     "end": "2026-12-20",
     "free": true,
-    "place": "Sala UREF",
+    "place": "Sala UREF (Unió Recreativa i Esportiva de la Floresta)",
     "source": "gencat",
     "start": "2026-12-19",
     "time": "Dissabte 19: 19 h Diumenge 20: 19 h",
@@ -589,5 +589,5 @@
    }
   ]
  },
- "fetched": "2026-12-16T02:29:02+01:00"
+ "fetched": "2026-12-16T17:16:29+01:00"
 }

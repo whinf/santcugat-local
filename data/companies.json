@@ -2,6 +2,33 @@
  "data": {
   "events": [
    {
+    "activity": "La realizacion de todo tipo de actividades de caracter inmobiliario, en especial, las relativas a la adquiscion,…",
+    "capital": 3000.0,
+    "date": "2026-12-16",
+    "id": "2026-12-16-566042-new",
+    "kind": "new",
+    "name": "DANA CORPORATE S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-239-08"
+   },
+   {
+    "activity": "Construccion de edificios residenciales",
+    "capital": 3000.0,
+    "date": "2026-12-16",
+    "id": "2026-12-16-565946-new",
+    "kind": "new",
+    "name": "ROCHA SALAZAR GRUPO EMPRESARIAL S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-239-08"
+   },
+   {
+    "activity": "Comercio al por menor de otros productos alimenticios",
+    "capital": 3000.0,
+    "date": "2026-12-16",
+    "id": "2026-12-16-565941-new",
+    "kind": "new",
+    "name": "LES NENES DE LA PASTA S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-239-08"
+   },
+   {
     "date": "2026-12-15",
     "id": "2026-12-15-562956-moved_in",
     "kind": "moved_in",
@@ -3477,12 +3504,15 @@
    "B 668064": "XSARCEDA MANAGEMENT S.L.",
    "B 668065": "LOORA MUSIC S.L.",
    "B 668084": "PH STRATEGIC VENTURES S.L.",
+   "B 668205": "DANA CORPORATE S.L.",
+   "B 668255": "LES NENES DE LA PASTA S.L.",
+   "B 668259": "ROCHA SALAZAR GRUPO EMPRESARIAL S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-16T02:29:02+01:00"
+ "fetched": "2026-12-16T17:16:29+01:00"
 }
