@@ -1029,7 +1029,7 @@ def fetch_offers(now):
 
 
 # ---------- carburantes (Ministerio para la Transición Ecológica; reutilización libre citando la fuente) ----------
-FUEL_API = ("https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/"
+FUEL_API = ("https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/"
             "EstacionesTerrestres/FiltroMunicipio/{}")
 FUEL_HOME = 1067  # código del Ministerio para Sant Cugat del Vallès
 FUEL_TOWNS = {FUEL_HOME: "Sant Cugat del Vallès", 1049: "Rubí", 931: "Cerdanyola del Vallès",
