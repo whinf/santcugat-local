@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 688
+    "views": 689
    },
    {
     "channel": "teatre-auditori",
@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 434
+    "views": 437
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-10-31",
     "short": false,
     "title": "Audiència pública del ple d'octubre de 2026",
-    "views": 426
+    "views": 427
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 109
+    "views": 115
    },
    {
     "channel": "car",
@@ -367,6 +367,14 @@
     "published": "2026-12-16",
     "short": false,
     "title": "Les notícies del 16 de desembre",
+    "views": 6
+   },
+   {
+    "channel": "cugat-media",
+    "id": "OVC5zWuGKwM",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "Les notícies del 17 de desembre",
     "views": 5
    },
    {
@@ -376,14 +384,6 @@
     "short": false,
     "title": "Les notícies del 9 de desembre",
     "views": 4
-   },
-   {
-    "channel": "cugat-media",
-    "id": "OVC5zWuGKwM",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "Les notícies del 17 de desembre",
-    "views": 2
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-17T12:52:36+01:00"
+ "fetched": "2026-12-17T20:54:55+01:00"
 }
