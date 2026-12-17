@@ -2,6 +2,41 @@
  "data": {
   "events": [
    {
+    "capital": 121975.0,
+    "date": "2026-12-17",
+    "id": "2026-12-17-568599-capital",
+    "kind": "capital",
+    "name": "LUNA MAVI S.L.",
+    "total": 127975.0,
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-240-08"
+   },
+   {
+    "activity": "Actividad principal cnae 8299: otras actividades de apoyo a las empresas n.c.o.p. servicios de hosteleria y…",
+    "capital": 3000.0,
+    "date": "2026-12-17",
+    "id": "2026-12-17-568528-new",
+    "kind": "new",
+    "name": "GREEN ZAMAN S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-240-08"
+   },
+   {
+    "date": "2026-12-17",
+    "id": "2026-12-17-568487-moved_out",
+    "kind": "moved_out",
+    "name": "GOLD FIZZLE S.L.",
+    "town": "BARCELONA",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-240-08"
+   },
+   {
+    "activity": "Prestacion de servicios de marquetin digital a otras empresas consistentes en la gestion, difusion y creacion de…",
+    "capital": 3000.0,
+    "date": "2026-12-17",
+    "id": "2026-12-17-568405-new",
+    "kind": "new",
+    "name": "QUANTUM EVENTS PRIME S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-240-08"
+   },
+   {
     "activity": "La realizacion de todo tipo de actividades de caracter inmobiliario, en especial, las relativas a la adquiscion,…",
     "capital": 3000.0,
     "date": "2026-12-16",
@@ -3097,7 +3132,6 @@
    "B 655988": "FRIO PUNTO CERO S.L.",
    "B 655995": "ATOLON ANALYTICS S.L.",
    "B 656014": "TECNOBAJANTES S.L.",
-   "B 656193": "GOLD FIZZLE S.L.",
    "B 656211": "VALLDOREPARA SERVEIS S.L.",
    "B 656230": "LUCID WORKS S.L.",
    "B 656345": "NETTA CORPORATE HOLDING S.L.",
@@ -3466,12 +3500,14 @@
    "B 668205": "DANA CORPORATE S.L.",
    "B 668255": "LES NENES DE LA PASTA S.L.",
    "B 668259": "ROCHA SALAZAR GRUPO EMPRESARIAL S.L.",
+   "B 668264": "QUANTUM EVENTS PRIME S.L.",
+   "B 668294": "GREEN ZAMAN S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-17T02:00:05+01:00"
+ "fetched": "2026-12-17T12:52:36+01:00"
 }

@@ -1,6 +1,32 @@
 {
  "data": [
   {
+   "company": "Construcció I Restauració Viñas Sl",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-17",
+   "hours": "Jornada intensiva",
+   "salary": [
+    2300,
+    2800
+   ],
+   "title": "ENCARGADO/A DE OBRA (OFICIAL/OFICIALA 1ª PALETA)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330865"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    1285,
+    1285
+   ],
+   "title": "Auxiliar tècnic/a de gestió de dispositius informàtics-35033",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635033"
+  },
+  {
    "company": "GROWING UP HR SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-15",
@@ -38,19 +64,6 @@
    "title": "Recepcionista restaurant events.213 (h/d)",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330648"
-  },
-  {
-   "company": "GROWING UP HR SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-11",
-   "hours": "Jornada completa",
-   "salary": [
-    1500,
-    1500
-   ],
-   "title": "Recepcionista restaurant events.213 (h/d)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330507"
   },
   {
    "company": "Empresa del sector de Recursos Humans",
@@ -531,6 +544,45 @@
    "title": "Personal de neteja",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327081"
+  },
+  {
+   "company": "opinometre,s.l.",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-17",
+   "hours": "Jornada parcial (20 hores - jornada setmanal)",
+   "salary": [
+    712,
+    1000
+   ],
+   "title": "Enquestadors/es presencials (rubi,sant cugat, terrassa, sabadell)",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330824"
+  },
+  {
+   "company": "360RECURSOS HUMANOS ETT SL",
+   "contract": "Contracte laboral temporal (9 mesos)",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    1400,
+    1600
+   ],
+   "title": "Administrativo/a polivalente rubí",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330863"
+  },
+  {
+   "company": "360RECURSOS HUMANOS ETT SL",
+   "contract": "Contracte laboral temporal (3 mesos)",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    1600,
+    2000
+   ],
+   "title": "Manipuladores/as rubi",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330893"
   },
   {
    "company": "AJUNTAMENT DE RUBI",
@@ -1088,6 +1140,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327810"
   },
   {
+   "company": "Empresa Sector Empresarial",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    2000
+   ],
+   "title": "Tècnic/a d'administració",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330867"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-12-16",
@@ -1516,5 +1581,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-17T02:00:05+01:00"
+ "fetched": "2026-12-17T12:52:36+01:00"
 }
