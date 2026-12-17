@@ -23,7 +23,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 936
+    "views": 937
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 685
+    "views": 687
    },
    {
     "channel": "teatre-auditori",
@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 432
+    "views": 433
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-10-31",
     "short": false,
     "title": "Audiència pública del ple d'octubre de 2026",
-    "views": 425
+    "views": 426
    },
    {
     "channel": "ajuntament",
@@ -87,7 +87,7 @@
     "published": "2026-10-05",
     "short": false,
     "title": "Transformació Operativa de l'Administració",
-    "views": 83
+    "views": 84
    },
    {
     "channel": "teatre-auditori",
@@ -170,19 +170,27 @@
     "views": 48
    },
    {
-    "channel": "car",
-    "id": "So8g3eX2IJQ",
-    "published": "2026-01-28",
-    "short": true,
-    "title": "28 de enero de 2026",
-    "views": 38
-   },
-   {
     "channel": "ajuntament",
     "id": "Z8Pdnj0AOVY",
     "published": "2026-11-16",
     "short": true,
     "title": "Jordi Sunyer, investigador de l'ISGLOBAL: Els beneficis d’una gestió sostenible dels espais naturals",
+    "views": 40
+   },
+   {
+    "channel": "ajuntament",
+    "id": "zhbM_t68teA",
+    "published": "2026-11-27",
+    "short": false,
+    "title": "Sant Cugat del Vallès",
+    "views": 39
+   },
+   {
+    "channel": "car",
+    "id": "So8g3eX2IJQ",
+    "published": "2026-01-28",
+    "short": true,
+    "title": "28 de enero de 2026",
     "views": 38
    },
    {
@@ -239,14 +247,6 @@
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 33
-   },
-   {
-    "channel": "ajuntament",
-    "id": "zhbM_t68teA",
-    "published": "2026-11-27",
-    "short": false,
-    "title": "Sant Cugat del Vallès",
     "views": 33
    },
    {
@@ -335,7 +335,7 @@
     "published": "2026-12-15",
     "short": false,
     "title": "Les notícies del 15 de desembre",
-    "views": 21
+    "views": 22
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-16T17:16:29+01:00"
+ "fetched": "2026-12-17T02:00:05+01:00"
 }

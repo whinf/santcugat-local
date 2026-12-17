@@ -2399,47 +2399,6 @@
     "kind": "new",
     "name": "FERMON CAPITAL S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-159-08"
-   },
-   {
-    "activity": "La adquisicion, suscripcion, tenencia, administracion, gestion, disfrute y transmision de acciones, participaciones…",
-    "capital": 3000.0,
-    "date": "2026-08-18",
-    "id": "2026-08-18-382118-new",
-    "kind": "new",
-    "name": "FARAM MED S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-158-08"
-   },
-   {
-    "date": "2026-08-18",
-    "id": "2026-08-18-382077-moved_in",
-    "kind": "moved_in",
-    "name": "INGEMEX PROTECCION CONTRAINCENDIOS S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-158-08"
-   },
-   {
-    "activity": "La construccion y, remodelacion o renovacion completa que implique diversas actividades de construccion…",
-    "capital": 3000.0,
-    "date": "2026-08-18",
-    "id": "2026-08-18-381924-new",
-    "kind": "new",
-    "name": "NVIU S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-158-08"
-   },
-   {
-    "date": "2026-08-18",
-    "id": "2026-08-18-381867-moved_in",
-    "kind": "moved_in",
-    "name": "SERMOLDES SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-158-08"
-   },
-   {
-    "activity": "4690 comercio al por mayor no especializado. 4619 actividades de los agentes del comercio al por mayor no…",
-    "capital": 10000.0,
-    "date": "2026-08-18",
-    "id": "2026-08-18-381847-new",
-    "kind": "new",
-    "name": "TUCARTAGO EUROPE S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-158-08"
    }
   ],
   "known": {
@@ -3514,5 +3473,5 @@
   "last": "2026-12-16",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-16T17:16:29+01:00"
+ "fetched": "2026-12-17T02:00:05+01:00"
 }

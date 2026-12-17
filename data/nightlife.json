@@ -61,8 +61,8 @@
    "group": "night",
    "hours": "",
    "km": "",
-   "lat": 41.473896,
-   "lon": 2.09039,
+   "lat": 41.465652,
+   "lon": 2.086169,
    "name": "Cafe Auditori",
    "osm": "",
    "phone": "+34 936 746 973",
@@ -74,20 +74,19 @@
    "web": "http://www.cafeauditori.com"
   },
   {
-   "address": "Avinguda de la Torre Blanca, 2, 8",
+   "address": "Avinguda de la Torre Blanca 2",
    "cuisine": "",
    "group": "night",
    "hours": "",
    "km": "",
-   "lat": 41.471022,
-   "lon": 2.089596,
+   "lat": 41.471295,
+   "lon": 2.089838,
    "name": "Dr. Lagarto",
    "osm": "",
    "phone": "+34 936 753 654",
    "ref": "",
    "src": [
-    "BrightQuery",
-    "meta"
+    "BrightQuery"
    ],
    "type": "cocktail_bar",
    "web": "https://twitter.com/LagartoDr"
@@ -165,6 +164,24 @@
    "web": "https://www.facebook.com/1070594959652017"
   },
   {
+   "address": "Carrer Bosc Tancat, 48",
+   "cuisine": "",
+   "group": "night",
+   "hours": "",
+   "km": "",
+   "lat": 41.473872,
+   "lon": 2.091029,
+   "name": "Jamaica Cerdanyola",
+   "osm": "",
+   "phone": "+34 651 513 781",
+   "ref": "",
+   "src": [
+    "BrightQuery"
+   ],
+   "type": "nightclub",
+   "web": ""
+  },
+  {
    "address": "Carrer el Terral, 22",
    "cuisine": "",
    "group": "night",
@@ -201,22 +218,22 @@
    "web": "http://masterfarra.com/"
   },
   {
-   "address": "Avinguda de les Corts Catalanes 5",
+   "address": "Av. Corts Catalanes, 5",
    "cuisine": "",
    "group": "night",
    "hours": "",
    "km": "",
-   "lat": 41.44423,
-   "lon": 2.065381,
-   "name": "Moon Sant Cugat",
+   "lat": 41.475118,
+   "lon": 2.097793,
+   "name": "Moon Sant Cugat Fotos",
    "osm": "",
    "phone": "+34 649 299 874",
    "ref": "",
    "src": [
-    "BrightQuery"
+    "meta"
    ],
    "type": "nightclub",
-   "web": ""
+   "web": "https://www.facebook.com/106058315250862"
   },
   {
    "address": "Avinguda de les Corts Catalanes, 9",
@@ -271,25 +288,7 @@
    ],
    "type": "nightclub",
    "web": "http://www.thepolice.es/"
-  },
-  {
-   "address": "Oceano Atlantico 16",
-   "cuisine": "",
-   "group": "night",
-   "hours": "",
-   "km": "",
-   "lat": 41.456743,
-   "lon": 2.074973,
-   "name": "Underground Room Bcn",
-   "osm": "",
-   "phone": "+34 689 248 512",
-   "ref": "",
-   "src": [
-    "BrightQuery"
-   ],
-   "type": "night_venue",
-   "web": "http://mytobooking.wixsite.com/myto"
   }
  ],
- "fetched": "2026-12-16T02:29:02+01:00"
+ "fetched": "2026-12-17T02:00:05+01:00"
 }

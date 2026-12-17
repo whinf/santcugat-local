@@ -84,37 +84,6 @@
     "url": ""
    },
    {
-    "category": "Rutes i visites",
-    "end": "2026-12-16",
-    "free": true,
-    "place": "Arxiu Nacional de Catalunya",
-    "source": "gencat",
-    "start": "2026-12-09",
-    "time": "Dimecres 9 de desembre, a les 17 h Dijous 10 de desembre, a les 10.30 h Dimecres 16 de des",
-    "title": "Visita guiada a l'Arxiu Nacional de Catalunya",
-    "url": ""
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-16",
-    "place": "Jardins de Sant Francesc",
-    "source": "ajuntament",
-    "start": "2026-12-16",
-    "time": "11:15",
-    "title": "Taitxí per a adults als parcs. Jardins de Sant Francesc",
-    "url": "https://www.santcugat.cat/activitat/taitxi-per-adults-als-parcs-jardins-de-sant-francesc8"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-12-16",
-    "place": "Xalet Negre",
-    "source": "ajuntament",
-    "start": "2026-12-16",
-    "time": "18:00",
-    "title": "Conferència. \"«Mover la voz a ti debida». Eros i poesia en el Renaixement\"",
-    "url": "https://www.santcugat.cat/activitat/conferencia-mover-la-voz-a-ti-debida-eros-i-poesia-en-el-renaixement"
-   },
-   {
     "category": "Teatre i dansa",
     "end": "2026-12-20",
     "free": false,
@@ -589,5 +558,5 @@
    }
   ]
  },
- "fetched": "2026-12-16T17:16:29+01:00"
+ "fetched": "2026-12-17T02:00:05+01:00"
 }

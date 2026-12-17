@@ -2972,18 +2972,18 @@
   },
   {
    "address": "Avinguda de les Corts Catalanes",
-   "cuisine": "",
+   "cuisine": "spanish",
    "group": "eat",
-   "hours": "",
+   "hours": "Mo-Th 00:00-01:00,13:00-24:00; Fr-Su 00:00-01:00,10:00-24:00",
    "km": "",
    "lat": 41.4760794,
    "lon": 2.0992533,
    "name": "Restaurant Casa Fuster",
    "osm": "way/126081101",
-   "phone": "",
+   "phone": "+34 935 893 445",
    "ref": "",
    "type": "restaurant",
-   "web": ""
+   "web": "https://casafuster.net/masia"
   },
   {
    "address": "Avinguda de les Corts Catalanes",
@@ -4221,10 +4221,10 @@
    "group": "nature",
    "hours": "",
    "km": "",
-   "lat": 41.4775317,
-   "lon": 2.08049,
+   "lat": 41.4775503,
+   "lon": 2.08043,
    "name": "Parc de Can Bernet",
-   "osm": "way/28027897",
+   "osm": "relation/23104217",
    "phone": "",
    "ref": "",
    "type": "park",
@@ -4327,7 +4327,7 @@
    "hours": "",
    "km": "",
    "lat": 41.4812142,
-   "lon": 2.08272,
+   "lon": 2.0826969,
    "name": "Parc del Mirador",
    "osm": "relation/19266273",
    "phone": "",
@@ -5251,5 +5251,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-13T21:16:33+01:00"
+ "fetched": "2026-12-17T02:00:05+01:00"
 }

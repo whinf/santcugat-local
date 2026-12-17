@@ -5241,51 +5241,6 @@
    ]
   },
   {
-   "amount": 4830.21,
-   "date": "2025-11-11",
-   "deadline": "",
-   "id": "46616380/14_214_2025",
-   "lots": 0,
-   "organ": "EPEL Cugat.cat",
-   "phase": "Adjudicació",
-   "title": "Contracte basat en l'acord marc de subministrament de programari d'edició i disseny gràfic de Localret (exp.1431-0015/2023)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/681f4753-30b3-4334-aae6-dfcdb039d8fc/300613829",
-   "winners": [
-    "SERVICIOS MICROINFORMÁTICA S.A.U"
-   ]
-  },
-  {
-   "amount": 13200.0,
-   "date": "2025-11-11",
-   "deadline": "2025-09-10T15:00",
-   "id": "46616380/10_182_2025",
-   "lots": 0,
-   "organ": "EPEL Cugat.cat",
-   "phase": "Formalització",
-   "title": "Serveis de suport a la gestió de la direcció i assessorament en els àmbits econòmic, financer, fiscal i comptable de l'entitat pública empresarial local cugat.cat",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a9d414ed-0e0a-4e6e-8dd1-bdcb5e8de487/300614430",
-   "winners": [
-    "AUREN LEGAL SP, S.L.P"
-   ]
-  },
-  {
-   "amount": 97525.07,
-   "date": "2025-11-11",
-   "deadline": "2025-08-29T14:00",
-   "id": "232204/2025/10",
-   "lots": 0,
-   "organ": "Centre d'Alt Rendiment Esportiu Sant Cugat del Vallés",
-   "phase": "Formalització",
-   "title": "Contracte mixt de subministrament i instal·lació de paviment tècnic per a les sales de gimnàs del Centre d'Alt Rendiment (CAR)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/dfa582f9-e0e5-4535-9196-b0c0ea54dd96/300614372",
-   "winners": [
-    "CONQUES INSTALACIONES DEPORTIVAS S.L."
-   ]
-  },
-  {
    "amount": 2130000.0,
    "date": "2025-09-29",
    "deadline": "2027-05-03T12:00",
@@ -5325,5 +5280,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-16T17:16:29+01:00"
+ "fetched": "2026-12-17T02:00:05+01:00"
 }
