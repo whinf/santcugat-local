@@ -95,26 +95,6 @@
     "url": ""
    },
    {
-    "category": "Música",
-    "end": "2026-12-18",
-    "place": "Teatre Mira-sol",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "20:00",
-    "title": "Concert de Nadal. Alabama, Piano Jazz Covers",
-    "url": "https://www.santcugat.cat/activitat/concert-de-nadal-alabama-piano-jazz-covers"
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-18",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "20:00",
-    "title": "Concert. Spirit of New Orleans Gospel Choir",
-    "url": "https://www.santcugat.cat/activitat/concert-spirit-of-new-orleans-gospel-choir"
-   },
-   {
     "category": "Rutes i visites",
     "end": "2026-12-19",
     "place": "Centre Grau-Garriga d’Art Tèxtil Contemporani (Can Quitèria)",
@@ -548,5 +528,5 @@
    }
   ]
  },
- "fetched": "2026-12-18T17:54:15+01:00"
+ "fetched": "2026-12-19T00:01:16+01:00"
 }

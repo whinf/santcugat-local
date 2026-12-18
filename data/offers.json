@@ -572,19 +572,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327316"
   },
   {
-   "company": "Centre de Formació",
-   "contract": "Contracte laboral temporal (8 mesos)",
-   "date": "2026-10-19",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1221,
-    1265
-   ],
-   "title": "Personal de neteja",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327081"
-  },
-  {
    "company": "opinometre,s.l.",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-17",
@@ -1503,19 +1490,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327290"
   },
   {
-   "company": "EMPRESA DE SERVICIOS",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-19",
-   "hours": "Jornada completa",
-   "salary": [
-    1300,
-    1500
-   ],
-   "title": "Auxiliar de servicios cerdanyola del valles(h/m)",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327075"
-  },
-  {
    "company": "INTERVA SERVICIOS XI SL.",
    "contract": "Contracte mercantil (només ofertes)",
    "date": "2026-12-17",
@@ -1620,5 +1594,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-18T12:34:04+01:00"
+ "fetched": "2026-12-19T00:01:16+01:00"
 }

@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1286
+    "views": 1288
    },
    {
     "channel": "ajuntament",
@@ -23,7 +23,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 937
+    "views": 938
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 689
+    "views": 690
    },
    {
     "channel": "teatre-auditori",
@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 439
+    "views": 441
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-10-31",
     "short": false,
     "title": "Audiència pública del ple d'octubre de 2026",
-    "views": 427
+    "views": 428
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 123
+    "views": 124
    },
    {
     "channel": "car",
@@ -138,20 +138,20 @@
     "views": 55
    },
    {
+    "channel": "teatre-auditori",
+    "id": "IPpB4KXm194",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Observin aquests fills de puta",
+    "views": 52
+   },
+   {
     "channel": "ajuntament",
     "id": "G9tSk0xRwTo",
     "published": "2026-09-24",
     "short": true,
     "title": "I tu, vols projectar el teu futur al Talent Day?",
     "views": 51
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "IPpB4KXm194",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Observin aquests fills de puta",
-    "views": 50
    },
    {
     "channel": "car",
@@ -383,7 +383,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "L'agenda de cap de setmana de Cugat Mèdia",
-    "views": 2
+    "views": 3
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-18T12:34:04+01:00"
+ "fetched": "2026-12-19T00:01:16+01:00"
 }

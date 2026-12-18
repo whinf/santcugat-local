@@ -2380,51 +2380,6 @@
     "kind": "moved_in",
     "name": "ESA WATER TECHNOLOGIES S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-161-08"
-   },
-   {
-    "activity": "Exclusivo el ejercicio en comun de la actividad profesional propia de la arquitectura, comprensiva, con caracter…",
-    "capital": 3000.0,
-    "date": "2026-08-20",
-    "id": "2026-08-20-385585-new",
-    "kind": "new",
-    "name": "FOX DESIGN AND PROJECT MANAGERS S.L.P.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-160-08"
-   },
-   {
-    "activity": "La participacion en toda clase de sociedades o empresas industriales, comerciales y de servicios, mediante la…",
-    "capital": 9000.0,
-    "date": "2026-08-20",
-    "id": "2026-08-20-385475-new",
-    "kind": "new",
-    "name": "MARIVETSON S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-160-08"
-   },
-   {
-    "capital": 16060.1,
-    "date": "2026-08-20",
-    "id": "2026-08-20-385464-capital_down",
-    "kind": "capital_down",
-    "name": "SINERQUIA HR TOOL SA",
-    "total": 56844.9,
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-160-08"
-   },
-   {
-    "capital": 1997000.0,
-    "date": "2026-08-20",
-    "id": "2026-08-20-385412-capital",
-    "kind": "capital",
-    "name": "1955 BRANDS S.L.",
-    "total": 2000000.0,
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-160-08"
-   },
-   {
-    "activity": "La compra, venta, importacion, exportacion, distribucion, intermediacion, comercializacion, suministro, adquisicion,…",
-    "capital": 4000.0,
-    "date": "2026-08-20",
-    "id": "2026-08-20-385404-new",
-    "kind": "new",
-    "name": "ARC METALS GLOBAL S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-160-08"
    }
   ],
   "known": {
@@ -3500,5 +3455,5 @@
   "last": "2026-12-18",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-18T17:54:15+01:00"
+ "fetched": "2026-12-19T00:01:16+01:00"
 }
