@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1284
+    "views": 1286
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 437
+    "views": 439
    },
    {
     "channel": "ajuntament",
@@ -71,7 +71,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 115
+    "views": 123
    },
    {
     "channel": "car",
@@ -122,20 +122,20 @@
     "views": 57
    },
    {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 55
+   },
+   {
     "channel": "car",
     "id": "Vz04OPIgrYI",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
     "views": 55
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
-    "views": 54
    },
    {
     "channel": "ajuntament",
@@ -315,14 +315,6 @@
    },
    {
     "channel": "cugat-media",
-    "id": "iPOwPhKmUKY",
-    "published": "2026-12-01",
-    "short": false,
-    "title": "Les notícies de l'1 de desembre",
-    "views": 23
-   },
-   {
-    "channel": "cugat-media",
     "id": "2td7pQtSh-E",
     "published": "2026-12-04",
     "short": false,
@@ -375,7 +367,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "Les notícies del 17 de desembre",
-    "views": 5
+    "views": 6
    },
    {
     "channel": "cugat-media",
@@ -384,6 +376,14 @@
     "short": false,
     "title": "Les notícies del 9 de desembre",
     "views": 4
+   },
+   {
+    "channel": "cugat-media",
+    "id": "5DN_hFS842o",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "L'agenda de cap de setmana de Cugat Mèdia",
+    "views": 2
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-17T20:54:55+01:00"
+ "fetched": "2026-12-18T12:34:04+01:00"
 }

@@ -95,16 +95,6 @@
     "url": ""
    },
    {
-    "category": "Actes literaris",
-    "end": "2026-12-17",
-    "place": "Biblioteca de Volpelleres Miquel Batllori",
-    "source": "ajuntament",
-    "start": "2026-12-17",
-    "time": "19:00",
-    "title": "Qgat Negre. Conversa. \"Monstruos Humanos: Los mayores criminales de la historia\"",
-    "url": "https://www.santcugat.cat/activitat/qgat-negre-conversa-monstruos-humanos-los-mayores-criminales-de-la-historia"
-   },
-   {
     "category": "Música",
     "end": "2026-12-18",
     "place": "Teatre Mira-sol",
@@ -558,5 +548,5 @@
    }
   ]
  },
- "fetched": "2026-12-17T21:05:18+01:00"
+ "fetched": "2026-12-18T12:34:04+01:00"
 }

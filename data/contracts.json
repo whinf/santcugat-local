@@ -1,6 +1,36 @@
 {
  "data": [
   {
+   "amount": 78122.13,
+   "date": "2026-12-17",
+   "deadline": "2026-09-21T12:00",
+   "id": "3045974/5576/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Adjudicació",
+   "title": "Obres del Projecte bàsic i executiu de la restauració dels paraments i de la coberta de la Capella de Sant Benet, annexa a la Sala capitular del Monestir de sant Cugat del Vallès",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5bc5deec-b941-4e7d-91b8-07d63c6b67db/300973978",
+   "winners": [
+    "CHROMA RESTAURACIO DEL PATRIMONI ARQUITECTONIC SL"
+   ]
+  },
+  {
+   "amount": 130000.0,
+   "date": "2026-12-17",
+   "deadline": "2026-05-26T12:00",
+   "id": "3045974/32498/2025",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Formalització",
+   "title": "Serveis per a l'assessorament, formació i suport a la innovació empresarial de persones emprenedores",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/75f42c28-cc6e-4cc5-971f-e97df628f7c6/300974202",
+   "winners": [
+    "Cambra Oficial de Comerç, Indústria i Serveis de Terrassa"
+   ]
+  },
+  {
    "amount": 100090.0,
    "date": "2026-12-16",
    "deadline": "2026-10-16T14:00",
@@ -335,19 +365,6 @@
    "winners": [
     "MAQUINARIA ESTACIONAMIENTOS Y PARKIMETROS SL"
    ]
-  },
-  {
-   "amount": 82609.73,
-   "date": "2026-12-03",
-   "deadline": "2026-09-21T12:00",
-   "id": "3045974/5576/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Obres del Projecte bàsic i executiu de la restauració dels paraments i de la coberta de la Capella de Sant Benet, annexa a la Sala capitular del Monestir de sant Cugat del Vallès",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5bc5deec-b941-4e7d-91b8-07d63c6b67db/300960047",
-   "winners": []
   },
   {
    "amount": 53543.2,
@@ -795,8 +812,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "RACÓ DEL LLIBRE SL",
-    "DISTRIASVY S.L."
+    "DISTRIASVY S.L.",
+    "RACÓ DEL LLIBRE SL"
    ]
   },
   {
@@ -1135,8 +1152,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "TALHER, S.A.",
     "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
+    "TALHER, S.A.",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -1571,21 +1588,6 @@
    "type": "Obres",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/771aeb8e-fdfb-413d-9284-615ecf452e70/300901041",
    "winners": []
-  },
-  {
-   "amount": 130000.0,
-   "date": "2026-10-05",
-   "deadline": "2026-05-26T12:00",
-   "id": "3045974/32498/2025",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Adjudicació",
-   "title": "Serveis per a l'assessorament, formació i suport a la innovació empresarial de persones emprenedores",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/75f42c28-cc6e-4cc5-971f-e97df628f7c6/300900381",
-   "winners": [
-    "Cambra Oficial de Comerç, Indústria i Serveis de Terrassa"
-   ]
   },
   {
    "amount": 5352.22,
@@ -5297,5 +5299,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-17T20:54:55+01:00"
+ "fetched": "2026-12-18T12:34:04+01:00"
 }

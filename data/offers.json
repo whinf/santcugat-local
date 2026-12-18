@@ -1,6 +1,45 @@
 {
  "data": [
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada completa",
+   "salary": [
+    1700,
+    1700
+   ],
+   "title": "Cuiner/a_35184",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635184"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (2 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial tarda (6 hores - jornada diaria)",
+   "salary": [
+    1800,
+    1800
+   ],
+   "title": "Conductors de camió_35128",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635128"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1500
+   ],
+   "title": "Auxiliar de cuina_35199",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635199"
+  },
+  {
    "company": "Construcció I Restauració Viñas Sl",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-17",
@@ -1529,19 +1568,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330064"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-02",
-   "hours": "Jornada completa",
-   "salary": [
-    1496,
-    1604
-   ],
-   "title": "Mosso/a especialista - 33819",
-   "town": "SANT QUIRZE DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633819"
-  },
-  {
    "company": "Empresa de comercio al por mayor",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -1594,5 +1620,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-17T20:54:55+01:00"
+ "fetched": "2026-12-18T12:34:04+01:00"
 }
