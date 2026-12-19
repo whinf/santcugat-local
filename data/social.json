@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 444
+    "views": 445
    },
    {
     "channel": "ajuntament",
@@ -127,7 +127,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "Temporada febrer maig 2027",
-    "views": 55
+    "views": 56
    },
    {
     "channel": "car",
@@ -250,19 +250,19 @@
     "views": 32
    },
    {
-    "channel": "car",
-    "id": "2xfizEunzgo",
-    "published": "2026-05-07",
-    "short": false,
-    "title": "Ingrés al CAR Per ser consideratda admèsa definitivament al CAR hauràs de",
-    "views": 30
-   },
-   {
     "channel": "cugat-media",
     "id": "60B9eoPjEO8",
     "published": "2026-12-14",
     "short": false,
     "title": "Les notícies del 14 de desembre",
+    "views": 31
+   },
+   {
+    "channel": "car",
+    "id": "2xfizEunzgo",
+    "published": "2026-05-07",
+    "short": false,
+    "title": "Ingrés al CAR Per ser consideratda admèsa definitivament al CAR hauràs de",
     "views": 30
    },
    {
@@ -351,7 +351,7 @@
     "published": "2026-12-16",
     "short": false,
     "title": "Les notícies del 16 de desembre",
-    "views": 6
+    "views": 7
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-19T11:57:50+01:00"
+ "fetched": "2026-12-19T23:29:11+01:00"
 }
