@@ -7,7 +7,7 @@
     "published": "2026-09-25",
     "short": false,
     "title": "Ple Municipal Setembre",
-    "views": 1315
+    "views": 1317
    },
    {
     "channel": "teatre-auditori",
@@ -15,7 +15,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1288
+    "views": 1289
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 441
+    "views": 444
    },
    {
     "channel": "ajuntament",
@@ -55,7 +55,7 @@
     "published": "2026-10-27",
     "short": false,
     "title": "Ple Extraordinari Fill predilecte Octavi Galceran",
-    "views": 252
+    "views": 254
    },
    {
     "channel": "ajuntament",
@@ -63,7 +63,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 168
+    "views": 170
    },
    {
     "channel": "cugat-media",
@@ -71,7 +71,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 124
+    "views": 126
    },
    {
     "channel": "car",
@@ -266,11 +266,11 @@
     "views": 30
    },
    {
-    "channel": "cugat-media",
-    "id": "Unoi2481s8Q",
-    "published": "2026-12-02",
+    "channel": "ajuntament",
+    "id": "Xqa5RZG32nM",
+    "published": "2026-11-16",
     "short": false,
-    "title": "Les notícies del 2 de desembre",
+    "title": "El Tech Spirit BIVA reuneix a Sant Cugat més de 250 professionals del sector tecnològic i innovador",
     "views": 30
    },
    {
@@ -280,14 +280,6 @@
     "short": true,
     "title": "28 de enero de 2026",
     "views": 29
-   },
-   {
-    "channel": "ajuntament",
-    "id": "Xqa5RZG32nM",
-    "published": "2026-11-16",
-    "short": false,
-    "title": "El Tech Spirit BIVA reuneix a Sant Cugat més de 250 professionals del sector tecnològic i innovador",
-    "views": 28
    },
    {
     "channel": "car",
@@ -371,19 +363,19 @@
    },
    {
     "channel": "cugat-media",
+    "id": "5DN_hFS842o",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "L'agenda de cap de setmana de Cugat Mèdia",
+    "views": 4
+   },
+   {
+    "channel": "cugat-media",
     "id": "yCOvo9ZOzVU",
     "published": "2026-12-09",
     "short": false,
     "title": "Les notícies del 9 de desembre",
     "views": 4
-   },
-   {
-    "channel": "cugat-media",
-    "id": "5DN_hFS842o",
-    "published": "2026-12-18",
-    "short": false,
-    "title": "L'agenda de cap de setmana de Cugat Mèdia",
-    "views": 3
    },
    {
     "channel": "cugat-media",
@@ -400,8 +392,16 @@
     "short": false,
     "title": "Ple Municipal del mes de desembre",
     "views": 0
+   },
+   {
+    "channel": "cugat-media",
+    "id": "clei0mSyTHk",
+    "published": "2026-12-19",
+    "short": true,
+    "title": "Mont Soler (Pati de Llibres): \"M'agrada que cada nen i cada adult que vingui aquí se senti escoltat\"",
+    "views": 0
    }
   ]
  },
- "fetched": "2026-12-19T00:01:16+01:00"
+ "fetched": "2026-12-19T11:57:50+01:00"
 }

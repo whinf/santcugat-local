@@ -1,6 +1,34 @@
 {
  "data": [
   {
+   "amount": 31640.0,
+   "date": "2026-12-18",
+   "deadline": "2026-09-25T12:00",
+   "id": "3045974/11258/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Servei de gestió energètica de consums i subministraments",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c96f98ea-3120-4d65-8404-78164a76e218/300975376",
+   "winners": []
+  },
+  {
+   "amount": 38184.41,
+   "date": "2026-12-18",
+   "deadline": "2026-12-11T14:00",
+   "id": "232204/2026/15",
+   "lots": 0,
+   "organ": "Centre d'Alt Rendiment Esportiu (CAR)",
+   "phase": "Adjudicació",
+   "title": "Contracte de subministrament d'una cabina d'emmagatzematge totalment flash per la infraestructura de virtualització per al Centre d'Alt Rendiment (CAR)",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7448d52f-c6ed-46a1-a815-214cd6d2cd01/300975559",
+   "winners": [
+    "DISTRIBUÏDORA D'INFORMÀTICA I SISTEMES AUXILIARS, S.L."
+   ]
+  },
+  {
    "amount": 78122.13,
    "date": "2026-12-17",
    "deadline": "2026-09-21T12:00",
@@ -395,19 +423,6 @@
    "winners": []
   },
   {
-   "amount": 40000.0,
-   "date": "2026-12-03",
-   "deadline": "2026-12-11T14:00",
-   "id": "232204/2026/15",
-   "lots": 0,
-   "organ": "Centre d'Alt Rendiment Esportiu (CAR)",
-   "phase": "Anunci de licitació",
-   "title": "Contracte de subministrament d'una cabina d'emmagatzematge totalment flash per la infraestructura de virtualització per al Centre d'Alt Rendiment (CAR)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7448d52f-c6ed-46a1-a815-214cd6d2cd01/300958900",
-   "winners": []
-  },
-  {
    "amount": 117209.52,
    "date": "2026-12-02",
    "deadline": "2026-09-30T12:00",
@@ -665,19 +680,6 @@
    "title": "Contracte d’obres de millores d'obra hidràulica dels parcs i jardins municipals de Sant Cugat del Vallès",
    "type": "Obres",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/f8cc5cdb-2513-45d8-bc4f-dde263494327/300881177",
-   "winners": []
-  },
-  {
-   "amount": 31640.0,
-   "date": "2026-11-23",
-   "deadline": "2026-09-25T12:00",
-   "id": "3045974/11258/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Servei de gestió energètica de consums i subministraments",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c96f98ea-3120-4d65-8404-78164a76e218/300947101",
    "winners": []
   },
   {
@@ -5284,5 +5286,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-19T00:01:16+01:00"
+ "fetched": "2026-12-19T11:57:50+01:00"
 }

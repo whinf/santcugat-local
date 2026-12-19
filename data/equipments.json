@@ -154,8 +154,8 @@
    "address": "Avinguda de la Generalitat, 152",
    "cat": "Cultura",
    "cp": "08174",
-   "lat": "41.4916805857889",
-   "lon": "2.05041485192801",
+   "lat": "41.49168058579",
+   "lon": "2.05041485193",
    "name": "BIBLIOTECA GRÍFOLS",
    "phone": "935710147",
    "sub": "Biblioteques"
@@ -1241,46 +1241,6 @@
    "sub": "Grau professional de música (MUSP)"
   },
   {
-   "address": "Plaça de Vila, 1",
-   "cat": "Educació. Formació",
-   "cp": "08172",
-   "lat": "41.470677977",
-   "lon": "2.08526616",
-   "name": "Oficina Municipal d'Escolarització a Sant Cugat del Vallès",
-   "phone": "93 565 70 00",
-   "sub": "Oficines municipals d'escolarització"
-  },
-  {
-   "address": "Carrer d'Alfons d'Aragó, 3",
-   "cat": "Emergències. Seguretat",
-   "cp": "08174",
-   "lat": "41.479745936",
-   "lon": "2.076257251",
-   "name": "Comissaria de Districte de la Policia de la Generalitat - Mossos d'Esquadra a Sant Cugat del Vallès",
-   "phone": "93 58179 00",
-   "sub": "Dependències d'atenció policial - Mossos d'Esquadra"
-  },
-  {
-   "address": "Plaça de Vila, 2",
-   "cat": "Emergències. Seguretat",
-   "cp": "08172",
-   "lat": "41.470557087",
-   "lon": "2.084788826",
-   "name": "Policia Local de Sant Cugat del Vallès",
-   "phone": "93 565 70 92",
-   "sub": "Policies Locals"
-  },
-  {
-   "address": "Carretera d'Amposta, 2 Polígon Industrial Sant Mamet",
-   "cat": "Empresa. Indústria. Energia",
-   "cp": "08190",
-   "lat": "41.479785457",
-   "lon": "2.06328959",
-   "name": "Estació d'ITV (B-22) Vallès Occidental",
-   "phone": "902 790 791",
-   "sub": "Inspecció tècnica de vehicles (ITV)"
-  },
-  {
    "address": "Av. de Can Magí, 6, Sant Cugat del Vallès",
    "cat": "Esports. Lleure",
    "cp": "08173",
@@ -1631,16 +1591,6 @@
    "sub": "Instal·lacions esportives"
   },
   {
-   "address": "Passeig de Francesc Macià, 16-20",
-   "cat": "Habitatge",
-   "cp": "08172",
-   "lat": "41.473309881",
-   "lon": "2.086825505",
-   "name": "Borsa Habitatge Sant Cugat del Vallès",
-   "phone": "93 589 17 32",
-   "sub": "Borses joves d'habitatge"
-  },
-  {
    "address": "Pl. de Barcelona",
    "cat": "Justícia",
    "cp": "08190",
@@ -1649,26 +1599,6 @@
    "name": "Oficina de Justícia de Sant Cugat del Vallès",
    "phone": "936746696",
    "sub": "Jutjats de pau"
-  },
-  {
-   "address": "Avinguda de Gràcia, 50 (Casa Mònaco)",
-   "cat": "Justícia",
-   "cp": "08172",
-   "lat": "41.466174304",
-   "lon": "2.085630915",
-   "name": "Servei d'Orientació Jurídica (SOJ) a Sant Cugat del Vallès",
-   "phone": "93 565 70 00",
-   "sub": "Oficines del Servei d'Orientació Jurídica"
-  },
-  {
-   "address": "Carrer de Castellví, 8 (Casa de Cultura)",
-   "cat": "Llengua. Comunicació",
-   "cp": "08190",
-   "lat": "41.474820379",
-   "lon": "2.084854412",
-   "name": "Servei Local de Català de Sant Cugat del Vallès (SLC)",
-   "phone": "677 255 034",
-   "sub": "Oficines de català"
   },
   {
    "address": "AV. DE ROQUETES S/N",
@@ -1739,16 +1669,6 @@
    "name": "ESADE CREAPOLIS (CREAPOLIS)",
    "phone": "",
    "sub": "Parcs científics i tecnològics"
-  },
-  {
-   "address": "Carrer de Jaume I, 33-51",
-   "cat": "Registres",
-   "cp": "08195",
-   "lat": "41.466147123",
-   "lon": "2.069522159",
-   "name": "Arxiu Nacional de Catalunya",
-   "phone": "93 589 77 88",
-   "sub": "Oficines de la Generalitat"
   },
   {
    "address": "C.  Cánovas del Castillo, 50",
@@ -2251,16 +2171,6 @@
    "sub": "Serveis de suport als serveis socials especialitzats"
   },
   {
-   "address": "Carrer de Santa Rosa, s/n",
-   "cat": "Societat. Ciutadania. Famílies",
-   "cp": "08172",
-   "lat": "41.475811799",
-   "lon": "2.086772633",
-   "name": "Casal de Gent Gran Sant Cugat del Vallès",
-   "phone": "93 589 16 38",
-   "sub": "Equipaments cívics"
-  },
-  {
    "address": "de Gràcia",
    "cat": "Societat. Ciutadania. Famílies",
    "cp": "08172",
@@ -2269,16 +2179,6 @@
    "name": "Servei d'informació i atenció a les dones (SIAD) de Sant Cugat del Vallès",
    "phone": "935657000",
    "sub": "Oficines d'informació a les dones"
-  },
-  {
-   "address": "Plaça de Vila, 1",
-   "cat": "Societat. Ciutadania. Famílies",
-   "cp": "08172",
-   "lat": "41.470677977",
-   "lon": "2.08526616",
-   "name": "Oficina d'atenció ciutadana de Sant Cugat (Departament de Drets Socials i Inclusió)",
-   "phone": "93 565 70 00",
-   "sub": "Oficines de Benestar Social i Família"
   },
   {
    "address": "Carrer Pla del Vinyet 81-85",
@@ -2319,16 +2219,6 @@
    "name": "Punt d'accés Biblioteca. Centre Sóciosanitari de La Floresta",
    "phone": "93 589 78 00",
    "sub": "Punt TIC"
-  },
-  {
-   "address": "Carrer de la Creu, 2",
-   "cat": "Treball",
-   "cp": "08172",
-   "lat": "41.473528256",
-   "lon": "2.086833425",
-   "name": "Oficina de Treball de Sant Cugat del Vallès",
-   "phone": "930 886 200",
-   "sub": "Oficines de treball"
   },
   {
    "address": "Pl. Octavià",
@@ -2409,27 +2299,7 @@
    "name": "Facultat de Medicina i Ciències de la Salut (UIC)",
    "phone": "",
    "sub": "Centre docent"
-  },
-  {
-   "address": "Avinguda de l'Alcalde Barnils, 3-5",
-   "cat": "",
-   "cp": "08174",
-   "lat": "41.4818382263184",
-   "lon": "2.07992339134216",
-   "name": "Centre d'Alt Rendiment Esportiu de Sant Cugat del Vallès (CAR)",
-   "phone": "93 589 15 72",
-   "sub": ""
-  },
-  {
-   "address": "Avinguda de la Via Augusta, 71-73 Edifici Sant Cugat II. 1a. planta",
-   "cat": "",
-   "cp": "08174",
-   "lat": "41.4868927001953",
-   "lon": "2.05723810195923",
-   "name": "Regió Sanitària Barcelona Metropolitana Nord",
-   "phone": "93 551 57 00",
-   "sub": ""
   }
  ],
- "fetched": "2026-12-18T12:34:04+01:00"
+ "fetched": "2026-12-19T11:57:50+01:00"
 }
