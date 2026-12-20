@@ -95,46 +95,6 @@
     "url": ""
    },
    {
-    "category": "Rutes i visites",
-    "end": "2026-12-19",
-    "place": "Centre Grau-Garriga d’Art Tèxtil Contemporani (Can Quitèria)",
-    "source": "ajuntament",
-    "start": "2026-12-19",
-    "time": "11:00",
-    "title": "Recorreguts acompanyats, a càrrec d'Ignasi Prat Altimira",
-    "url": "https://www.santcugat.cat/activitat/recorreguts-acompanyats-a-carrec-dignasi-prat-altimira"
-   },
-   {
-    "category": "Rutes i visites",
-    "end": "2026-12-19",
-    "place": "Casa de Cultura",
-    "source": "ajuntament",
-    "start": "2026-12-19",
-    "time": "11:00",
-    "title": "Visita comentada a la 7a Biennal Qgat Foto, a càrrec de Qgat Foto",
-    "url": "https://www.santcugat.cat/activitat/visita-comentada-a-la-7a-biennal-qgat-foto-a-carrec-de-qgat-foto"
-   },
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-12-19",
-    "place": "Escola Municipal Victòria dels Àngels i Conservatori de Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-19",
-    "time": "12:00",
-    "title": "Una hora de màgia - Especial Nadal. Toni Cors amb \"Il paparazzi\"",
-    "url": "https://www.santcugat.cat/activitat/una-hora-de-magia-especial-nadal-toni-cors-amb-il-paparazzi"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-19",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-19",
-    "time": "18:00",
-    "title": "Màgia en família. \"Strafalari\", amb Mag Lari - 2 funcions",
-    "url": "https://www.santcugat.cat/activitat/magia-en-familia-strafalari-amb-mag-lari"
-   },
-   {
     "category": "Teatre i dansa",
     "end": "2026-12-20",
     "free": true,
@@ -528,5 +488,5 @@
    }
   ]
  },
- "fetched": "2026-12-19T23:29:11+01:00"
+ "fetched": "2026-12-20T12:04:25+01:00"
 }

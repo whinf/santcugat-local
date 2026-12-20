@@ -2348,38 +2348,6 @@
     "name": "ONBOARDING S.L.",
     "town": "BARCELONA",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-162-08"
-   },
-   {
-    "capital": 3997000.0,
-    "date": "2026-08-21",
-    "id": "2026-08-21-387487-capital",
-    "kind": "capital",
-    "name": "SCHARA 1955 S.L.",
-    "total": 4000000.0,
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-161-08"
-   },
-   {
-    "activity": "El desarrollo, diseño, investigacion, mantenimiento, actualizacion, comercializacion, cesion, licencia,…",
-    "capital": 3000.0,
-    "date": "2026-08-21",
-    "id": "2026-08-21-387477-new",
-    "kind": "new",
-    "name": "AXPATH LABS S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-161-08"
-   },
-   {
-    "date": "2026-08-21",
-    "id": "2026-08-21-387365-moved_in",
-    "kind": "moved_in",
-    "name": "AKTUAL CATERING SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-161-08"
-   },
-   {
-    "date": "2026-08-21",
-    "id": "2026-08-21-387303-moved_in",
-    "kind": "moved_in",
-    "name": "ESA WATER TECHNOLOGIES S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-161-08"
    }
   ],
   "known": {
@@ -3452,8 +3420,8 @@
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-19T23:29:11+01:00"
+ "fetched": "2026-12-20T12:04:25+01:00"
 }

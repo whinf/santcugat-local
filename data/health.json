@@ -1,33 +1,33 @@
 {
  "agenda": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "aids": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "air": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "alerts": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "board": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "chargers": {
-  "last_ok": "2026-12-19T11:57:50+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "cido": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "companies": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "contracts": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "equipments": {
-  "last_ok": "2026-12-19T11:57:50+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "fuel": {
   "last_error": "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroMunicipio/1067: <urlopen error timed out>",
@@ -37,25 +37,25 @@
   "last_ok": "2026-12-19T23:29:11+01:00"
  },
  "light": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "nightlife": {
-  "last_ok": "2026-12-19T11:57:50+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "notices": {
   "last_error": "https://www.santcugat.cat/download/avisos.rss: <urlopen error timed out>",
   "last_ok": "2026-11-19T06:30:16+01:00"
  },
  "offers": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "pharmacy": {
   "last_ok": "2026-12-19T23:29:11+01:00"
  },
  "social": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  },
  "weather": {
-  "last_ok": "2026-12-19T23:29:11+01:00"
+  "last_ok": "2026-12-20T12:04:25+01:00"
  }
 }
