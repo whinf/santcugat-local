@@ -2,6 +2,74 @@
  "data": {
   "events": [
    {
+    "activity": "La sociedad al por menor y al por mayor, principalmente a traves de medios electronicos, plataformas digitales,…",
+    "capital": 70000.0,
+    "date": "2026-12-21",
+    "id": "2026-12-21-574057-new",
+    "kind": "new",
+    "name": "MC HAUS HABITAT DIGITAL S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-242-08"
+   },
+   {
+    "activity": "Alquiler y la compraventa al por mayor y al por menor de todo tipo de maquinaria y materiales para la neutralizacion…",
+    "capital": 3000.0,
+    "date": "2026-12-21",
+    "id": "2026-12-21-574055-new",
+    "kind": "new",
+    "name": "BIOPOLIMERIS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-242-08"
+   },
+   {
+    "date": "2026-12-21",
+    "id": "2026-12-21-574050-moved_in",
+    "kind": "moved_in",
+    "name": "DIAL DIALOGOS INTERCULTURALES S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-242-08"
+   },
+   {
+    "capital": 950000.0,
+    "date": "2026-12-21",
+    "id": "2026-12-21-573930-capital",
+    "kind": "capital",
+    "name": "NEXT HOME BCN CAPITAL S.L.",
+    "total": 4199120.0,
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-242-08"
+   },
+   {
+    "capital": 3246120.0,
+    "date": "2026-12-21",
+    "id": "2026-12-21-573929-capital",
+    "kind": "capital",
+    "name": "NEXT HOME BCN CAPITAL S.L.",
+    "total": 3249120.0,
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-242-08"
+   },
+   {
+    "activity": "La prestacion de servicios de limpieza y mantenimiento integral de todo tipo de edificaciones, pisos, viviendas,…",
+    "capital": 3000.0,
+    "date": "2026-12-21",
+    "id": "2026-12-21-573809-new",
+    "kind": "new",
+    "name": "SATRIA FACILITY SERVICES S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-242-08"
+   },
+   {
+    "activity": "Actividad de mediacion en la contratacion y la comercializacion de servicios de taxi urbano, ya sea mediante…",
+    "capital": 16000.0,
+    "date": "2026-12-21",
+    "id": "2026-12-21-573808-new",
+    "kind": "new",
+    "name": "GROC I NEGRE MOBILITY SOLUTIONS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-242-08"
+   },
+   {
+    "date": "2026-12-21",
+    "id": "2026-12-21-573734-moved_in",
+    "kind": "moved_in",
+    "name": "SISTEL CONTROL SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-242-08"
+   },
+   {
     "capital": 121975.0,
     "date": "2026-12-17",
     "id": "2026-12-17-568599-capital",
@@ -2355,6 +2423,7 @@
    "B 109267": "APE SOFTWARE COMPONENTS SL",
    "B 111080": "GRUP PATRIMONI MARVI SL",
    "B 111220": "CALDIC IBERICA SL",
+   "B 114697": "SISTEL CONTROL SL",
    "B 115766": "JESANN I FILL SL",
    "B 122402": "FIRAMUNICH SL",
    "B 122447": "PATRIMONIAL GAESCA SL",
@@ -2555,6 +2624,7 @@
    "B 571308": "CAR BUYERS CLUB S.L.",
    "B 572816": "NEN EVIDENCE BASED SOLUTIONS S.L.",
    "B 573702": "BLAMAXA GROUP 1997 S.L.",
+   "B 573782": "DIAL DIALOGOS INTERCULTURALES S.L.",
    "B 574181": "SPOCK P2P S.L.",
    "B 574422": "REAL COOKING 57 S.L.",
    "B 574448": "PAYCONSULTING S.L.",
@@ -3416,12 +3486,16 @@
    "B 668259": "ROCHA SALAZAR GRUPO EMPRESARIAL S.L.",
    "B 668264": "QUANTUM EVENTS PRIME S.L.",
    "B 668294": "GREEN ZAMAN S.L.",
+   "B 668403": "GROC I NEGRE MOBILITY SOLUTIONS S.L.",
+   "B 668448": "SATRIA FACILITY SERVICES S.L.",
+   "B 668471": "BIOPOLIMERIS S.L.",
+   "B 668494": "MC HAUS HABITAT DIGITAL S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-19",
+  "last": "2026-12-21",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-20T17:17:28+01:00"
+ "fetched": "2026-12-21T14:27:40+01:00"
 }

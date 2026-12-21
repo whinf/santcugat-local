@@ -454,13 +454,13 @@
    "address": "Plaça d'Octavià 8",
    "cuisine": "",
    "group": "drink",
-   "hours": "",
+   "hours": "Mo-Th 08:30-23:00; Fr 08:30-24:00; Sa-Su 09:00-24:00",
    "km": "",
    "lat": 41.4737908,
    "lon": 2.0842124,
    "name": "Abat",
    "osm": "node/12977869457",
-   "phone": "+34937880007",
+   "phone": "+34 937 88 00 07",
    "ref": "",
    "type": "cafe",
    "web": "https://abat.cat/"
@@ -5251,5 +5251,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-19T23:29:11+01:00"
+ "fetched": "2026-12-21T14:27:40+01:00"
 }

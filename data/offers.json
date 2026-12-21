@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "EMPRESA ADMINISTRACIÓ",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-21",
+   "hours": "Jornada completa",
+   "salary": [
+    2140,
+    2850
+   ],
+   "title": "Personal tècnic d'obres i conservació d'espais verds (codi: 7888)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331033"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-18",
@@ -559,17 +572,17 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630981"
   },
   {
-   "company": "Empresa sector sanitari",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-21",
-   "hours": "Jornada completa",
+   "company": "360RECURSOS HUMANOS ETT SL",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-21",
+   "hours": "Jornada intensiva",
    "salary": [
-    1500,
-    1700
+    1700,
+    1750
    ],
-   "title": "Infermer/a residència",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327316"
+   "title": "Soldador/a tubería rubí",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331041"
   },
   {
    "company": "opinometre,s.l.",
@@ -647,19 +660,6 @@
    "title": "OFICIAL/A DE 1ª ELECTRICISTA / CLIMATIZACIÓN",
    "town": "RUBÍ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330818"
-  },
-  {
-   "company": "GROWING UP HR SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-15",
-   "hours": "Jornada completa",
-   "salary": [
-    2500,
-    2500
-   ],
-   "title": "Responsable de departament tècnic – sector industrial (rubí). 216(h/d)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330703"
   },
   {
    "company": "Empresa Sector Servicios",
@@ -1166,6 +1166,31 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327810"
   },
   {
+   "company": "COOPERATIVA DOBLE VIA SCCL",
+   "contract": "Contracte laboral temporal (4 mesos)",
+   "date": "2026-12-21",
+   "hours": "Jornada parcial (35 hores - jornada setmanal)",
+   "salary": [
+    1800,
+    2000
+   ],
+   "title": "Personal tècnic sai a cerdanyola (h/d)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331020"
+  },
+  {
+   "company": "J3M",
+   "contract": "Contracte mercantil (només ofertes)",
+   "date": "2026-12-21",
+   "hours": "Jornada parcial (20 hores - jornada diaria)",
+   "salary": [
+    1000
+   ],
+   "title": "Tècnid d'edició de video / dissenyador/a gràfic/a",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331028"
+  },
+  {
    "company": "Empresa Sector Empresarial",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-17",
@@ -1477,19 +1502,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327703"
   },
   {
-   "company": "ANAYET MUNDUS SL",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-21",
-   "hours": "Jornada parcial (11 hores - jornada setmanal)",
-   "salary": [
-    417,
-    417
-   ],
-   "title": "Personal de limpieza cedanyola del valles con coche",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327290"
-  },
-  {
    "company": "INTERVA SERVICIOS XI SL.",
    "contract": "Contracte mercantil (només ofertes)",
    "date": "2026-12-17",
@@ -1594,5 +1606,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-20T23:43:42+01:00"
+ "fetched": "2026-12-21T14:27:40+01:00"
 }

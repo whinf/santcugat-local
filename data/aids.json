@@ -1880,24 +1880,6 @@
      "business"
     ]
    },
-   "943739": {
-    "budget": 57500,
-    "checked": "2026-12-18",
-    "end": "",
-    "id": "943739",
-    "level": "LOCAL",
-    "organ": "ÀREA METROPOLITANA DE BARCELONA",
-    "purpose": "Investigación, desarrollo e innovación",
-    "received": "2026-11-20",
-    "region": "AREA METROPOLITANA DE BARCELONA",
-    "start": "",
-    "term": "",
-    "title": "Subvención a favor del CREAF para el fomento de la gestión de los sistemas agroforestales y fluviales metropolitanos y de acciones de mitigación y adaptación al cambio climático (exp. 2026/903946)",
-    "title_ca": "Subvenció a favor del CREAF per al foment de la gestió dels sistemes agroforestals i fluvials metropolitans i d’accions de mitigació i adaptació al canvi climàtic (exp. 2026/903946)",
-    "who": [
-     "entities"
-    ]
-   },
    "943899": {
     "budget": 1000000,
     "checked": "2026-12-15",
@@ -5183,6 +5165,7 @@
    "943547",
    "943548",
    "943723",
+   "943739",
    "943812",
    "943813",
    "943863",
@@ -5372,5 +5355,5 @@
    "949959"
   ]
  },
- "fetched": "2026-12-20T23:43:42+01:00"
+ "fetched": "2026-12-21T14:27:40+01:00"
 }

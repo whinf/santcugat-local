@@ -85,69 +85,6 @@
    },
    {
     "category": "Teatre i dansa",
-    "end": "2026-12-20",
-    "free": false,
-    "place": "Teatre de Mira-Sol",
-    "source": "gencat",
-    "start": "2026-12-16",
-    "time": "Dimecres 16: 19 h Diumenge 20: 19 h Durada aproximada: 75 minuts",
-    "title": "Els Pastorets de Mira-sol",
-    "url": ""
-   },
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-12-20",
-    "free": true,
-    "place": "Sala UREF (Unió Recreativa i Esportiva de la Floresta)",
-    "source": "gencat",
-    "start": "2026-12-19",
-    "time": "Dissabte 19: 19 h Diumenge 20: 19 h",
-    "title": "Els Pastorets de la Floresta",
-    "url": ""
-   },
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-12-20",
-    "place": "Plaça Can Quitèria",
-    "source": "ajuntament",
-    "start": "2026-12-20",
-    "time": "12:00",
-    "title": "Swing a la plaça, amb música en directe",
-    "url": "https://www.santcugat.cat/activitat/swing-amb-musica-en-directe"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-20",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-20",
-    "time": "18:00",
-    "title": "Màgia en família. \"Strafalari\", amb Mag Lari - 2 funcions",
-    "url": "https://www.santcugat.cat/activitat/magia-en-familia-strafalari-amb-mag-lari2"
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-20",
-    "free": false,
-    "place": "Nau de Cultura de Valldoreix",
-    "source": "gencat",
-    "start": "2026-12-20",
-    "time": "19 h",
-    "title": "Meritxell i Judit Neddermann",
-    "url": ""
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-20",
-    "place": "Cafè Auditori",
-    "source": "ajuntament",
-    "start": "2026-12-20",
-    "time": "21:00",
-    "title": "Jazz en Viu al Cafè Auditori. Alba Careta Group - \"Panical\"",
-    "url": "https://www.santcugat.cat/activitat/jazz-en-viu-al-cafe-auditori-alba-careta-group-panical"
-   },
-   {
-    "category": "Teatre i dansa",
     "end": "2026-12-21",
     "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
     "source": "ajuntament",
@@ -488,5 +425,5 @@
    }
   ]
  },
- "fetched": "2026-12-20T23:43:42+01:00"
+ "fetched": "2026-12-21T14:27:40+01:00"
 }

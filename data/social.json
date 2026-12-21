@@ -2,20 +2,12 @@
  "data": {
   "videos": [
    {
-    "channel": "ajuntament",
-    "id": "b97dAUdbmVo",
-    "published": "2026-09-25",
-    "short": false,
-    "title": "Ple Municipal Setembre",
-    "views": 1317
-   },
-   {
     "channel": "teatre-auditori",
     "id": "CfLA-CeiTIo",
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1289
+    "views": 1290
    },
    {
     "channel": "ajuntament",
@@ -23,7 +15,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 938
+    "views": 939
    },
    {
     "channel": "ajuntament",
@@ -31,7 +23,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 690
+    "views": 693
    },
    {
     "channel": "teatre-auditori",
@@ -39,7 +31,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 447
+    "views": 449
    },
    {
     "channel": "ajuntament",
@@ -82,14 +74,6 @@
     "views": 84
    },
    {
-    "channel": "ajuntament",
-    "id": "UciEa74sHLs",
-    "published": "2026-10-05",
-    "short": false,
-    "title": "Transformació Operativa de l'Administració",
-    "views": 84
-   },
-   {
     "channel": "teatre-auditori",
     "id": "1VF6GZVbHTA",
     "published": "2026-06-12",
@@ -106,20 +90,20 @@
     "views": 61
    },
    {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 59
+   },
+   {
     "channel": "ajuntament",
     "id": "_YLKSGBUCvA",
     "published": "2026-11-17",
     "short": false,
     "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
     "views": 59
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
-    "views": 58
    },
    {
     "channel": "car",
@@ -144,14 +128,6 @@
     "short": true,
     "title": "28 de enero de 2026",
     "views": 55
-   },
-   {
-    "channel": "ajuntament",
-    "id": "G9tSk0xRwTo",
-    "published": "2026-09-24",
-    "short": true,
-    "title": "I tu, vols projectar el teu futur al Talent Day?",
-    "views": 51
    },
    {
     "channel": "car",
@@ -183,14 +159,6 @@
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 38
-   },
-   {
-    "channel": "ajuntament",
-    "id": "sIdPMNjJCVQ",
-    "published": "2026-10-05",
-    "short": false,
-    "title": "Bessó Digital del Pi d'en Xandri",
     "views": 38
    },
    {
@@ -240,14 +208,6 @@
     "short": true,
     "title": "28 de enero de 2026",
     "views": 33
-   },
-   {
-    "channel": "cugat-media",
-    "id": "orKBW-G_nEM",
-    "published": "2026-12-03",
-    "short": false,
-    "title": "Les notícies del 3 de desembre",
-    "views": 32
    },
    {
     "channel": "cugat-media",
@@ -370,12 +330,52 @@
     "views": 4
    },
    {
+    "channel": "ajuntament",
+    "id": "YAO4w-rLjq8",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
+    "views": 4
+   },
+   {
+    "channel": "ajuntament",
+    "id": "cKaaZinGt84",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
+    "views": 4
+   },
+   {
     "channel": "cugat-media",
     "id": "yCOvo9ZOzVU",
     "published": "2026-12-09",
     "short": false,
     "title": "Les notícies del 9 de desembre",
     "views": 4
+   },
+   {
+    "channel": "ajuntament",
+    "id": "_EdPMZPRN0k",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
+    "views": 3
+   },
+   {
+    "channel": "ajuntament",
+    "id": "wdmeMgOPOHM",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
+    "views": 3
+   },
+   {
+    "channel": "cugat-media",
+    "id": "Y0UwBgjOywg",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Les notícies del 21 de desembre",
+    "views": 2
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-20T23:43:42+01:00"
+ "fetched": "2026-12-21T14:27:40+01:00"
 }
