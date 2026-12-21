@@ -7,7 +7,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1290
+    "views": 1292
    },
    {
     "channel": "ajuntament",
@@ -15,7 +15,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 939
+    "views": 940
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 449
+    "views": 452
    },
    {
     "channel": "ajuntament",
@@ -63,7 +63,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 127
+    "views": 132
    },
    {
     "channel": "car",
@@ -95,7 +95,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "Temporada febrer maig 2027",
-    "views": 59
+    "views": 60
    },
    {
     "channel": "ajuntament",
@@ -151,7 +151,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Sant Cugat del Vallès",
-    "views": 39
+    "views": 40
    },
    {
     "channel": "car",
@@ -298,6 +298,14 @@
     "views": 15
    },
    {
+    "channel": "ajuntament",
+    "id": "wdmeMgOPOHM",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
+    "views": 15
+   },
+   {
     "channel": "cugat-media",
     "id": "_Gz-CbN1Wq4",
     "published": "2026-12-03",
@@ -306,12 +314,36 @@
     "views": 14
    },
    {
+    "channel": "ajuntament",
+    "id": "cKaaZinGt84",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
+    "views": 11
+   },
+   {
+    "channel": "ajuntament",
+    "id": "YAO4w-rLjq8",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
+    "views": 9
+   },
+   {
     "channel": "cugat-media",
     "id": "8OVQsqQFqz4",
     "published": "2026-12-16",
     "short": false,
     "title": "Les notícies del 16 de desembre",
     "views": 8
+   },
+   {
+    "channel": "ajuntament",
+    "id": "_EdPMZPRN0k",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
+    "views": 7
    },
    {
     "channel": "cugat-media",
@@ -330,44 +362,12 @@
     "views": 4
    },
    {
-    "channel": "ajuntament",
-    "id": "YAO4w-rLjq8",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
-    "views": 4
-   },
-   {
-    "channel": "ajuntament",
-    "id": "cKaaZinGt84",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
-    "views": 4
-   },
-   {
     "channel": "cugat-media",
     "id": "yCOvo9ZOzVU",
     "published": "2026-12-09",
     "short": false,
     "title": "Les notícies del 9 de desembre",
     "views": 4
-   },
-   {
-    "channel": "ajuntament",
-    "id": "_EdPMZPRN0k",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
-    "views": 3
-   },
-   {
-    "channel": "ajuntament",
-    "id": "wdmeMgOPOHM",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
-    "views": 3
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-21T14:27:40+01:00"
+ "fetched": "2026-12-21T23:43:09+01:00"
 }

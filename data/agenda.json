@@ -145,6 +145,17 @@
     "url": "https://www.santcugat.cat/activitat/dansa-ballet-de-barcelona-amb-carmen"
    },
    {
+    "category": "Exposicions",
+    "end": "2027-02-28",
+    "free": false,
+    "place": "Canals Galeria d'Art",
+    "source": "gencat",
+    "start": "2027-01-02",
+    "time": "De dimarts a divendres: de 18 a 20 h",
+    "title": "Exposició \"10 estudis, 10 artistes de Sant Cugat\"",
+    "url": ""
+   },
+   {
     "category": "Teatre i dansa",
     "end": "2027-01-08",
     "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
@@ -425,5 +436,5 @@
    }
   ]
  },
- "fetched": "2026-12-21T14:27:40+01:00"
+ "fetched": "2026-12-21T23:43:09+01:00"
 }
