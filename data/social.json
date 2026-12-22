@@ -31,7 +31,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 452
+    "views": 454
    },
    {
     "channel": "ajuntament",
@@ -139,18 +139,18 @@
    },
    {
     "channel": "ajuntament",
-    "id": "Z8Pdnj0AOVY",
-    "published": "2026-11-16",
-    "short": true,
-    "title": "Jordi Sunyer, investigador de l'ISGLOBAL: Els beneficis d’una gestió sostenible dels espais naturals",
-    "views": 40
-   },
-   {
-    "channel": "ajuntament",
     "id": "zhbM_t68teA",
     "published": "2026-11-27",
     "short": false,
     "title": "Sant Cugat del Vallès",
+    "views": 41
+   },
+   {
+    "channel": "ajuntament",
+    "id": "Z8Pdnj0AOVY",
+    "published": "2026-11-16",
+    "short": true,
+    "title": "Jordi Sunyer, investigador de l'ISGLOBAL: Els beneficis d’una gestió sostenible dels espais naturals",
     "views": 40
    },
    {
@@ -202,6 +202,14 @@
     "views": 33
    },
    {
+    "channel": "ajuntament",
+    "id": "wdmeMgOPOHM",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
+    "views": 33
+   },
+   {
     "channel": "car",
     "id": "wrTm1cFBY2M",
     "published": "2026-01-28",
@@ -250,20 +258,20 @@
     "views": 28
    },
    {
-    "channel": "ajuntament",
-    "id": "wdmeMgOPOHM",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
-    "views": 28
-   },
-   {
     "channel": "cugat-media",
     "id": "2td7pQtSh-E",
     "published": "2026-12-04",
     "short": false,
     "title": "L'agenda del cap de setmana",
-    "views": 24
+    "views": 25
+   },
+   {
+    "channel": "cugat-media",
+    "id": "yOo1o-iKxRU",
+    "published": "2026-12-22",
+    "short": false,
+    "title": "Les notícies del 22 de desembre",
+    "views": 25
    },
    {
     "channel": "car",
@@ -299,14 +307,6 @@
    },
    {
     "channel": "cugat-media",
-    "id": "yOo1o-iKxRU",
-    "published": "2026-12-22",
-    "short": false,
-    "title": "Les notícies del 22 de desembre",
-    "views": 17
-   },
-   {
-    "channel": "cugat-media",
     "id": "U2n7G5Sjs8M",
     "published": "2026-12-11",
     "short": false,
@@ -315,11 +315,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "_EdPMZPRN0k",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
+    "views": 14
+   },
+   {
+    "channel": "ajuntament",
     "id": "cKaaZinGt84",
     "published": "2026-12-21",
     "short": false,
     "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
-    "views": 12
+    "views": 13
    },
    {
     "channel": "ajuntament",
@@ -327,7 +335,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
-    "views": 11
+    "views": 12
    },
    {
     "channel": "cugat-media",
@@ -335,14 +343,6 @@
     "published": "2026-12-16",
     "short": false,
     "title": "Les notícies del 16 de desembre",
-    "views": 8
-   },
-   {
-    "channel": "ajuntament",
-    "id": "_EdPMZPRN0k",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
     "views": 8
    },
    {
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-22T13:55:32+01:00"
+ "fetched": "2026-12-22T21:59:46+01:00"
 }
