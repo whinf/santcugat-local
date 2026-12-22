@@ -7,7 +7,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1292
+    "views": 1294
    },
    {
     "channel": "ajuntament",
@@ -15,7 +15,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 940
+    "views": 941
    },
    {
     "channel": "ajuntament",
@@ -23,7 +23,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 693
+    "views": 696
    },
    {
     "channel": "teatre-auditori",
@@ -63,7 +63,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 132
+    "views": 135
    },
    {
     "channel": "car",
@@ -82,20 +82,20 @@
     "views": 68
    },
    {
+    "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 61
+   },
+   {
     "channel": "car",
     "id": "yF4y6z66uBk",
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
     "views": 61
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
-    "views": 60
    },
    {
     "channel": "ajuntament",
@@ -250,12 +250,12 @@
     "views": 28
    },
    {
-    "channel": "car",
-    "id": "JwCee6WLQbQ",
-    "published": "2026-01-28",
-    "short": true,
-    "title": "28 de enero de 2026",
-    "views": 24
+    "channel": "ajuntament",
+    "id": "wdmeMgOPOHM",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
+    "views": 28
    },
    {
     "channel": "cugat-media",
@@ -263,7 +263,15 @@
     "published": "2026-12-04",
     "short": false,
     "title": "L'agenda del cap de setmana",
-    "views": 23
+    "views": 24
+   },
+   {
+    "channel": "car",
+    "id": "JwCee6WLQbQ",
+    "published": "2026-01-28",
+    "short": true,
+    "title": "28 de enero de 2026",
+    "views": 24
    },
    {
     "channel": "cugat-media",
@@ -291,6 +299,14 @@
    },
    {
     "channel": "cugat-media",
+    "id": "yOo1o-iKxRU",
+    "published": "2026-12-22",
+    "short": false,
+    "title": "Les notícies del 22 de desembre",
+    "views": 17
+   },
+   {
+    "channel": "cugat-media",
     "id": "U2n7G5Sjs8M",
     "published": "2026-12-11",
     "short": false,
@@ -299,27 +315,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "wdmeMgOPOHM",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
-    "views": 15
-   },
-   {
-    "channel": "cugat-media",
-    "id": "_Gz-CbN1Wq4",
-    "published": "2026-12-03",
-    "short": true,
-    "title": "Una cinquantena de veïns de Valldoreix es concentra davant de l’EMD per reclamar més seguretat",
-    "views": 14
-   },
-   {
-    "channel": "ajuntament",
     "id": "cKaaZinGt84",
     "published": "2026-12-21",
     "short": false,
     "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
-    "views": 11
+    "views": 12
    },
    {
     "channel": "ajuntament",
@@ -327,7 +327,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
-    "views": 9
+    "views": 11
    },
    {
     "channel": "cugat-media",
@@ -343,7 +343,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
-    "views": 7
+    "views": 8
    },
    {
     "channel": "cugat-media",
@@ -363,19 +363,19 @@
    },
    {
     "channel": "cugat-media",
+    "id": "Y0UwBgjOywg",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Les notícies del 21 de desembre",
+    "views": 4
+   },
+   {
+    "channel": "cugat-media",
     "id": "yCOvo9ZOzVU",
     "published": "2026-12-09",
     "short": false,
     "title": "Les notícies del 9 de desembre",
     "views": 4
-   },
-   {
-    "channel": "cugat-media",
-    "id": "Y0UwBgjOywg",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Les notícies del 21 de desembre",
-    "views": 2
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-21T23:43:09+01:00"
+ "fetched": "2026-12-22T13:55:32+01:00"
 }

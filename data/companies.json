@@ -2,6 +2,39 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-22",
+    "id": "2026-12-22-576758-moved_in",
+    "kind": "moved_in",
+    "name": "MODULNODE 3D S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-243-08"
+   },
+   {
+    "date": "2026-12-22",
+    "id": "2026-12-22-576617-moved_out",
+    "kind": "moved_out",
+    "name": "SERVINOLTA SL",
+    "town": "TERRASSA",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-243-08"
+   },
+   {
+    "activity": "Actividades de intermediarios del comercio al por mayor de otros productos especificos",
+    "capital": 21207.0,
+    "date": "2026-12-22",
+    "id": "2026-12-22-576536-new",
+    "kind": "new",
+    "name": "ARILAY CONNECTION S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-243-08"
+   },
+   {
+    "activity": "La mamposteria y albañileria. cnae principal: 4391 actividades de mamposteria y albañileria",
+    "capital": 5000.0,
+    "date": "2026-12-22",
+    "id": "2026-12-22-576516-new",
+    "kind": "new",
+    "name": "REFORMAS INTEGRALES CONSTRUPOL S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-243-08"
+   },
+   {
     "activity": "La sociedad al por menor y al por mayor, principalmente a traves de medios electronicos, plataformas digitales,…",
     "capital": 70000.0,
     "date": "2026-12-21",
@@ -2428,7 +2461,6 @@
    "B 122402": "FIRAMUNICH SL",
    "B 122447": "PATRIMONIAL GAESCA SL",
    "B 13653": "PROFABRE S.L.",
-   "B 140056": "SERVINOLTA SL",
    "B 150144": "COLILLAS BRANDING SL",
    "B 162231": "TU DIRAS PRODUCCIONS SL",
    "B 185785": "COPERION SL",
@@ -3079,6 +3111,7 @@
    "B 654312": "SICO ESPAI DE PSICOLOGIA S.L.",
    "B 654340": "SHILK LABS S.L.",
    "B 654357": "AROLA BOFILL S.L.",
+   "B 654369": "MODULNODE 3D S.L.",
    "B 654371": "FINQUES BERIEST S.L.",
    "B 654429": "VIANTRA S.L.",
    "B 654481": "LIFEXPAN LABS S.L.",
@@ -3490,12 +3523,14 @@
    "B 668448": "SATRIA FACILITY SERVICES S.L.",
    "B 668471": "BIOPOLIMERIS S.L.",
    "B 668494": "MC HAUS HABITAT DIGITAL S.L.",
+   "B 668590": "REFORMAS INTEGRALES CONSTRUPOL S.L.",
+   "B 668624": "ARILAY CONNECTION S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-21T23:43:09+01:00"
+ "fetched": "2026-12-22T13:55:32+01:00"
 }
