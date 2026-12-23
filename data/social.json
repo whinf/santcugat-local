@@ -31,7 +31,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 454
+    "views": 456
    },
    {
     "channel": "ajuntament",
@@ -63,7 +63,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 135
+    "views": 137
    },
    {
     "channel": "car",
@@ -87,7 +87,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "Temporada febrer maig 2027",
-    "views": 61
+    "views": 62
    },
    {
     "channel": "car",
@@ -143,7 +143,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Sant Cugat del Vallès",
-    "views": 41
+    "views": 42
    },
    {
     "channel": "ajuntament",
@@ -162,14 +162,6 @@
     "views": 38
    },
    {
-    "channel": "cugat-media",
-    "id": "BF5jZtzacYk",
-    "published": "2026-12-07",
-    "short": false,
-    "title": "Les notícies del 7 de desembre",
-    "views": 35
-   },
-   {
     "channel": "car",
     "id": "aikyk3yGJNo",
     "published": "2026-01-28",
@@ -183,6 +175,14 @@
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
+    "views": 35
+   },
+   {
+    "channel": "ajuntament",
+    "id": "wdmeMgOPOHM",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
     "views": 35
    },
    {
@@ -202,14 +202,6 @@
     "views": 33
    },
    {
-    "channel": "ajuntament",
-    "id": "wdmeMgOPOHM",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
-    "views": 33
-   },
-   {
     "channel": "car",
     "id": "wrTm1cFBY2M",
     "published": "2026-01-28",
@@ -218,20 +210,20 @@
     "views": 33
    },
    {
+    "channel": "car",
+    "id": "2xfizEunzgo",
+    "published": "2026-05-07",
+    "short": false,
+    "title": "Ingrés al CAR Per ser consideratda admèsa definitivament al CAR hauràs de",
+    "views": 31
+   },
+   {
     "channel": "cugat-media",
     "id": "60B9eoPjEO8",
     "published": "2026-12-14",
     "short": false,
     "title": "Les notícies del 14 de desembre",
     "views": 31
-   },
-   {
-    "channel": "car",
-    "id": "2xfizEunzgo",
-    "published": "2026-05-07",
-    "short": false,
-    "title": "Ingrés al CAR Per ser consideratda admèsa definitivament al CAR hauràs de",
-    "views": 30
    },
    {
     "channel": "ajuntament",
@@ -259,19 +251,11 @@
    },
    {
     "channel": "cugat-media",
-    "id": "2td7pQtSh-E",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "L'agenda del cap de setmana",
-    "views": 25
-   },
-   {
-    "channel": "cugat-media",
     "id": "yOo1o-iKxRU",
     "published": "2026-12-22",
     "short": false,
     "title": "Les notícies del 22 de desembre",
-    "views": 25
+    "views": 26
    },
    {
     "channel": "car",
@@ -327,7 +311,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
-    "views": 13
+    "views": 14
    },
    {
     "channel": "ajuntament",
@@ -335,7 +319,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
-    "views": 12
+    "views": 13
    },
    {
     "channel": "cugat-media",
@@ -386,6 +370,22 @@
     "views": 2
    },
    {
+    "channel": "cugat-media",
+    "id": "sFIi2wOeFm4",
+    "published": "2026-12-23",
+    "short": false,
+    "title": "Les notícies del 23 de desembre",
+    "views": 2
+   },
+   {
+    "channel": "cugat-media",
+    "id": "5cdu47Jna6E",
+    "published": "2026-12-23",
+    "short": true,
+    "title": "Vincles contra la soledat no desitjada: “No soc voluntària, és que vaig a veure una amiga”",
+    "views": 0
+   },
+   {
     "channel": "ajuntament",
     "id": "_Ei7Z90XJho",
     "published": "2026-12-10",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-22T21:59:46+01:00"
+ "fetched": "2026-12-23T13:37:11+01:00"
 }

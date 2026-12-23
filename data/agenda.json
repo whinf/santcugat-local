@@ -84,16 +84,6 @@
     "url": ""
    },
    {
-    "category": "Teatre i dansa",
-    "end": "2026-12-22",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-22",
-    "time": "20:00",
-    "title": "Humor. \"El substitut\", amb Pep Plaza",
-    "url": "https://www.santcugat.cat/activitat/humor-el-substitut-amb-pep-plaza"
-   },
-   {
     "category": "Infància",
     "end": "2026-12-23",
     "free": true,
@@ -426,5 +416,5 @@
    }
   ]
  },
- "fetched": "2026-12-22T21:59:46+01:00"
+ "fetched": "2026-12-23T13:37:11+01:00"
 }

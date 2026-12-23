@@ -2,6 +2,56 @@
  "data": {
   "events": [
    {
+    "activity": "Actividad principal cnae 9610 / lavado y limpieza de prendas de tela y de piel",
+    "capital": 30000.0,
+    "date": "2026-12-23",
+    "id": "2026-12-23-579685-new",
+    "kind": "new",
+    "name": "DOM NEXO LAUNDRY S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+   },
+   {
+    "date": "2026-12-23",
+    "id": "2026-12-23-579616-moved_in",
+    "kind": "moved_in",
+    "name": "DIEZ DEUSTUA GLOBAL DENTAL CARE S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+   },
+   {
+    "date": "2026-12-23",
+    "id": "2026-12-23-579527-moved_in",
+    "kind": "moved_in",
+    "name": "ISOBLOK SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+   },
+   {
+    "activity": "El desarrollo, organizacion, imparticion, comercializacion y gestion de todo tipo de acciones formativas, cursos,…",
+    "capital": 3000.0,
+    "date": "2026-12-23",
+    "id": "2026-12-23-579525-new",
+    "kind": "new",
+    "name": "DOS DEDOS DE FRENTE S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+   },
+   {
+    "activity": "Exclusivo el ejercicio en comun de las actividades profesionales propias de la medicina, concretamente en la…",
+    "capital": 6000.0,
+    "date": "2026-12-23",
+    "id": "2026-12-23-579430-new",
+    "kind": "new",
+    "name": "INSTITUT INTEGRAL DE PEU I TURMELL S.L.P.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+   },
+   {
+    "activity": "Actividades juridicas",
+    "capital": 1.0,
+    "date": "2026-12-23",
+    "id": "2026-12-23-579315-new",
+    "kind": "new",
+    "name": "ANA PAULA MARTINS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+   },
+   {
     "date": "2026-12-22",
     "id": "2026-12-22-576758-moved_in",
     "kind": "moved_in",
@@ -2414,41 +2464,6 @@
     "kind": "moved_in",
     "name": "CAR BUYERS CLUB S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-163-08"
-   },
-   {
-    "activity": "Diseño, desarrollo, investigacion, mantenimiento, actualizacion, comercializacion, cesion, licencia, implantacion,…",
-    "capital": 3000.0,
-    "date": "2026-08-24",
-    "id": "2026-08-24-389239-new",
-    "kind": "new",
-    "name": "FLEETOEM MOBILITY S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-162-08"
-   },
-   {
-    "activity": "Exclusivamente, la realizacion de actividades de distribucion de seguros como correduria de seguros. el cnae (codigo…",
-    "capital": 100000.0,
-    "date": "2026-08-24",
-    "id": "2026-08-24-389238-new",
-    "kind": "new",
-    "name": "MOVENTIA INSURANCE BROKER S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-162-08"
-   },
-   {
-    "activity": "Creacion, desarrollo y preparado de formulaciones innovadoras para la elaboracion de bebidas no alcoholicas.…",
-    "capital": 3000.0,
-    "date": "2026-08-24",
-    "id": "2026-08-24-389234-new",
-    "kind": "new",
-    "name": "CASA BOBO 2026 S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-162-08"
-   },
-   {
-    "date": "2026-08-24",
-    "id": "2026-08-24-389184-moved_out",
-    "kind": "moved_out",
-    "name": "ONBOARDING S.L.",
-    "town": "BARCELONA",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-162-08"
    }
   ],
   "known": {
@@ -2586,9 +2601,11 @@
    "B 499538": "CHEFF MAITRE SL",
    "B 499729": "CERRAJERIA ESPECIALIZADA FEHERRO SL",
    "B 501772": "AUTHOR BORIS S.L.",
+   "B 503265": "DIEZ DEUSTUA GLOBAL DENTAL CARE S.L.",
    "B 503940": "CERIDA HOLDING S.L.",
    "B 50519": "GRANSANI SL",
    "B 505265": "VIDEVISE 08 S.L.",
+   "B 50703": "ISOBLOK SL",
    "B 508314": "CUTTING-EDGE EVENTS S.L.",
    "B 508407": "EXCAVACIONES Y DERRIBOS SANT CUGAT S.L.",
    "B 509988": "WSM DESARROLLO INMOBILIARIO Y FINANCIERO S.L.",
@@ -3524,13 +3541,17 @@
    "B 668471": "BIOPOLIMERIS S.L.",
    "B 668494": "MC HAUS HABITAT DIGITAL S.L.",
    "B 668590": "REFORMAS INTEGRALES CONSTRUPOL S.L.",
+   "B 668601": "INSTITUT INTEGRAL DE PEU I TURMELL S.L.P.",
    "B 668624": "ARILAY CONNECTION S.L.",
+   "B 668638": "DOS DEDOS DE FRENTE S.L.",
+   "B 668727": "DOM NEXO LAUNDRY S.L.",
+   "B 668751": "ANA PAULA MARTINS S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-22T21:59:46+01:00"
+ "fetched": "2026-12-23T13:37:11+01:00"
 }
