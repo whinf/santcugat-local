@@ -31,7 +31,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 456
+    "views": 457
    },
    {
     "channel": "ajuntament",
@@ -63,7 +63,7 @@
     "published": "2026-12-08",
     "short": false,
     "title": "Luciana Bergamaschi, directora de ginecologia al Centre Máxima",
-    "views": 137
+    "views": 138
    },
    {
     "channel": "car",
@@ -87,7 +87,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "Temporada febrer maig 2027",
-    "views": 62
+    "views": 63
    },
    {
     "channel": "car",
@@ -162,6 +162,14 @@
     "views": 38
    },
    {
+    "channel": "ajuntament",
+    "id": "wdmeMgOPOHM",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
+    "views": 37
+   },
+   {
     "channel": "car",
     "id": "aikyk3yGJNo",
     "published": "2026-01-28",
@@ -175,14 +183,6 @@
     "published": "2026-01-28",
     "short": true,
     "title": "28 de enero de 2026",
-    "views": 35
-   },
-   {
-    "channel": "ajuntament",
-    "id": "wdmeMgOPOHM",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
     "views": 35
    },
    {
@@ -303,7 +303,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
-    "views": 14
+    "views": 15
    },
    {
     "channel": "ajuntament",
@@ -363,18 +363,18 @@
    },
    {
     "channel": "cugat-media",
-    "id": "Y21RF9KKilo",
-    "published": "2026-12-07",
-    "short": true,
-    "title": "\"Esmorzar no és l'àpat més important del dia\"",
-    "views": 2
-   },
-   {
-    "channel": "cugat-media",
     "id": "sFIi2wOeFm4",
     "published": "2026-12-23",
     "short": false,
     "title": "Les notícies del 23 de desembre",
+    "views": 3
+   },
+   {
+    "channel": "cugat-media",
+    "id": "i-6-058JJpU",
+    "published": "2026-12-23",
+    "short": true,
+    "title": "Llibres per regalar per Nadal dels 3 als 15 anys",
     "views": 2
    },
    {
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-23T13:37:11+01:00"
+ "fetched": "2026-12-23T21:52:19+01:00"
 }
