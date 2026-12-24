@@ -848,8 +848,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "RACÓ DEL LLIBRE SL",
-    "DISTRIASVY S.L."
+    "DISTRIASVY S.L.",
+    "RACÓ DEL LLIBRE SL"
    ]
   },
   {
@@ -1175,8 +1175,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "TALHER, S.A.",
     "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
+    "TALHER, S.A.",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -5225,34 +5225,6 @@
    ]
   },
   {
-   "amount": 454.9,
-   "date": "2025-11-18",
-   "deadline": "2025-10-17T23:59",
-   "id": "41781016/25533/2025",
-   "lots": 0,
-   "organ": "Organisme Autònom Municipal Centre Cultural Sant Cugat",
-   "phase": "Adjudicació",
-   "title": "Adhesió a l’acord marc del Consorci Localret per al subministrament llicències Microsoft (lot 1) promogut per l’Organisme autònom municipal centre cultural Sant Cugat – OAMCCSC i d’aprovació d’inici d’expedient basat en l’Acord marc del Con",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/af0e323d-dbc6-4511-9d48-dbeaaf4252c9/300621995",
-   "winners": [
-    "ICOT, S.A."
-   ]
-  },
-  {
-   "amount": 289333.33,
-   "date": "2025-11-18",
-   "deadline": "2025-10-21T12:00",
-   "id": "3045974/2001/2025-1",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anul·lació",
-   "title": "Subministrament del gestor d'actius municipals i servei de manteniment",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/0f6264c0-dd13-4a3c-9381-1cba44cdd621/300622002",
-   "winners": []
-  },
-  {
    "amount": 2130000.0,
    "date": "2025-09-29",
    "deadline": "2027-05-03T12:00",
@@ -5292,5 +5264,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-23T21:52:19+01:00"
+ "fetched": "2026-12-24T13:44:39+01:00"
 }

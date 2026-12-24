@@ -84,17 +84,6 @@
     "url": ""
    },
    {
-    "category": "Infància",
-    "end": "2026-12-23",
-    "free": true,
-    "place": "Arxiu Nacional de Catalunya",
-    "source": "gencat",
-    "start": "2026-12-22",
-    "time": "De 16:30 a 20 h",
-    "title": "Descobreix misteris a l'arxiu",
-    "url": ""
-   },
-   {
     "category": "Música",
     "end": "2026-12-27",
     "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
@@ -416,5 +405,5 @@
    }
   ]
  },
- "fetched": "2026-12-23T21:52:19+01:00"
+ "fetched": "2026-12-24T13:44:39+01:00"
 }

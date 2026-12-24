@@ -2441,29 +2441,6 @@
     "kind": "new",
     "name": "GESEM SOLIS S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-164-08"
-   },
-   {
-    "activity": "La compra, venta y reforma de toda clase de bienes inmuebles (cnae6811)",
-    "capital": 50000.0,
-    "date": "2026-08-25",
-    "id": "2026-08-25-390859-new",
-    "kind": "new",
-    "name": "LITERAL VIA XXI S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-163-08"
-   },
-   {
-    "date": "2026-08-25",
-    "id": "2026-08-25-390773-moved_in",
-    "kind": "moved_in",
-    "name": "ESDEMERCADO ONLINE SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-163-08"
-   },
-   {
-    "date": "2026-08-25",
-    "id": "2026-08-25-390633-moved_in",
-    "kind": "moved_in",
-    "name": "CAR BUYERS CLUB S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-163-08"
    }
   ],
   "known": {
@@ -3550,8 +3527,8 @@
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-23",
+  "last": "2026-12-24",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-23T21:52:19+01:00"
+ "fetched": "2026-12-24T13:44:39+01:00"
 }
