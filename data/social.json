@@ -15,7 +15,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 941
+    "views": 943
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 459
+    "views": 463
    },
    {
     "channel": "ajuntament",
@@ -146,19 +146,19 @@
     "views": 40
    },
    {
-    "channel": "car",
-    "id": "So8g3eX2IJQ",
-    "published": "2026-01-28",
-    "short": true,
-    "title": "28 de enero de 2026",
-    "views": 38
-   },
-   {
     "channel": "ajuntament",
     "id": "wdmeMgOPOHM",
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
+    "views": 39
+   },
+   {
+    "channel": "car",
+    "id": "So8g3eX2IJQ",
+    "published": "2026-01-28",
+    "short": true,
+    "title": "28 de enero de 2026",
     "views": 38
    },
    {
@@ -247,7 +247,7 @@
     "published": "2026-12-22",
     "short": false,
     "title": "Les notícies del 22 de desembre",
-    "views": 26
+    "views": 27
    },
    {
     "channel": "car",
@@ -282,6 +282,14 @@
     "views": 17
    },
    {
+    "channel": "ajuntament",
+    "id": "_EdPMZPRN0k",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
+    "views": 16
+   },
+   {
     "channel": "cugat-media",
     "id": "U2n7G5Sjs8M",
     "published": "2026-12-11",
@@ -291,18 +299,18 @@
    },
    {
     "channel": "ajuntament",
-    "id": "_EdPMZPRN0k",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
-    "views": 15
-   },
-   {
-    "channel": "ajuntament",
     "id": "cKaaZinGt84",
     "published": "2026-12-21",
     "short": false,
     "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
+    "views": 15
+   },
+   {
+    "channel": "cugat-media",
+    "id": "rNzUKBBBioo",
+    "published": "2026-12-24",
+    "short": false,
+    "title": "Les notícies del 24 de desembre",
     "views": 14
    },
    {
@@ -320,14 +328,6 @@
     "short": false,
     "title": "Les notícies del 16 de desembre",
     "views": 8
-   },
-   {
-    "channel": "cugat-media",
-    "id": "rNzUKBBBioo",
-    "published": "2026-12-24",
-    "short": false,
-    "title": "Les notícies del 24 de desembre",
-    "views": 7
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-24T13:44:39+01:00"
+ "fetched": "2026-12-24T21:49:02+01:00"
 }

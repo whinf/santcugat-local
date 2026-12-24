@@ -1,6 +1,45 @@
 {
  "data": [
   {
+   "amount": 34110.0,
+   "date": "2026-12-23",
+   "deadline": "2027-01-15T12:00",
+   "id": "3045974/4654/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Servei de manteniment preventiu i operatiu de les instal·lacions d’energia solar fotovoltaica municipals",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/1ba1d595-a5a0-4e4b-a9a1-acf8ae6def6e/300981324",
+   "winners": []
+  },
+  {
+   "amount": 20590.06,
+   "date": "2026-12-23",
+   "deadline": "2026-11-26T12:00",
+   "id": "3045974/17087/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Servei de manteniment preventiu i correctiu de la flota de bicicletes i dels punts de recàrrega de bicis de l'Ajuntament.",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e8fcb723-85f6-430e-b5bf-b40844b1a2ce/300981637",
+   "winners": []
+  },
+  {
+   "amount": 499054.48,
+   "date": "2026-12-23",
+   "deadline": "2026-09-10T12:00",
+   "id": "3045974/1651/2026",
+   "lots": 3,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Contracte d’obres de millores d'obra hidràulica dels parcs i jardins municipals de Sant Cugat del Vallès",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f8cc5cdb-2513-45d8-bc4f-dde263494327/300881177",
+   "winners": []
+  },
+  {
    "amount": 17198220.12,
    "date": "2026-12-22",
    "deadline": "2027-02-15T12:00",
@@ -704,19 +743,6 @@
    "winners": []
   },
   {
-   "amount": 499054.48,
-   "date": "2026-11-23",
-   "deadline": "2026-09-10T12:00",
-   "id": "3045974/1651/2026",
-   "lots": 3,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Contracte d’obres de millores d'obra hidràulica dels parcs i jardins municipals de Sant Cugat del Vallès",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f8cc5cdb-2513-45d8-bc4f-dde263494327/300881177",
-   "winners": []
-  },
-  {
    "amount": 38236.0,
    "date": "2026-11-20",
    "deadline": "2026-10-08T12:00",
@@ -848,8 +874,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "DISTRIASVY S.L.",
-    "RACÓ DEL LLIBRE SL"
+    "RACÓ DEL LLIBRE SL",
+    "DISTRIASVY S.L."
    ]
   },
   {
@@ -920,19 +946,6 @@
    "winners": [
     "COYNSA 2000 SL"
    ]
-  },
-  {
-   "amount": 20590.06,
-   "date": "2026-11-11",
-   "deadline": "2026-11-26T12:00",
-   "id": "3045974/17087/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Servei de manteniment preventiu i correctiu de la flota de bicicletes i dels punts de recàrrega de bicis de l'Ajuntament.",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e8fcb723-85f6-430e-b5bf-b40844b1a2ce/300882941",
-   "winners": []
   },
   {
    "amount": 2549930.26,
@@ -1175,8 +1188,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "TALHER, S.A.",
+    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -5264,5 +5277,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-24T13:44:39+01:00"
+ "fetched": "2026-12-24T21:49:02+01:00"
 }
