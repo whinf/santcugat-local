@@ -2405,42 +2405,6 @@
     "name": "THE FUYU SOCIETY S.L.",
     "total": 4560.0,
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-165-08"
-   },
-   {
-    "activity": "Ingenieria y consultoria tecnica: la prestacion de servicios de ingenieria, diseño, planificacion y direccion…",
-    "capital": 44000.0,
-    "date": "2026-08-26",
-    "id": "2026-08-26-392546-new",
-    "kind": "new",
-    "name": "GLEVA NATURA S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-164-08"
-   },
-   {
-    "activity": "Cnae actividad principal 4121 construccion de edificios residenciales, otras actividades: construccion de edificios…",
-    "capital": 70000.0,
-    "date": "2026-08-26",
-    "id": "2026-08-26-392541-new",
-    "kind": "new",
-    "name": "MEGAN & BRAM GROUP S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-164-08"
-   },
-   {
-    "activity": "La participacion en toda clase de sociedades o empresas industriales, comerciales y de servicios, mediante la…",
-    "capital": 3000.0,
-    "date": "2026-08-26",
-    "id": "2026-08-26-392484-new",
-    "kind": "new",
-    "name": "TEPANLAND S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-164-08"
-   },
-   {
-    "activity": "Actividades de intermediarios del comercio al por mayor de otros productos especificos",
-    "capital": 3000.0,
-    "date": "2026-08-26",
-    "id": "2026-08-26-392309-new",
-    "kind": "new",
-    "name": "GESEM SOLIS S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-164-08"
    }
   ],
   "known": {
@@ -3530,5 +3494,5 @@
   "last": "2026-12-24",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-24T21:49:02+01:00"
+ "fetched": "2026-12-25T13:32:36+01:00"
 }
