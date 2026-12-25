@@ -31,7 +31,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 464
+    "views": 465
    },
    {
     "channel": "ajuntament",
@@ -139,18 +139,18 @@
    },
    {
     "channel": "ajuntament",
-    "id": "Z8Pdnj0AOVY",
-    "published": "2026-11-16",
-    "short": true,
-    "title": "Jordi Sunyer, investigador de l'ISGLOBAL: Els beneficis d’una gestió sostenible dels espais naturals",
-    "views": 40
-   },
-   {
-    "channel": "ajuntament",
     "id": "wdmeMgOPOHM",
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
+    "views": 41
+   },
+   {
+    "channel": "ajuntament",
+    "id": "Z8Pdnj0AOVY",
+    "published": "2026-11-16",
+    "short": true,
+    "title": "Jordi Sunyer, investigador de l'ISGLOBAL: Els beneficis d’una gestió sostenible dels espais naturals",
     "views": 40
    },
    {
@@ -295,7 +295,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
-    "views": 16
+    "views": 17
    },
    {
     "channel": "cugat-media",
@@ -303,7 +303,7 @@
     "published": "2026-12-24",
     "short": false,
     "title": "Les notícies del 24 de desembre",
-    "views": 16
+    "views": 17
    },
    {
     "channel": "cugat-media",
@@ -319,7 +319,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
-    "views": 13
+    "views": 14
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-25T13:32:36+01:00"
+ "fetched": "2026-12-25T21:47:58+01:00"
 }
