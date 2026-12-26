@@ -2371,40 +2371,6 @@
     "kind": "moved_in",
     "name": "RIC SOLUTIONS, S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-166-08"
-   },
-   {
-    "activity": "Construccion y reformas la realizacion de toda clase de obras de construccion, rehabilitacion y reforma, tanto…",
-    "capital": 3000.0,
-    "date": "2026-08-27",
-    "id": "2026-08-27-394034-new",
-    "kind": "new",
-    "name": "CUBO D'ORO BY KRAFT HOLDING S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-165-08"
-   },
-   {
-    "date": "2026-08-27",
-    "id": "2026-08-27-393985-moved_in",
-    "kind": "moved_in",
-    "name": "SERVINOLTA SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-165-08"
-   },
-   {
-    "capital": 3692640.0,
-    "date": "2026-08-27",
-    "id": "2026-08-27-393985-capital",
-    "kind": "capital",
-    "name": "SERVINOLTA SL",
-    "total": 7717440.0,
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-165-08"
-   },
-   {
-    "capital": 450.0,
-    "date": "2026-08-27",
-    "id": "2026-08-27-393822-capital",
-    "kind": "capital",
-    "name": "THE FUYU SOCIETY S.L.",
-    "total": 4560.0,
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-165-08"
    }
   ],
   "known": {
@@ -3491,8 +3457,8 @@
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-25T21:47:58+01:00"
+ "fetched": "2026-12-26T12:53:18+01:00"
 }

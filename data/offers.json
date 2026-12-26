@@ -623,32 +623,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327850"
   },
   {
-   "company": "SANED",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-26",
-   "hours": "Jornada completa",
-   "salary": [
-    1708,
-    2200
-   ],
-   "title": "Cuiner/a col·lectivitat per a escola vallès (jornada complerta, fixe discontinu).",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327627"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-26",
-   "hours": "Jornada completa",
-   "salary": [
-    1803,
-    1803
-   ],
-   "title": "Cuiner/a_30981",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630981"
-  },
-  {
    "company": "Associació El Far Servei Social Protestant",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-23",
@@ -1682,5 +1656,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-25T21:47:58+01:00"
+ "fetched": "2026-12-26T12:53:18+01:00"
 }
