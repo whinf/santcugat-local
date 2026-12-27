@@ -7,7 +7,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1295
+    "views": 1297
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 469
+    "views": 472
    },
    {
     "channel": "ajuntament",
@@ -266,6 +266,14 @@
     "views": 23
    },
    {
+    "channel": "ajuntament",
+    "id": "cKaaZinGt84",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
+    "views": 21
+   },
+   {
     "channel": "cugat-media",
     "id": "vlFrGD8BqeM",
     "published": "2026-12-10",
@@ -274,12 +282,12 @@
     "views": 20
    },
    {
-    "channel": "ajuntament",
-    "id": "cKaaZinGt84",
-    "published": "2026-12-21",
+    "channel": "cugat-media",
+    "id": "rNzUKBBBioo",
+    "published": "2026-12-24",
     "short": false,
-    "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
-    "views": 19
+    "title": "Les notícies del 24 de desembre",
+    "views": 18
    },
    {
     "channel": "ajuntament",
@@ -295,14 +303,6 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
-    "views": 17
-   },
-   {
-    "channel": "cugat-media",
-    "id": "rNzUKBBBioo",
-    "published": "2026-12-24",
-    "short": false,
-    "title": "Les notícies del 24 de desembre",
     "views": 17
    },
    {
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-27T12:59:55+01:00"
+ "fetched": "2026-12-27T20:57:40+01:00"
 }
