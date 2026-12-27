@@ -5223,21 +5223,6 @@
    ]
   },
   {
-   "amount": 30000.0,
-   "date": "2025-11-21",
-   "deadline": "2025-10-29T14:00",
-   "id": "232204/2025/12",
-   "lots": 0,
-   "organ": "Centre d'Alt Rendiment Esportiu Sant Cugat del Vallés",
-   "phase": "Adjudicació",
-   "title": "Contracte de subministrament, instal·lació i posada en funcionament d’una cinta d’ ingravidesa per a la rehabilitació i recuperació d’esportistes al Centre d'Alt Rendiment (CAR)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/fabd71ca-602c-45ee-ad12-4ebbbe919c36/300626086",
-   "winners": [
-    "BOLD TECHNOLOGIES LEADING ESPAÑA S L"
-   ]
-  },
-  {
    "amount": 2130000.0,
    "date": "2025-09-29",
    "deadline": "2027-05-03T12:00",
@@ -5277,5 +5262,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-26T12:53:18+01:00"
+ "fetched": "2026-12-27T12:59:55+01:00"
 }

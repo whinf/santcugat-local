@@ -843,19 +843,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330424"
   },
   {
-   "company": "ASSESSORIA FISCAL",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-12-09",
-   "hours": "Jornada completa",
-   "salary": [
-    1500,
-    1700
-   ],
-   "title": "Técnico/a contable y fiscal junior | pymes y autónomos(nuevos graduados)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330336"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-09",
@@ -1539,19 +1526,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631155"
   },
   {
-   "company": "Empresa de neteja",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-27",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1173,
-    1173
-   ],
-   "title": "Operaris/àries de recollides de voluminosos",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327703"
-  },
-  {
    "company": "INTERVA SERVICIOS XI SL.",
    "contract": "Contracte mercantil (només ofertes)",
    "date": "2026-12-17",
@@ -1656,5 +1630,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-26T12:53:18+01:00"
+ "fetched": "2026-12-27T12:59:55+01:00"
 }

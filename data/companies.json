@@ -2337,40 +2337,6 @@
     "kind": "new",
     "name": "VELVET CONSULTORIA S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-167-08"
-   },
-   {
-    "activity": "La prestacion de servicios profesionales de odontologia, ortodoncia, estomatologia, cirugia bucal e implantologia,…",
-    "capital": 3000.0,
-    "date": "2026-08-28",
-    "id": "2026-08-28-396121-new",
-    "kind": "new",
-    "name": "MEDICORTO S.L.P.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-166-08"
-   },
-   {
-    "activity": "Cnae principal: 7020- otras actividades de consultoria de gestion empresarial: la prestacion de servicios de…",
-    "capital": 3000.0,
-    "date": "2026-08-28",
-    "id": "2026-08-28-396118-new",
-    "kind": "new",
-    "name": "BANCLAXE S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-166-08"
-   },
-   {
-    "activity": "El comercio al por menor de productos de perfumeria, cosmetica, higiene y cuidado personal, asi como de sus…",
-    "capital": 3000.0,
-    "date": "2026-08-28",
-    "id": "2026-08-28-396047-new",
-    "kind": "new",
-    "name": "AURA COLLECTIVE S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-166-08"
-   },
-   {
-    "date": "2026-08-28",
-    "id": "2026-08-28-396009-moved_in",
-    "kind": "moved_in",
-    "name": "RIC SOLUTIONS, S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-166-08"
    }
   ],
   "known": {
@@ -3457,8 +3423,8 @@
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-25",
+  "last": "2026-12-26",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-26T20:38:48+01:00"
+ "fetched": "2026-12-27T12:59:55+01:00"
 }

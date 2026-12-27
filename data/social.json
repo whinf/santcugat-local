@@ -31,7 +31,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 468
+    "views": 469
    },
    {
     "channel": "ajuntament",
@@ -79,7 +79,7 @@
     "published": "2026-12-04",
     "short": false,
     "title": "Temporada febrer maig 2027",
-    "views": 63
+    "views": 64
    },
    {
     "channel": "car",
@@ -103,7 +103,7 @@
     "published": "2026-11-26",
     "short": false,
     "title": "Observin aquests fills de puta",
-    "views": 57
+    "views": 58
    },
    {
     "channel": "car",
@@ -131,19 +131,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "wdmeMgOPOHM",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
+    "views": 42
+   },
+   {
+    "channel": "ajuntament",
     "id": "zhbM_t68teA",
     "published": "2026-11-27",
     "short": false,
     "title": "Sant Cugat del Vallès",
     "views": 42
-   },
-   {
-    "channel": "ajuntament",
-    "id": "wdmeMgOPOHM",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
-    "views": 41
    },
    {
     "channel": "ajuntament",
@@ -279,7 +279,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
-    "views": 18
+    "views": 19
    },
    {
     "channel": "ajuntament",
@@ -363,14 +363,6 @@
    },
    {
     "channel": "cugat-media",
-    "id": "yCOvo9ZOzVU",
-    "published": "2026-12-09",
-    "short": false,
-    "title": "Les notícies del 9 de desembre",
-    "views": 4
-   },
-   {
-    "channel": "cugat-media",
     "id": "i-6-058JJpU",
     "published": "2026-12-23",
     "short": true,
@@ -400,8 +392,16 @@
     "short": true,
     "title": "Mont Soler (Pati de Llibres): \"M'agrada que cada nen i cada adult que vingui aquí se senti escoltat\"",
     "views": 0
+   },
+   {
+    "channel": "cugat-media",
+    "id": "n2rSyTNzsbM",
+    "published": "2026-12-27",
+    "short": true,
+    "title": "Marc Marbà (periodista): \"El futbol que té valor és el que vivim als pobles i a les ciutats\"",
+    "views": 0
    }
   ]
  },
- "fetched": "2026-12-26T20:38:48+01:00"
+ "fetched": "2026-12-27T12:59:55+01:00"
 }
