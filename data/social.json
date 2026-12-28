@@ -7,7 +7,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1297
+    "views": 1298
    },
    {
     "channel": "ajuntament",
@@ -15,7 +15,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 943
+    "views": 944
    },
    {
     "channel": "ajuntament",
@@ -23,7 +23,15 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 697
+    "views": 698
+   },
+   {
+    "channel": "ajuntament",
+    "id": "_Ei7Z90XJho",
+    "published": "2026-12-28",
+    "short": false,
+    "title": "Ple Municipal del mes de desembre",
+    "views": 576
    },
    {
     "channel": "teatre-auditori",
@@ -31,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 472
+    "views": 482
    },
    {
     "channel": "ajuntament",
@@ -47,7 +55,7 @@
     "published": "2026-10-27",
     "short": false,
     "title": "Ple Extraordinari Fill predilecte Octavi Galceran",
-    "views": 254
+    "views": 255
    },
    {
     "channel": "ajuntament",
@@ -55,7 +63,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 170
+    "views": 171
    },
    {
     "channel": "car",
@@ -67,19 +75,19 @@
    },
    {
     "channel": "teatre-auditori",
+    "id": "3IDhaldipRM",
+    "published": "2026-12-04",
+    "short": false,
+    "title": "Temporada febrer maig 2027",
+    "views": 69
+   },
+   {
+    "channel": "teatre-auditori",
     "id": "1VF6GZVbHTA",
     "published": "2026-06-12",
     "short": false,
     "title": "Escoles a Escena 2026-27",
     "views": 68
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "3IDhaldipRM",
-    "published": "2026-12-04",
-    "short": false,
-    "title": "Temporada febrer maig 2027",
-    "views": 64
    },
    {
     "channel": "car",
@@ -234,19 +242,19 @@
     "views": 29
    },
    {
-    "channel": "car",
-    "id": "kcvhk8xmWCU",
-    "published": "2026-01-28",
-    "short": true,
-    "title": "28 de enero de 2026",
-    "views": 28
-   },
-   {
     "channel": "cugat-media",
     "id": "yOo1o-iKxRU",
     "published": "2026-12-22",
     "short": false,
     "title": "Les notícies del 22 de desembre",
+    "views": 29
+   },
+   {
+    "channel": "car",
+    "id": "kcvhk8xmWCU",
+    "published": "2026-01-28",
+    "short": true,
+    "title": "28 de enero de 2026",
     "views": 28
    },
    {
@@ -287,7 +295,7 @@
     "published": "2026-12-24",
     "short": false,
     "title": "Les notícies del 24 de desembre",
-    "views": 18
+    "views": 19
    },
    {
     "channel": "ajuntament",
@@ -319,7 +327,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
-    "views": 14
+    "views": 15
    },
    {
     "channel": "cugat-media",
@@ -378,14 +386,6 @@
     "views": 0
    },
    {
-    "channel": "ajuntament",
-    "id": "_Ei7Z90XJho",
-    "published": "2026-12-10",
-    "short": false,
-    "title": "Ple Municipal del mes de desembre",
-    "views": 0
-   },
-   {
     "channel": "cugat-media",
     "id": "clei0mSyTHk",
     "published": "2026-12-19",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-27T20:57:40+01:00"
+ "fetched": "2026-12-28T15:45:32+01:00"
 }

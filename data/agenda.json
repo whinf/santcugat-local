@@ -84,16 +84,6 @@
     "url": ""
    },
    {
-    "category": "Música",
-    "end": "2026-12-27",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-27",
-    "time": "19:00",
-    "title": "Concert de l'OSSC. Valsos i danses",
-    "url": "https://www.santcugat.cat/activitat/concert-de-lossc-valsos-i-danses-2026"
-   },
-   {
     "category": "Altres activitats",
     "end": "2026-12-28",
     "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
@@ -405,5 +395,5 @@
    }
   ]
  },
- "fetched": "2026-12-27T20:57:40+01:00"
+ "fetched": "2026-12-28T15:45:32+01:00"
 }

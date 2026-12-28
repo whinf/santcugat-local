@@ -247,19 +247,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634579"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-11",
-   "hours": "Jornada completa",
-   "salary": [
-    1900,
-    1900
-   ],
-   "title": "Tècnic/a superior en organització i administració d'empreses, en general_34516",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634516"
-  },
-  {
    "company": "TENO CATERING",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-10",
@@ -621,6 +608,19 @@
    "title": "Dependiente/a de carnicería y charcutería",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327850"
+  },
+  {
+   "company": "Rensika, S.L",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-28",
+   "hours": "Jornada completa",
+   "salary": [
+    1700,
+    1850
+   ],
+   "title": "Técnico/a de recursos humanos",
+   "town": "RUBÍ",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331308"
   },
   {
    "company": "Associació El Far Servei Social Protestant",
@@ -1178,19 +1178,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328148"
   },
   {
-   "company": "Fundació Intermedia",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-28",
-   "hours": "Jornada completa",
-   "salary": [
-    2473,
-    2473
-   ],
-   "title": "Tècnic\\a orientació laboral - rubí (substitució)",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327810"
-  },
-  {
    "company": "David Fdez. Ttes. S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-23",
@@ -1630,5 +1617,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-27T12:59:55+01:00"
+ "fetched": "2026-12-28T15:45:32+01:00"
 }

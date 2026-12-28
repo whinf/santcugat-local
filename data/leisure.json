@@ -606,8 +606,8 @@
    "group": "drink",
    "hours": "",
    "km": "",
-   "lat": 41.4775805,
-   "lon": 2.0724847,
+   "lat": 41.4776468,
+   "lon": 2.0724673,
    "name": "Bonaparte",
    "osm": "node/6110978486",
    "phone": "",
@@ -901,7 +901,7 @@
    "web": ""
   },
   {
-   "address": "Carrer Valldoreix 45",
+   "address": "Carrer de Valldoreix 45",
    "cuisine": "",
    "group": "drink",
    "hours": "Mo-Sa 07:00-21:00; Su 07:00-14:00",
@@ -1111,7 +1111,7 @@
    "web": ""
   },
   {
-   "address": "Carrer Valldoreix",
+   "address": "Carrer de Valldoreix",
    "cuisine": "",
    "group": "drink",
    "hours": "",
@@ -4236,6 +4236,21 @@
    "group": "nature",
    "hours": "",
    "km": "",
+   "lat": 41.4743216,
+   "lon": 2.0709782,
+   "name": "Parc Central",
+   "osm": "way/28028354",
+   "phone": "",
+   "ref": "",
+   "type": "park",
+   "web": ""
+  },
+  {
+   "address": "",
+   "cuisine": "",
+   "group": "nature",
+   "hours": "",
+   "km": "",
    "lat": 41.4775503,
    "lon": 2.08043,
    "name": "Parc de Can Bernet",
@@ -4393,6 +4408,21 @@
    "phone": "",
    "ref": "",
    "type": "playground",
+   "web": ""
+  },
+  {
+   "address": "",
+   "cuisine": "",
+   "group": "nature",
+   "hours": "",
+   "km": "",
+   "lat": 41.4852872,
+   "lon": 2.0566085,
+   "name": "Parc del Torrent de la Guinardera",
+   "osm": "way/127557718",
+   "phone": "",
+   "ref": "",
+   "type": "park",
    "web": ""
   },
   {
@@ -4897,7 +4927,7 @@
    "hours": "",
    "km": "10",
    "lat": 41.4448635,
-   "lon": 2.0976,
+   "lon": 2.0976131,
    "name": "L'Obaga de Collserola",
    "osm": "relation/13814911",
    "phone": "",
@@ -4942,7 +4972,7 @@
    "hours": "",
    "km": "13.6",
    "lat": 41.479619,
-   "lon": 2.117026,
+   "lon": 2.1170392,
    "name": "Sant Cugat-Cerdanyola per les rieres",
    "osm": "relation/10328631",
    "phone": "",
@@ -4994,6 +5024,21 @@
    "ref": "s1714e02",
    "type": "hiking",
    "web": "https://senders.feec.cat/senders-catalunya/senders/senders-del-1714/"
+  },
+  {
+   "address": "Av. de la Guinardera 11 - 13",
+   "cuisine": "",
+   "group": "sport",
+   "hours": "",
+   "km": "",
+   "lat": 41.4853568,
+   "lon": 2.058513,
+   "name": "Augusta Pádel",
+   "osm": "relation/23170247",
+   "phone": "",
+   "ref": "",
+   "type": "sports_centre",
+   "web": "https://www.aurialpadel.com/clubs/augusta-padel"
   },
   {
    "address": "",
@@ -5094,7 +5139,7 @@
    "lat": 41.4829087,
    "lon": 2.056223,
    "name": "Club Junior 1917",
-   "osm": "way/1583625110",
+   "osm": "relation/23170252",
    "phone": "",
    "ref": "",
    "type": "sports_centre",
@@ -5281,5 +5326,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-27T12:59:55+01:00"
+ "fetched": "2026-12-28T15:45:32+01:00"
 }
