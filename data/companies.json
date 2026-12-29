@@ -2,6 +2,33 @@
  "data": {
   "events": [
    {
+    "activity": "Construccion, instalaciones y mantenimiento. comercio al por mayor y al por menor. distribucion comercial.…",
+    "capital": 3000.0,
+    "date": "2026-12-29",
+    "id": "2026-12-29-587231-new",
+    "kind": "new",
+    "name": "LOBIOS21 S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-247-08"
+   },
+   {
+    "activity": "La promocion inmobiliaria, por cuenta propia, de toda clase de edificaciones, residenciales o no, incluidos la…",
+    "capital": 3000.0,
+    "date": "2026-12-29",
+    "id": "2026-12-29-586965-new",
+    "kind": "new",
+    "name": "JARDINS DE SANT QUIRZE S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-247-08"
+   },
+   {
+    "activity": "Otras actividades de consultoria de gestion empresarial",
+    "capital": 3000.0,
+    "date": "2026-12-29",
+    "id": "2026-12-29-586798-new",
+    "kind": "new",
+    "name": "LIV DIGITAL ADVISORS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-247-08"
+   },
+   {
     "activity": "Actividad principal cnae 9610 / lavado y limpieza de prendas de tela y de piel",
     "capital": 30000.0,
     "date": "2026-12-23",
@@ -3419,12 +3446,15 @@
    "B 668638": "DOS DEDOS DE FRENTE S.L.",
    "B 668727": "DOM NEXO LAUNDRY S.L.",
    "B 668751": "ANA PAULA MARTINS S.L.",
+   "B 668787": "LOBIOS21 S.L.",
+   "B 668855": "JARDINS DE SANT QUIRZE S.L.",
+   "B 668867": "LIV DIGITAL ADVISORS S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-29T01:16:45+01:00"
+ "fetched": "2026-12-29T14:53:02+01:00"
 }

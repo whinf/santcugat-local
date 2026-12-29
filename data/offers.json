@@ -830,19 +830,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330424"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-09",
-   "hours": "Jornada completa",
-   "salary": [
-    1541,
-    1541
-   ],
-   "title": "Administratiu/va",
-   "town": "RUBÍ",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634310"
-  },
-  {
    "company": "Empresa pública",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-04",
@@ -1163,6 +1150,19 @@
    "title": "Tècnic/a postvenda (codi: 6404)",
    "town": "RUBÍ",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328148"
+  },
+  {
+   "company": "COOPERATIVA DOBLE VIA SCCL",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-29",
+   "hours": "Jornada parcial (7 hores - jornada setmanal)",
+   "salary": [
+    300,
+    400
+   ],
+   "title": "Psicòleg/òloga infantojuvenil siad (cerdanyola del vallès)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331358"
   },
   {
    "company": "David Fdez. Ttes. S.L.",
@@ -1502,6 +1502,19 @@
   {
    "company": "INTERVA SERVICIOS XI SL.",
    "contract": "Contracte mercantil (només ofertes)",
+   "date": "2026-12-29",
+   "hours": "Jornada completa",
+   "salary": [
+    2500,
+    4500
+   ],
+   "title": "Personal de albañilería autónomos/as (siniestros del hogar )",
+   "town": "SANT QUIRZE DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331340"
+  },
+  {
+   "company": "INTERVA SERVICIOS XI SL.",
+   "contract": "Contracte mercantil (només ofertes)",
    "date": "2026-12-17",
    "hours": "Jornada completa",
    "salary": [
@@ -1604,5 +1617,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-29T01:16:45+01:00"
+ "fetched": "2026-12-29T14:53:02+01:00"
 }
