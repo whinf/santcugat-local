@@ -84,16 +84,6 @@
     "url": ""
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-28",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-28",
-    "time": "18:00",
-    "title": "Circ. Edu Manazas amb \"Meraki\"",
-    "url": "https://www.santcugat.cat/activitat/circ-edu-manazas-amb-meraki"
-   },
-   {
     "category": "Teatre i dansa",
     "end": "2026-12-30",
     "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
@@ -395,5 +385,5 @@
    }
   ]
  },
- "fetched": "2026-12-28T15:45:32+01:00"
+ "fetched": "2026-12-29T01:16:45+01:00"
 }

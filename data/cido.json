@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-28",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 9.9,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en Oncologia Mèdica",
-   "url": "https://cido.diba.cat/oposicions/22645421"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 9.9,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en cirurgia general i aparell digestiu",
-   "url": "https://cido.diba.cat/oposicions/22656156"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.7,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Departament de Sociologia",
-   "url": "https://cido.diba.cat/oposicions/22700869"
-  },
-  {
    "end": "2026-12-29",
    "group": "A2",
    "kind": "Laboral temporal",
@@ -388,6 +355,17 @@
   {
    "end": "2027-01-17",
    "group": "C1",
+   "kind": "Funcionari",
+   "km": 8.6,
+   "org": "Ajuntament de Montcada i Reixac",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic auxiliar amb especialitat arts escèniques",
+   "url": "https://cido.diba.cat/oposicions/22688462"
+  },
+  {
+   "end": "2027-01-17",
+   "group": "C1",
    "kind": "Laboral temporal",
    "km": 9.6,
    "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
@@ -395,6 +373,17 @@
    "pool": false,
    "title": "1 plaça de Tècnic de suport per al departament d'innovació",
    "url": "https://cido.diba.cat/oposicions/22678065"
+  },
+  {
+   "end": "2027-01-18",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 5.2,
+   "org": "Ajuntament de Rubí",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic superior d'administració general (TAG) - Tècnic de contractació",
+   "url": "https://cido.diba.cat/oposicions/20690271"
   },
   {
    "end": "2027-01-19",
@@ -1013,5 +1002,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-28T15:45:32+01:00"
+ "fetched": "2026-12-29T01:16:45+01:00"
 }

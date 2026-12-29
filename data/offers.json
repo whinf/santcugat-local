@@ -597,19 +597,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328316"
   },
   {
-   "company": "CRIT INTERIM ESPAÑA ETT,SL",
-   "contract": "Contracte laboral temporal (3 mesos)",
-   "date": "2026-10-29",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1600,
-    1700
-   ],
-   "title": "Dependiente/a de carnicería y charcutería",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327850"
-  },
-  {
    "company": "Rensika, S.L",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-28",
@@ -1617,5 +1604,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328318"
   }
  ],
- "fetched": "2026-12-28T15:45:32+01:00"
+ "fetched": "2026-12-29T01:16:45+01:00"
 }
