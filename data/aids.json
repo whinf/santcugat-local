@@ -1811,7 +1811,7 @@
    },
    "944551": {
     "budget": 40000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-02-04",
     "id": "944551",
     "level": "ESTADO",
@@ -1829,7 +1829,7 @@
    },
    "944562": {
     "budget": 39000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-04",
     "id": "944562",
     "level": "ESTADO",
@@ -1847,7 +1847,7 @@
    },
    "944613": {
     "budget": 18000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-15",
     "id": "944613",
     "level": "ESTADO",
@@ -1865,7 +1865,7 @@
    },
    "944624": {
     "budget": 45000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-15",
     "id": "944624",
     "level": "ESTADO",
@@ -1883,7 +1883,7 @@
    },
    "944626": {
     "budget": 70000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-08",
     "id": "944626",
     "level": "ESTADO",
@@ -1901,7 +1901,7 @@
    },
    "944631": {
     "budget": 30000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-04-23",
     "id": "944631",
     "level": "ESTADO",
@@ -1919,7 +1919,7 @@
    },
    "944636": {
     "budget": 21540,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-25",
     "id": "944636",
     "level": "ESTADO",
@@ -1937,7 +1937,7 @@
    },
    "944644": {
     "budget": 39400,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-29",
     "id": "944644",
     "level": "ESTADO",
@@ -1955,7 +1955,7 @@
    },
    "944669": {
     "budget": 20000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-31",
     "id": "944669",
     "level": "ESTADO",
@@ -1973,7 +1973,7 @@
    },
    "944671": {
     "budget": 30000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-03-18",
     "id": "944671",
     "level": "ESTADO",
@@ -1991,7 +1991,7 @@
    },
    "944673": {
     "budget": 20872,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2026-12-31",
     "id": "944673",
     "level": "ESTADO",
@@ -2009,7 +2009,7 @@
    },
    "944683": {
     "budget": 30000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-15",
     "id": "944683",
     "level": "ESTADO",
@@ -2027,7 +2027,7 @@
    },
    "944854": {
     "budget": 3000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-29",
     "id": "944854",
     "level": "ESTADO",
@@ -2079,24 +2079,6 @@
     "title_ca": "Ajut a la destillació de subproductes de la vinificació, campanya 2026/2027",
     "who": [
      "business"
-    ]
-   },
-   "945034": {
-    "budget": 12000,
-    "checked": "2026-12-24",
-    "end": "2026-12-29",
-    "id": "945034",
-    "level": "AUTONOMICA",
-    "organ": "AGÈNCIA CATALANA DE LA JOVENTUT",
-    "purpose": "Educación",
-    "received": "2026-11-26",
-    "region": "CATALUÑA",
-    "start": "2026-12-02",
-    "term": "25 d'octubre de 2021",
-    "title": "El objetivo de la ayuda Carnet Jove de Còmic es fomentar y promover el acceso profesional de los jóvenes dibujantes y guionistas de viñetas.",
-    "title_ca": "L'objecte de l'ajut Carnet Jove de Còmic és fomentar i promoure l'accés al món professional dels joves dibuixants i guionistes de vinyetes.",
-    "who": [
-     "people"
     ]
    },
    "945161": {
@@ -2229,7 +2211,7 @@
    },
    "945863": {
     "budget": 2600000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "945863",
     "level": "AUTONOMICA",
@@ -2247,7 +2229,7 @@
    },
    "945966": {
     "budget": 700000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-12-09",
     "id": "945966",
     "level": "AUTONOMICA",
@@ -2393,7 +2375,7 @@
    },
    "947333": {
     "budget": 26636.4,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-25",
     "id": "947333",
     "level": "AUTONOMICA",
@@ -2429,7 +2411,7 @@
    },
    "947503": {
     "budget": 8300000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-02-01",
     "id": "947503",
     "level": "AUTONOMICA",
@@ -2447,7 +2429,7 @@
    },
    "947520": {
     "budget": 9077623.89,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "947520",
     "level": "AUTONOMICA",
@@ -2614,7 +2596,7 @@
    },
    "948813": {
     "budget": 24000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-04-15",
     "id": "948813",
     "level": "AUTONOMICA",
@@ -2632,7 +2614,7 @@
    },
    "948819": {
     "budget": 132000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "948819",
     "level": "AUTONOMICA",
@@ -2650,7 +2632,7 @@
    },
    "948939": {
     "budget": 198000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "948939",
     "level": "ESTADO",
@@ -2668,7 +2650,7 @@
    },
    "949030": {
     "budget": 14625000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-02-19",
     "id": "949030",
     "level": "AUTONOMICA",
@@ -2687,7 +2669,7 @@
    },
    "949031": {
     "budget": 8000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2026-12-30",
     "id": "949031",
     "level": "AUTONOMICA",
@@ -2705,7 +2687,7 @@
    },
    "949134": {
     "budget": 21000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-08-02",
     "id": "949134",
     "level": "AUTONOMICA",
@@ -2720,6 +2702,24 @@
     "who": [
      "business",
      "entities"
+    ]
+   },
+   "949202": {
+    "budget": 15000,
+    "checked": "2026-12-30",
+    "end": "",
+    "id": "949202",
+    "level": "ESTADO",
+    "organ": "CONSEJO DE ADMINISTRACIÓN DEL PATRIMONIO NACIONAL",
+    "purpose": "Educación",
+    "received": "2026-12-16",
+    "region": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+    "start": "",
+    "term": "15 días naturales a partir del día siguiente a la publicación en el BOE",
+    "title": "Convocatoria Beca Nacional Fundación Iberdrola España - Patrimonio Nacional de Formación e Investigación en Restauración de Textiles",
+    "title_ca": "",
+    "who": [
+     "people"
     ]
    },
    "949435": {
@@ -3485,7 +3485,7 @@
    },
    "951170": {
     "budget": 1200000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-04-30",
     "id": "951170",
     "level": "AUTONOMICA",
@@ -3493,7 +3493,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-23",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-31",
     "term": "",
     "title": "Ajuts a la marineria modalitat encerclament per compensar la paralització temporal d'activitats pesqueres 2026-2027 (FEMPA)",
     "title_ca": "",
@@ -3503,7 +3503,7 @@
    },
    "951187": {
     "budget": 6700000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "951187",
     "level": "AUTONOMICA",
@@ -3511,7 +3511,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-23",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-31",
     "term": "02 Mesos",
     "title": "Ayudas medidas generales FEMPA 2027-2028",
     "title_ca": "Ajuts mesures generals FEMPA 2027-2028",
@@ -3522,7 +3522,7 @@
    },
    "951216": {
     "budget": 1800000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-02-05",
     "id": "951216",
     "level": "AUTONOMICA",
@@ -3540,7 +3540,7 @@
    },
    "951272": {
     "budget": 12000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-10-29",
     "id": "951272",
     "level": "AUTONOMICA",
@@ -3559,7 +3559,7 @@
    },
    "951470": {
     "budget": 2110000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-20",
     "id": "951470",
     "level": "AUTONOMICA",
@@ -3646,19 +3646,81 @@
     "who": [
      "people"
     ]
+   },
+   "953007": {
+    "budget": 86238506.02,
+    "checked": "2026-12-30",
+    "end": "2027-02-11",
+    "id": "953007",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-30",
+    "region": "CATALUÑA",
+    "start": "2027-01-18",
+    "term": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+    "title": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027 y 2028",
+    "title_ca": "Convocatòria ordinària anticipada de subvencions a entitats de l'àmbit de polítiques socials del Departament de Drets Socials i Inclusió per als exercicis 2027 i 2028",
+    "who": [
+     "entities"
+    ]
+   },
+   "953009": {
+    "budget": 36122107.04,
+    "checked": "2026-12-30",
+    "end": "2027-02-25",
+    "id": "953009",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-30",
+    "region": "CATALUÑA",
+    "start": "2027-02-01",
+    "term": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+    "title": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027y 2028",
+    "title_ca": "Convocatòria ordinària anticipada de subvencions a entitats de l'àmbit de polítiques socials del Departament de Drets Socials i Inclusió per als exercicis 2027 i 2028",
+    "who": [
+     "entities"
+    ]
+   },
+   "953011": {
+    "budget": 125793150.92,
+    "checked": "2026-12-30",
+    "end": "2027-02-18",
+    "id": "953011",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-30",
+    "region": "CATALUÑA",
+    "start": "2027-01-25",
+    "term": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+    "title": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027 y 2028",
+    "title_ca": "Convocatòria ordinària anticipada de subvencions a entitats de l'àmbit de polítiques socials del Departament de Drets Socials i Inclusió per als exercicis 2027 i 2028",
+    "who": [
+     "entities"
+    ]
+   },
+   "953039": {
+    "budget": 50936440.4,
+    "checked": "2026-12-30",
+    "end": "2027-02-18",
+    "id": "953039",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-30",
+    "region": "CATALUÑA",
+    "start": "2027-01-25",
+    "term": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+    "title": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027 y 2028",
+    "title_ca": "Convocatòria ordinària anticipada de subvencions a entitats de l'àmbit de polítiques socials del Departament de Drets Socials i Inclusió per als exercicis 2027 i 2028",
+    "who": [
+     "entities"
+    ]
    }
   },
   "closed": [
-   "878094",
-   "878106",
-   "878112",
-   "878139",
-   "878154",
-   "878158",
-   "878229",
-   "878378",
-   "878412",
-   "878413",
    "878514",
    "878516",
    "878517",
@@ -5354,6 +5416,7 @@
    "944819",
    "944853",
    "944989",
+   "945034",
    "945036",
    "945086",
    "945255",
@@ -5629,8 +5692,18 @@
    "952610",
    "952704",
    "952719",
-   "952721"
+   "952721",
+   "952888",
+   "952898",
+   "952903",
+   "952918",
+   "952999",
+   "953015",
+   "953022",
+   "953024",
+   "953071",
+   "953148"
   ]
  },
- "fetched": "2026-12-29T22:54:41+01:00"
+ "fetched": "2026-12-30T22:37:01+01:00"
 }
