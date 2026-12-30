@@ -2355,15 +2355,6 @@
     "name": "FOUNDERZ EMPRENDIMIENTO S.L.",
     "total": 9643.9,
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-168-08"
-   },
-   {
-    "activity": "Actividad principal: cnae 8299.- otras actividades de apoyo a las empresas n.c.o.p. servicios de hosteleria y de…",
-    "capital": 3000.0,
-    "date": "2026-08-31",
-    "id": "2026-08-31-397375-new",
-    "kind": "new",
-    "name": "VELVET CONSULTORIA S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-167-08"
    }
   ],
   "known": {
@@ -3453,8 +3444,8 @@
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-29T22:54:41+01:00"
+ "fetched": "2026-12-30T14:05:15+01:00"
 }

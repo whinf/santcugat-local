@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "amount": 24700.0,
+   "date": "2026-12-29",
+   "deadline": "2027-01-13T13:00",
+   "id": "46616380/20_281_2026",
+   "lots": 0,
+   "organ": "EPEL Cugat.cat",
+   "phase": "Anunci de licitació",
+   "title": "Servei de direcció creativa, disseny gràfic i conceptualització de projectes de comunicació de cugat mèdia",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/cfe29851-3840-4b6e-80a4-81610c656745/300984360",
+   "winners": []
+  },
+  {
    "amount": 453300.15,
    "date": "2026-12-28",
    "deadline": "2026-09-10T12:00",
@@ -878,8 +891,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "DISTRIASVY S.L.",
-    "RACÓ DEL LLIBRE SL"
+    "RACÓ DEL LLIBRE SL",
+    "DISTRIASVY S.L."
    ]
   },
   {
@@ -1192,8 +1205,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "TALHER, S.A.",
+    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -5212,21 +5225,6 @@
    ]
   },
   {
-   "amount": 14965.53,
-   "date": "2025-11-24",
-   "deadline": "2025-11-11T12:00",
-   "id": "3045974/41514/2025",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Adjudicació",
-   "title": "Subministrament de mobiliari per a Ajuntament de Sant Cugat del Vallès",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/edbd66ef-996e-4918-9895-fa11f952d4f0/300627271",
-   "winners": [
-    "EXPERT LINE, S.L."
-   ]
-  },
-  {
    "amount": 2130000.0,
    "date": "2025-09-29",
    "deadline": "2027-05-03T12:00",
@@ -5266,5 +5264,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-29T22:54:41+01:00"
+ "fetched": "2026-12-30T14:05:15+01:00"
 }

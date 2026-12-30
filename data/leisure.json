@@ -1026,6 +1026,21 @@
    "group": "drink",
    "hours": "",
    "km": "",
+   "lat": 41.471005,
+   "lon": 2.084344,
+   "name": "La cantonada",
+   "osm": "node/1398866157",
+   "phone": "",
+   "ref": "",
+   "type": "cafe",
+   "web": ""
+  },
+  {
+   "address": "",
+   "cuisine": "",
+   "group": "drink",
+   "hours": "",
+   "km": "",
    "lat": 41.4685488,
    "lon": 2.059628,
    "name": "La Casita de Mi",
@@ -1426,21 +1441,6 @@
    "web": ""
   },
   {
-   "address": "",
-   "cuisine": "",
-   "group": "drink",
-   "hours": "",
-   "km": "",
-   "lat": 41.4708091,
-   "lon": 2.0836994,
-   "name": "Vallespan",
-   "osm": "node/3766993843",
-   "phone": "",
-   "ref": "",
-   "type": "cafe",
-   "web": ""
-  },
-  {
    "address": "Passeig de Francesc Macià 10",
    "cuisine": "churro;chocolate",
    "group": "drink",
@@ -1495,6 +1495,21 @@
    "lon": 2.0470454,
    "name": "24k-dires",
    "osm": "node/12507620380",
+   "phone": "",
+   "ref": "",
+   "type": "restaurant",
+   "web": ""
+  },
+  {
+   "address": "",
+   "cuisine": "",
+   "group": "eat",
+   "hours": "",
+   "km": "",
+   "lat": 41.4702141,
+   "lon": 2.0821472,
+   "name": "9Reinas",
+   "osm": "node/14532089097",
    "phone": "",
    "ref": "",
    "type": "restaurant",
@@ -1776,8 +1791,8 @@
    "group": "eat",
    "hours": "",
    "km": "",
-   "lat": 41.4686372,
-   "lon": 2.0831496,
+   "lat": 41.4685301,
+   "lon": 2.0831827,
    "name": "Can Mora",
    "osm": "node/5830716741",
    "phone": "",
@@ -2176,6 +2191,21 @@
    "web": ""
   },
   {
+   "address": "",
+   "cuisine": "",
+   "group": "eat",
+   "hours": "",
+   "km": "",
+   "lat": 41.4701122,
+   "lon": 2.083066,
+   "name": "Frankfurt's Cugat",
+   "osm": "node/14532089096",
+   "phone": "",
+   "ref": "",
+   "type": "restaurant",
+   "web": ""
+  },
+  {
    "address": "Carrer de Llaceres 12",
    "cuisine": "pasta;pizza",
    "group": "eat",
@@ -2354,6 +2384,21 @@
    "ref": "",
    "type": "restaurant",
    "web": "https://www.anticsantcugat.com/"
+  },
+  {
+   "address": "",
+   "cuisine": "",
+   "group": "eat",
+   "hours": "",
+   "km": "",
+   "lat": 41.4702647,
+   "lon": 2.0829633,
+   "name": "L'Art",
+   "osm": "node/14532089099",
+   "phone": "",
+   "ref": "",
+   "type": "restaurant",
+   "web": ""
   },
   {
    "address": "Carrer Major 5",
@@ -5326,5 +5371,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-29T14:53:02+01:00"
+ "fetched": "2026-12-30T14:05:15+01:00"
 }

@@ -1,61 +1,63 @@
 {
  "agenda": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "aids": {
+  "last_error": "https://www.infosubvenciones.es/bdnstrans/api/convocatorias/busqueda?vpd=GE&pageSize=200&page=4&order=fechaRecepcion&direccion=desc&fechaDesde=30/12/2025&fechaHasta=30/12/2026&tipoAdministracion=A&regiones=49,50&tiposBeneficiario=1,2,3: 'utf-8' codec can't decode byte 0xf3 in position 436: invalid c",
   "last_ok": "2026-12-29T22:54:41+01:00"
  },
  "air": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "alerts": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "board": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "chargers": {
-  "last_ok": "2026-12-29T14:53:02+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "cido": {
+  "last_error": "https://api.diba.cat/dadesobertes/cido/v1/oposicions?filter[idEstat]=3&filter[institucio.comarca]=Vall%C3%A8s%20Occidental&page[limit]=500&sort=-maxDataPublicacioDocument: <urlopen error timed out>",
   "last_ok": "2026-12-29T22:54:41+01:00"
  },
  "companies": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "contracts": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "equipments": {
-  "last_ok": "2026-12-29T14:53:02+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "fuel": {
   "last_error": "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroMunicipio/1067: <urlopen error timed out>",
   "last_ok": "2026-12-02T10:21:37+01:00"
  },
  "leisure": {
-  "last_ok": "2026-12-29T14:53:02+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "light": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "nightlife": {
-  "last_ok": "2026-12-29T14:53:02+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "notices": {
   "last_error": "https://www.santcugat.cat/download/avisos.rss: <urlopen error timed out>",
   "last_ok": "2026-11-19T06:30:16+01:00"
  },
  "offers": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "pharmacy": {
-  "last_ok": "2026-12-29T14:53:02+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "social": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  },
  "weather": {
-  "last_ok": "2026-12-29T22:54:41+01:00"
+  "last_ok": "2026-12-30T14:05:15+01:00"
  }
 }

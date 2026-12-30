@@ -29,6 +29,15 @@
     "town": "Sant Cugat"
    },
    {
+    "address": "",
+    "id": "celler-9",
+    "lat": 41.4706859,
+    "lon": 2.083146,
+    "name": "Farmacia Celler 9",
+    "phone": "",
+    "town": "Sant Cugat"
+   },
+   {
     "address": "Passeig de Francesc Macià, 61",
     "id": "concepcio-maso-mimo",
     "lat": 41.4777526,
@@ -182,6 +191,15 @@
     "town": "Sant Cugat"
    },
    {
+    "address": "",
+    "id": "seneca",
+    "lat": 41.4688101,
+    "lon": 2.0830139,
+    "name": "Farmàcia Seneca",
+    "phone": "935 442 495",
+    "town": "Sant Cugat"
+   },
+   {
     "address": "Avinguda de la Clota, 12-14",
     "id": "volpelleres",
     "lat": 41.4814743,
@@ -194,5 +212,5 @@
   "rosters": {},
   "source": "https://www.farmaguia.net/"
  },
- "fetched": "2026-12-29T14:53:02+01:00"
+ "fetched": "2026-12-30T14:05:15+01:00"
 }

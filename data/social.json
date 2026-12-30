@@ -23,7 +23,7 @@
     "published": "2026-12-28",
     "short": false,
     "title": "Ple Municipal del mes de desembre",
-    "views": 771
+    "views": 780
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 698
+    "views": 699
    },
    {
     "channel": "teatre-auditori",
@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 487
+    "views": 489
    },
    {
     "channel": "ajuntament",
@@ -47,7 +47,7 @@
     "published": "2026-10-31",
     "short": false,
     "title": "Audiència pública del ple d'octubre de 2026",
-    "views": 428
+    "views": 429
    },
    {
     "channel": "ajuntament",
@@ -63,7 +63,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 172
+    "views": 174
    },
    {
     "channel": "car",
@@ -98,20 +98,20 @@
     "views": 61
    },
    {
+    "channel": "teatre-auditori",
+    "id": "IPpB4KXm194",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Observin aquests fills de puta",
+    "views": 60
+   },
+   {
     "channel": "ajuntament",
     "id": "_YLKSGBUCvA",
     "published": "2026-11-17",
     "short": false,
     "title": "Sant Cugat reforça la seva presència al 4YFN (MWC) 2027",
     "views": 60
-   },
-   {
-    "channel": "teatre-auditori",
-    "id": "IPpB4KXm194",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Observin aquests fills de puta",
-    "views": 59
    },
    {
     "channel": "car",
@@ -234,6 +234,14 @@
     "views": 30
    },
    {
+    "channel": "ajuntament",
+    "id": "cKaaZinGt84",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
+    "views": 30
+   },
+   {
     "channel": "car",
     "id": "BFip8q5ey44",
     "published": "2026-01-28",
@@ -266,14 +274,6 @@
     "views": 24
    },
    {
-    "channel": "ajuntament",
-    "id": "cKaaZinGt84",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
-    "views": 24
-   },
-   {
     "channel": "cugat-media",
     "id": "hRmyBAMt5WI",
     "published": "2026-12-15",
@@ -299,6 +299,14 @@
    },
    {
     "channel": "ajuntament",
+    "id": "YAO4w-rLjq8",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
+    "views": 18
+   },
+   {
+    "channel": "ajuntament",
     "id": "_EdPMZPRN0k",
     "published": "2026-12-21",
     "short": false,
@@ -312,14 +320,6 @@
     "short": false,
     "title": "Et vas perdre el BIVA Talent Day 2026?",
     "views": 17
-   },
-   {
-    "channel": "ajuntament",
-    "id": "YAO4w-rLjq8",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
-    "views": 16
    },
    {
     "channel": "cugat-media",
@@ -363,19 +363,19 @@
    },
    {
     "channel": "cugat-media",
+    "id": "i-6-058JJpU",
+    "published": "2026-12-23",
+    "short": true,
+    "title": "Llibres per regalar per Nadal dels 3 als 15 anys",
+    "views": 4
+   },
+   {
+    "channel": "cugat-media",
     "id": "sFIi2wOeFm4",
     "published": "2026-12-23",
     "short": false,
     "title": "Les notícies del 23 de desembre",
     "views": 4
-   },
-   {
-    "channel": "cugat-media",
-    "id": "i-6-058JJpU",
-    "published": "2026-12-23",
-    "short": true,
-    "title": "Llibres per regalar per Nadal dels 3 als 15 anys",
-    "views": 3
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-29T22:54:41+01:00"
+ "fetched": "2026-12-30T14:05:15+01:00"
 }
