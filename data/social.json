@@ -15,7 +15,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 944
+    "views": 945
    },
    {
     "channel": "ajuntament",
@@ -23,7 +23,7 @@
     "published": "2026-12-28",
     "short": false,
     "title": "Ple Municipal del mes de desembre",
-    "views": 798
+    "views": 805
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 496
+    "views": 499
    },
    {
     "channel": "ajuntament",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-31T14:25:33+01:00"
+ "fetched": "2026-12-31T22:29:55+01:00"
 }
