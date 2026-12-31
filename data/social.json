@@ -7,7 +7,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1303
+    "views": 1305
    },
    {
     "channel": "ajuntament",
@@ -23,7 +23,7 @@
     "published": "2026-12-28",
     "short": false,
     "title": "Ple Municipal del mes de desembre",
-    "views": 788
+    "views": 798
    },
    {
     "channel": "ajuntament",
@@ -39,7 +39,7 @@
     "published": "2026-09-29",
     "short": false,
     "title": "The Book of Mormon",
-    "views": 492
+    "views": 496
    },
    {
     "channel": "ajuntament",
@@ -227,18 +227,18 @@
    },
    {
     "channel": "ajuntament",
-    "id": "Xqa5RZG32nM",
-    "published": "2026-11-16",
-    "short": false,
-    "title": "El Tech Spirit BIVA reuneix a Sant Cugat més de 250 professionals del sector tecnològic i innovador",
-    "views": 30
-   },
-   {
-    "channel": "ajuntament",
     "id": "cKaaZinGt84",
     "published": "2026-12-21",
     "short": false,
     "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
+    "views": 31
+   },
+   {
+    "channel": "ajuntament",
+    "id": "Xqa5RZG32nM",
+    "published": "2026-11-16",
+    "short": false,
+    "title": "El Tech Spirit BIVA reuneix a Sant Cugat més de 250 professionals del sector tecnològic i innovador",
     "views": 30
    },
    {
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2026-12-30T22:37:01+01:00"
+ "fetched": "2026-12-31T14:25:33+01:00"
 }

@@ -84,16 +84,6 @@
     "url": ""
    },
    {
-    "category": "Teatre i dansa",
-    "end": "2026-12-30",
-    "place": "Teatre-Auditori Emma Vilarasau Sant Cugat",
-    "source": "ajuntament",
-    "start": "2026-12-30",
-    "time": "20:00",
-    "title": "Dansa. Ballet de Barcelona amb \"Carmen\"",
-    "url": "https://www.santcugat.cat/activitat/dansa-ballet-de-barcelona-amb-carmen"
-   },
-   {
     "category": "Exposicions",
     "end": "2027-02-28",
     "free": false,
@@ -385,5 +375,5 @@
    }
   ]
  },
- "fetched": "2026-12-30T22:37:01+01:00"
+ "fetched": "2026-12-31T14:25:33+01:00"
 }

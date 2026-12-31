@@ -1,6 +1,21 @@
 {
  "data": [
   {
+   "amount": 2206504.56,
+   "date": "2026-12-30",
+   "deadline": "2026-08-03T14:00",
+   "id": "28027859/905449/26",
+   "lots": 0,
+   "organ": "Àrea Metropolitana de Barcelona",
+   "phase": "Adjudicació",
+   "title": "Explotació de la planta de compostatge de Sant Cugat del Vallès",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a71131cc-9308-485e-a954-e9ee717f7b4a/300986107",
+   "winners": [
+    "PREZERO GESTIÓN DE RESIDUOS, S.A."
+   ]
+  },
+  {
    "amount": 24700.0,
    "date": "2026-12-29",
    "deadline": "2027-01-13T13:00",
@@ -639,21 +654,6 @@
    "winners": []
   },
   {
-   "amount": 2206504.56,
-   "date": "2026-11-30",
-   "deadline": "2026-08-03T14:00",
-   "id": "28027859/905449/26",
-   "lots": 0,
-   "organ": "Àrea Metropolitana de Barcelona",
-   "phase": "Adjudicació",
-   "title": "Serveis d’explotació de la planta de compostatge de Sant Cugat del Vallès",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a71131cc-9308-485e-a954-e9ee717f7b4a/300955321",
-   "winners": [
-    "PREZERO GESTIÓN DE RESIDUOS, S.A."
-   ]
-  },
-  {
    "amount": 59859.47,
    "date": "2026-11-26",
    "deadline": "2026-12-14T12:00",
@@ -891,8 +891,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "DISTRIASVY S.L.",
-    "RACÓ DEL LLIBRE SL"
+    "RACÓ DEL LLIBRE SL",
+    "DISTRIASVY S.L."
    ]
   },
   {
@@ -1205,8 +1205,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "TALHER, S.A.",
+    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -5264,5 +5264,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-30T22:37:01+01:00"
+ "fetched": "2026-12-31T14:25:33+01:00"
 }

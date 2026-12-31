@@ -5233,7 +5233,7 @@
    "phone": "+34 935442792",
    "ref": "",
    "type": "fitness_centre",
-   "web": ""
+   "web": "http://www.dir.cat/web/noclients/club/gimnasio-barcelona-dir-santcugat-1.htm"
   },
   {
    "address": "Pasaje del Baró de Coubertin 1",
@@ -5371,5 +5371,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-30T14:05:15+01:00"
+ "fetched": "2026-12-31T14:25:33+01:00"
 }

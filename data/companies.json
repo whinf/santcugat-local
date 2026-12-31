@@ -2,6 +2,112 @@
  "data": {
   "events": [
    {
+    "activity": "Servicios integrales a edificios e instalaciones. limpieza general de edificios. lavado y limpieza de prendas…",
+    "capital": 3000.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-593671-new",
+    "kind": "new",
+    "name": "CANIGO VIARO FACILITY SERVICES S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "activity": "Comercio al por menor de calzado y articulos de cuero",
+    "capital": 3000.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-593521-new",
+    "kind": "new",
+    "name": "RUFOCELI S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "capital": 76320.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-593357-capital",
+    "kind": "capital",
+    "name": "PANKEN INVERSIONS SL",
+    "total": 229980.0,
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "activity": "El montaje, instalacion, reparacion, mantenimiento, compraventa, importacion, exportacion y distribucion de toda…",
+    "capital": 3000.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-593311-new",
+    "kind": "new",
+    "name": "IKKUNA ALUMINIOS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "date": "2026-12-31",
+    "id": "2026-12-31-593160-moved_out",
+    "kind": "moved_out",
+    "name": "HOSPITALITY MOTORSPORT S.L.",
+    "town": "GRANOLLERS",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "date": "2026-12-31",
+    "id": "2026-12-31-593158-moved_in",
+    "kind": "moved_in",
+    "name": "FUMADO & MILLARUELO ADVOCATS ASSOCIATS S.L.P.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "date": "2026-12-31",
+    "id": "2026-12-31-593148-moved_in",
+    "kind": "moved_in",
+    "name": "S C REAL ESTATE ASSESSORS IMMOBILIARIS SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "date": "2026-12-31",
+    "id": "2026-12-31-593000-moved_in",
+    "kind": "moved_in",
+    "name": "GLOBAL MONDO PARTNERS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "activity": "(cnae 46.64): la compraventa, importacion, exportacion, distribucion, comercializacion y suministro al por mayor de…",
+    "capital": 3000.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-592939-new",
+    "kind": "new",
+    "name": "NOVERA INSTRUMENTS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "date": "2026-12-31",
+    "id": "2026-12-31-592902-moved_in",
+    "kind": "moved_in",
+    "name": "SAGICAP SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "activity": "La jardineria y mantenimiento de jardines, construccion de obras en general. a la actividad principal que constituye…",
+    "capital": 3150.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-592643-new",
+    "kind": "new",
+    "name": "COLLSEROLA PROJECTS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "capital": 10550.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-592414-capital",
+    "kind": "capital",
+    "name": "IGNION S.L.",
+    "total": 4241740.0,
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "date": "2026-12-31",
+    "id": "2026-12-31-592308-moved_in",
+    "kind": "moved_in",
+    "name": "SOLCORBI 2013 SL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
     "activity": "Construccion, instalaciones y mantenimiento. comercio al por mayor y al por menor. distribucion comercial.…",
     "capital": 3000.0,
     "date": "2026-12-29",
@@ -2317,44 +2423,6 @@
     "kind": "new",
     "name": "CUPICAN VENTURES S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-08"
-   },
-   {
-    "date": "2026-09-01",
-    "id": "2026-09-01-399128-moved_in",
-    "kind": "moved_in",
-    "name": "SUPLETIA INVEST S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-168-08"
-   },
-   {
-    "date": "2026-09-01",
-    "id": "2026-09-01-399123-moved_out",
-    "kind": "moved_out",
-    "name": "REDMA TRADE S.L.",
-    "town": "BARCELONA",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-168-08"
-   },
-   {
-    "date": "2026-09-01",
-    "id": "2026-09-01-399080-moved_in",
-    "kind": "moved_in",
-    "name": "BLACK SHEEP SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-168-08"
-   },
-   {
-    "date": "2026-09-01",
-    "id": "2026-09-01-399064-moved_in",
-    "kind": "moved_in",
-    "name": "FOUNDERZ EMPRENDIMIENTO S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-168-08"
-   },
-   {
-    "capital": 1815.05,
-    "date": "2026-09-01",
-    "id": "2026-09-01-399064-capital",
-    "kind": "capital",
-    "name": "FOUNDERZ EMPRENDIMIENTO S.L.",
-    "total": 9643.9,
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-168-08"
    }
   ],
   "known": {
@@ -2392,6 +2460,7 @@
    "B 247009": "NELKE INVERSIONS SL",
    "B 256595": "PETORRENS SL",
    "B 259625": "EXCAVACIONES MOLLET SL",
+   "B 266314": "SAGICAP SL",
    "B 267871": "BSF DTS SL",
    "B 2771": "SEMILLAS BATLLE SA",
    "B 279884": "REPRO SINTEX SLP",
@@ -2433,6 +2502,7 @@
    "B 390117": "APE FIRST SL",
    "B 392178": "INNOVA CONSULTING TECNOLOGICO SL",
    "B 393426": "BIALCA SOLUTIONS SL",
+   "B 393918": "S C REAL ESTATE ASSESSORS IMMOBILIARIS SL",
    "B 400430": "MARVUIT 2010 SL",
    "B 402697": "EXNOVO CONSTRUCCION TECNICA S.L.",
    "B 402828": "FREE FALLING PROJECTS SL",
@@ -2455,6 +2525,7 @@
    "B 430202": "WHOLECONTRACT SL",
    "B 430612": "ELBULEVARCREATIVO SL",
    "B 434911": "GRAGAL PROJECTS SL",
+   "B 436180": "SOLCORBI 2013 SL",
    "B 43702": "ADIREL SL",
    "B 440184": "EPI ADVANCED MEDICINE SL",
    "B 441586": "SASTRE ARQUITECTURA & CONSTRUCCION SL",
@@ -2509,6 +2580,7 @@
    "B 522134": "EMOVITY SOLUTIONS S.L.",
    "B 522442": "ESPAI CRU CAT S.L.",
    "B 533076": "IMMOBILIARIA TEMANRRE S.L.",
+   "B 534424": "FUMADO & MILLARUELO ADVOCATS ASSOCIATS S.L.P.",
    "B 534761": "AVAC BUILDING S.L.",
    "B 539010": "PUNT SANT CUGAT S.L.",
    "B 540309": "INSIDEERS MARKETING TECH S.L.",
@@ -3393,7 +3465,6 @@
    "B 666781": "LONGEVITY SUPPLEMENTS S.L.",
    "B 666789": "ALERICAJES MAQUINARIA ELECTRICA S.L.",
    "B 666886": "TDM BELLOW THE LINE S.L.",
-   "B 666903": "HOSPITALITY MOTORSPORT S.L.",
    "B 666961": "GRMT SOFTWARE AND CONSULTING S.L.",
    "B 667115": "KHURRAM ALIMENTACION S.L.",
    "B 667195": "RIPOR TECHNOLOGIES S.L.",
@@ -3441,11 +3512,17 @@
    "B 668855": "JARDINS DE SANT QUIRZE S.L.",
    "B 668867": "LIV DIGITAL ADVISORS S.L.",
    "B 668868": "CREA NOVA 2026 S.L.",
+   "B 668914": "IKKUNA ALUMINIOS S.L.",
+   "B 669013": "COLLSEROLA PROJECTS S.L.",
+   "B 669024": "NOVERA INSTRUMENTS S.L.",
+   "B 669035": "GLOBAL MONDO PARTNERS S.L.",
+   "B 669148": "CANIGO VIARO FACILITY SERVICES S.L.",
+   "B 669220": "RUFOCELI S.L.",
    "B 80853": "ESTUDIOS Y PROYECTOS GRAU SL",
    "B 96774": "EURO IMPLEMENTOS SL"
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-30T22:37:01+01:00"
+ "fetched": "2026-12-31T14:25:33+01:00"
 }
