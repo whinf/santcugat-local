@@ -2387,42 +2387,6 @@
     "kind": "new",
     "name": "HUG-U SENSE S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-170-08"
-   },
-   {
-    "activity": "Actividad principal cnae 8299 otras actividades de apoyo a las empresas n.c.o.p. servicios de hoteleria y de…",
-    "capital": 3000.0,
-    "date": "2026-09-02",
-    "id": "2026-09-02-400306-new",
-    "kind": "new",
-    "name": "KAMALINE S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-08"
-   },
-   {
-    "activity": "Objeto principal: el comercio al por menor de muebles, aparatos de iluminacion, vajilla y otros articulos de uso…",
-    "capital": 3000.0,
-    "date": "2026-09-02",
-    "id": "2026-09-02-400302-new",
-    "kind": "new",
-    "name": "OPEN LIVING DESING S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-08"
-   },
-   {
-    "activity": "Promocion y construccion, por cuenta propia o ajena, de toda clase de edificaciones, asi como intermediacion y el…",
-    "capital": 3000.0,
-    "date": "2026-09-02",
-    "id": "2026-09-02-400215-new",
-    "kind": "new",
-    "name": "CASES CALIU S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-08"
-   },
-   {
-    "activity": "Diseño, desarrollo, programacion, produccion, mantenimiento, actualizacion, explotacion y comercializacion de…",
-    "capital": 3000.0,
-    "date": "2026-09-02",
-    "id": "2026-09-02-400207-new",
-    "kind": "new",
-    "name": "CUPICAN VENTURES S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-169-08"
    }
   ],
   "known": {
@@ -3524,5 +3488,5 @@
   "last": "2026-12-31",
   "since": "2025-11-20"
  },
- "fetched": "2026-12-31T22:29:55+01:00"
+ "fetched": "2027-01-01T14:54:32+01:00"
 }

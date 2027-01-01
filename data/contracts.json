@@ -1,6 +1,36 @@
 {
  "data": [
   {
+   "amount": 1200.0,
+   "date": "2026-12-31",
+   "deadline": "",
+   "id": "3045974/51104/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Adjudicació",
+   "title": "Acord marc contracte serveis de defensa jurídica RCA 152/2024 interposat per E. P. S. i que tramita el JCA núm. 11 de Barcelona",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/715bfac7-b631-4cf9-a8ee-506b364504eb/300986497",
+   "winners": [
+    "Bufet Vallbé, SLP"
+   ]
+  },
+  {
+   "amount": 2400.0,
+   "date": "2026-12-31",
+   "deadline": "",
+   "id": "3045974/45096/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Cugat del Vallès",
+   "phase": "Adjudicació",
+   "title": "Contracte serveis de l'acord de defensa jurídica municipal en el RCA núm. 607/2024 interposat per Bruno Roca i que tramita la SCA del TI de BCN plaça núm. 9",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/44041720-0352-4bc8-be48-50a9dd372c5a/300986451",
+   "winners": [
+    "FJM Advocats, SLP"
+   ]
+  },
+  {
    "amount": 2206504.56,
    "date": "2026-12-30",
    "deadline": "2026-08-03T14:00",
@@ -325,21 +355,6 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/83a8de7e-2211-4d22-8d4d-8ce56384b559/300968205",
    "winners": [
     "COMERCIAL CONTEL, S.A."
-   ]
-  },
-  {
-   "amount": 2400.0,
-   "date": "2026-12-11",
-   "deadline": "",
-   "id": "3045974/45096/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Cugat del Vallès",
-   "phase": "Adjudicació",
-   "title": "Contracte serveis de l'acord de defensa jurídica municipal en el RCA núm. 607/2024 interposat per Bruno Roca i que tramita la SCA del TI de BCN plaça núm. 9",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/44041720-0352-4bc8-be48-50a9dd372c5a/300963081",
-   "winners": [
-    "FJM Advocats, SLP"
    ]
   },
   {
@@ -891,8 +906,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "DISTRIASVY S.L.",
-    "RACÓ DEL LLIBRE SL"
+    "RACÓ DEL LLIBRE SL",
+    "DISTRIASVY S.L."
    ]
   },
   {
@@ -1205,8 +1220,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "TALHER, S.A.",
+    "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -5197,34 +5212,6 @@
    ]
   },
   {
-   "amount": 6130.98,
-   "date": "2025-11-26",
-   "deadline": "2025-10-01T13:00",
-   "id": "203633/CSS. APC-22271",
-   "lots": 0,
-   "organ": "Infraestructures de la Generalitat de Catalunya, SAU",
-   "phase": "Adjudicació",
-   "title": "Contracte de serveis per a l'assistència tècnica de coordinació de seguretat i salut de les obres del projecte executiu de rehabilitació i millora de l’eficiència energètica i instal·lació de plaques fotovoltaiques a l’edifici CRBMC (Centre",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/9d22a2fe-8d75-4777-aa3b-3c472274b119/300630411",
-   "winners": []
-  },
-  {
-   "amount": 204250.0,
-   "date": "2025-11-26",
-   "deadline": "2025-07-28T23:59",
-   "id": "17950902/763/2025",
-   "lots": 0,
-   "organ": "Entitat Municipal Descentralitzada de Valldoreix",
-   "phase": "Formalització",
-   "title": "Contracte de serveis de menjador Escola Bressol Municipal de Valldoreix (cuina pròpia)",
-   "type": "Contracte de serveis especials (annex IV)",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/495d4f8f-c88a-45cc-a957-9907fae51f2e/300629756",
-   "winners": [
-    "SERHS FOOD AREA SLU"
-   ]
-  },
-  {
    "amount": 2130000.0,
    "date": "2025-09-29",
    "deadline": "2027-05-03T12:00",
@@ -5264,5 +5251,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-31T22:29:55+01:00"
+ "fetched": "2027-01-01T14:54:32+01:00"
 }

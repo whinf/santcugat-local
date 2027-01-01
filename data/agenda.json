@@ -53,16 +53,6 @@
    },
    {
     "category": "Exposicions",
-    "end": "2026-12-31",
-    "place": "Canals Galeria d'Art (c. d'Orient, 24)",
-    "source": "ajuntament",
-    "start": "2026-11-10",
-    "time": "10:00",
-    "title": "Exposició. \"Argimon i Grau-Garriga: Sant Cugat, territori d’avantguarda\"",
-    "url": "https://www.santcugat.cat/activitat/exposicio-argimon-i-grau-garriga-sant-cugat-territori-davantguarda"
-   },
-   {
-    "category": "Exposicions",
     "end": "2027-01-10",
     "free": false,
     "place": "Sala Rusiñol",
@@ -375,5 +365,5 @@
    }
   ]
  },
- "fetched": "2026-12-31T22:29:55+01:00"
+ "fetched": "2027-01-01T14:54:32+01:00"
 }
