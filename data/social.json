@@ -23,7 +23,7 @@
     "published": "2026-12-28",
     "short": false,
     "title": "Ple Municipal del mes de desembre",
-    "views": 806
+    "views": 810
    },
    {
     "channel": "ajuntament",
@@ -143,7 +143,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
-    "views": 45
+    "views": 46
    },
    {
     "channel": "ajuntament",
@@ -210,6 +210,14 @@
     "views": 33
    },
    {
+    "channel": "ajuntament",
+    "id": "cKaaZinGt84",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
+    "views": 32
+   },
+   {
     "channel": "car",
     "id": "2xfizEunzgo",
     "published": "2026-05-07",
@@ -223,14 +231,6 @@
     "published": "2026-12-14",
     "short": false,
     "title": "Les notícies del 14 de desembre",
-    "views": 31
-   },
-   {
-    "channel": "ajuntament",
-    "id": "cKaaZinGt84",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Enregistrament: Biel Mesquida recita la glossa inaugural del 26è Festival Nacional de Poesia.",
     "views": 31
    },
    {
@@ -290,6 +290,14 @@
     "views": 23
    },
    {
+    "channel": "ajuntament",
+    "id": "YAO4w-rLjq8",
+    "published": "2026-12-21",
+    "short": false,
+    "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
+    "views": 20
+   },
+   {
     "channel": "cugat-media",
     "id": "vlFrGD8BqeM",
     "published": "2026-12-10",
@@ -299,19 +307,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "YAO4w-rLjq8",
-    "published": "2026-12-21",
-    "short": false,
-    "title": "Fites del segle del 21 d’octubre: Deix on dir, de Núria Martínez",
-    "views": 19
-   },
-   {
-    "channel": "ajuntament",
     "id": "_EdPMZPRN0k",
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
-    "views": 19
+    "views": 18
    },
    {
     "channel": "ajuntament",
@@ -383,7 +383,7 @@
     "published": "2026-12-23",
     "short": true,
     "title": "Vincles contra la soledat no desitjada: “No soc voluntària, és que vaig a veure una amiga”",
-    "views": 0
+    "views": 1
    },
    {
     "channel": "cugat-media",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2027-01-01T14:54:32+01:00"
+ "fetched": "2027-01-01T22:47:32+01:00"
 }
