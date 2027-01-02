@@ -3,7 +3,7 @@
   "calls": {
    "883316": {
     "budget": 4275000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "2028-04-01",
     "id": "883316",
     "level": "ESTADO",
@@ -21,7 +21,7 @@
    },
    "883323": {
     "budget": 135000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "2028-04-01",
     "id": "883323",
     "level": "ESTADO",
@@ -39,7 +39,7 @@
    },
    "883338": {
     "budget": 90000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "2028-04-01",
     "id": "883338",
     "level": "ESTADO",
@@ -57,7 +57,7 @@
    },
    "886334": {
     "budget": 315000000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "2027-07-31",
     "id": "886334",
     "level": "ESTADO",
@@ -75,7 +75,7 @@
    },
    "888922": {
     "budget": 280000000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "2029-04-01",
     "id": "888922",
     "level": "ESTADO",
@@ -1430,24 +1430,6 @@
     "title_ca": "Ajuts de recerca per a la millora de la formació inicial de mestres i professorat de secundària (ARMIF 2026)",
     "who": [
      "entities"
-    ]
-   },
-   "946956": {
-    "budget": 344358,
-    "checked": "2027-01-01",
-    "end": "",
-    "id": "946956",
-    "level": "ESTADO",
-    "organ": "SUBSECRETARÍA DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-    "purpose": "Educación",
-    "received": "2026-12-04",
-    "region": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-    "start": "",
-    "term": "15 días hábiles a partir de la publicación del extracto de convocatoria en el BOE",
-    "title": "Orden de 3 de diciembre de 2026, por la que se aprueba la convocatoria del programa de becas de prácticas 2027 para nacionales españoles Másteres ED y CEI",
-    "title_ca": "",
-    "who": [
-     "people"
     ]
    },
    "947012": {
@@ -4548,6 +4530,7 @@
    "946870",
    "946871",
    "946952",
+   "946956",
    "946980",
    "947299",
    "947344",
@@ -4763,5 +4746,5 @@
    "953372"
   ]
  },
- "fetched": "2027-01-01T22:47:32+01:00"
+ "fetched": "2027-01-02T13:35:09+01:00"
 }

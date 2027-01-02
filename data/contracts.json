@@ -906,8 +906,8 @@
    "winners": [
     "INFOBIBLIOTECAS S.L.",
     "BIBLIO ALIBRI SL",
-    "RACÓ DEL LLIBRE SL",
-    "DISTRIASVY S.L."
+    "DISTRIASVY S.L.",
+    "RACÓ DEL LLIBRE SL"
    ]
   },
   {
@@ -1220,8 +1220,8 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a26d8d9b-d081-4260-9307-14b416350d12/300691903",
    "winners": [
     "PREZERO ESPAÑA, S.A.U.",
-    "TALHER, S.A.",
     "FUNDACIÓ PRIVADA PER LA INCLUSIÓ LABORAL ÀURIA",
+    "TALHER, S.A.",
     "AMBITEC SERVICIOS AMBIENTALES SAU"
    ]
   },
@@ -5167,51 +5167,6 @@
    ]
   },
   {
-   "amount": 0,
-   "date": "2025-11-27",
-   "deadline": "",
-   "id": "232204/CAR-2024-5",
-   "lots": 0,
-   "organ": "Centre d'Alt Rendiment Esportiu Sant Cugat del Vallés",
-   "phase": "Anul·lació",
-   "title": "Servei operari dissabtes tasques manteniment",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/5484d11a-fdc8-4472-8c72-b0120174853a/300631437",
-   "winners": [
-    "SCP, IMEN"
-   ]
-  },
-  {
-   "amount": 0,
-   "date": "2025-11-27",
-   "deadline": "",
-   "id": "232204/CAR-2024-13",
-   "lots": 0,
-   "organ": "Centre d'Alt Rendiment Esportiu Sant Cugat del Vallés",
-   "phase": "Anul·lació",
-   "title": "Subministrament compressor per la piscina de salts",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/70ef2bae-92eb-4694-beb2-5c97c329062c/300631431",
-   "winners": [
-    "SERVEIS I REPARACIONS DRACO, SL"
-   ]
-  },
-  {
-   "amount": 14500.0,
-   "date": "2025-11-27",
-   "deadline": "",
-   "id": "232204/2024-45",
-   "lots": 1,
-   "organ": "Centre d'Alt Rendiment Esportiu Sant Cugat del Vallés",
-   "phase": "Anul·lació",
-   "title": "Sensor GEO localització entrenament",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a4f53e03-0cd4-456c-9ec8-bff497bbe75c/300631017",
-   "winners": [
-    "HUDL SPAIN S.L.U."
-   ]
-  },
-  {
    "amount": 2130000.0,
    "date": "2025-09-29",
    "deadline": "2027-05-03T12:00",
@@ -5251,5 +5206,5 @@
    "winners": []
   }
  ],
- "fetched": "2027-01-01T14:54:32+01:00"
+ "fetched": "2027-01-02T13:35:09+01:00"
 }

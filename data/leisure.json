@@ -1606,6 +1606,21 @@
    "web": ""
   },
   {
+   "address": "Plaça d'Octavià 6",
+   "cuisine": "",
+   "group": "eat",
+   "hours": "Mo-Th 12:00-00:30, Fr-Su 11:00-01:00; PH 11:00-01:00",
+   "km": "",
+   "lat": 41.4736777,
+   "lon": 2.0840231,
+   "name": "Bar Mono",
+   "osm": "node/10005239712",
+   "phone": "+34936745228",
+   "ref": "",
+   "type": "restaurant",
+   "web": "https://barmono.es"
+  },
+  {
    "address": "Carrer de Montserrat 6",
    "cuisine": "",
    "group": "eat",
@@ -4756,21 +4771,6 @@
    "web": ""
   },
   {
-   "address": "Plaça d'Octavià 6",
-   "cuisine": "",
-   "group": "night",
-   "hours": "Mo-Su 12:00-01:00",
-   "km": "",
-   "lat": 41.4736777,
-   "lon": 2.0840231,
-   "name": "Bar Mono",
-   "osm": "node/10005239712",
-   "phone": "",
-   "ref": "",
-   "type": "pub",
-   "web": ""
-  },
-  {
    "address": "Avinguda de les Corts Catalanes 5",
    "cuisine": "",
    "group": "night",
@@ -5371,5 +5371,5 @@
    "web": ""
   }
  ],
- "fetched": "2027-01-01T14:54:32+01:00"
+ "fetched": "2027-01-02T13:35:09+01:00"
 }

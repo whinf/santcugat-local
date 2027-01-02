@@ -7,7 +7,7 @@
     "published": "2026-06-04",
     "short": false,
     "title": "Temporada 2026/27",
-    "views": 1305
+    "views": 1306
    },
    {
     "channel": "ajuntament",
@@ -15,7 +15,7 @@
     "published": "2026-10-30",
     "short": false,
     "title": "Ple Municipal Octubre",
-    "views": 945
+    "views": 947
    },
    {
     "channel": "ajuntament",
@@ -23,7 +23,7 @@
     "published": "2026-12-28",
     "short": false,
     "title": "Ple Municipal del mes de desembre",
-    "views": 810
+    "views": 814
    },
    {
     "channel": "ajuntament",
@@ -31,7 +31,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Novembre",
-    "views": 700
+    "views": 701
    },
    {
     "channel": "teatre-auditori",
@@ -63,7 +63,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple Extraordinari",
-    "views": 174
+    "views": 175
    },
    {
     "channel": "car",
@@ -143,7 +143,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 19 d’octubre: Quadern del frau, d’ Albert Balasch",
-    "views": 46
+    "views": 47
    },
    {
     "channel": "ajuntament",
@@ -311,7 +311,7 @@
     "published": "2026-12-21",
     "short": false,
     "title": "Fites del segle del 20 d’octubre: Cosmonauta, de Francesc Garriga",
-    "views": 18
+    "views": 19
    },
    {
     "channel": "ajuntament",
@@ -403,5 +403,5 @@
    }
   ]
  },
- "fetched": "2027-01-01T22:47:32+01:00"
+ "fetched": "2027-01-02T13:35:09+01:00"
 }
